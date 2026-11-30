@@ -71,6 +71,33 @@
    (opening||dossier.firstElementChild).after(nav);
   };
 
+
+  // 7. Repères pour les nouveaux visiteurs
+  const hints={'index.html':'Page d’accueil','genres.html':'Parcourir les livres par genre et sous-genre','lecture.html':'Ouvrir un livre et retrouver tes outils de lecture','mes-livres.html':'Rechercher un livre par titre, auteur ou thème','critiques.html':'Lire et écrire des critiques','demander-un-livre.html':'Suggérer un livre qui manque','mon-espace.html':'Tes surlignages, fiches, listes et ton compte'};
+  document.querySelectorAll('.site-nav a').forEach(link=>{const key=(link.getAttribute('href')||'').split(/[?#]/)[0];if(hints[key]&&!link.title)link.title=hints[key];});
+  const help=document.createElement('a');
+  help.className='ux-help';help.href='ressources.html#tutoriels-du-site';
+  help.innerHTML='<span aria-hidden="true">?</span><small>Aide</small>';
+  help.setAttribute('aria-label','Besoin d’aide ? Voir les tutoriels');help.title='Besoin d’aide ? Voir les tutoriels';
+  if(!/ressources\.html$/.test(location.pathname))document.body.append(help);
+  const page=location.pathname.split('/').pop()||'index.html';
+  let seen=false;try{seen=localStorage.getItem('ell_bienvenue_vue')==='1';}catch{}
+  if(page==='index.html'&&!seen){
+   const hero=document.querySelector('.cover-affiche')||document.querySelector('main section, .site-main section');
+   if(hero){
+    const card=document.createElement('section');
+    card.className='ux-welcome';card.setAttribute('aria-labelledby','ux-welcome-title');
+    card.innerHTML='<p class="ux-welcome-kicker">Première visite ?</p><h2 id="ux-welcome-title">Entre les lignes en 3 étapes</h2>'
+     +'<ol><li><strong>📚 Trouve un livre</strong><span>Parcours les genres ou cherche un titre, un auteur, un thème.</span></li>'
+     +'<li><strong>📖 Lis-le ici</strong><span>Le lecteur s’ouvre en plein écran : surligne, annote, écris ta fiche.</span></li>'
+     +'<li><strong>✦ Retrouve tout</strong><span>Tes surlignages, fiches et listes t’attendent dans Mon espace.</span></li></ol>'
+     +'<div class="ux-welcome-actions"><a class="btn" href="genres.html">Parcourir les genres</a><a class="btn secondary" href="mes-livres.html">Chercher un livre</a><a class="ux-welcome-link" href="ressources.html#tutoriels-du-site">Voir les tutoriels</a><button type="button" class="ux-welcome-close">J’ai compris</button></div>';
+    card.querySelector('.ux-welcome-close').onclick=()=>{try{localStorage.setItem('ell_bienvenue_vue','1');}catch{}card.remove();};
+    card.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{try{localStorage.setItem('ell_bienvenue_vue','1');}catch{}}));
+    hero.after(card);
+   }
+  }
+
   const scan=()=>{
    document.querySelectorAll('.genre-book-count').forEach(markEmpty);
    quicknav();external(document);

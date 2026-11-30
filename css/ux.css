@@ -30,3 +30,23 @@ a.genre-plate.ux-empty-shelf:hover,a.rayon-image.ux-empty-shelf:hover{opacity:1}
   .ux-top{right:.75rem;bottom:.75rem;width:2.75rem;height:2.75rem}
 }
 @media (prefers-reduced-motion:reduce){.ux-top{transition:none}html{scroll-behavior:auto}}
+
+/* Bouton d'aide permanent */
+.ux-help{position:fixed;left:1rem;bottom:1rem;z-index:70;display:flex;flex-direction:column;align-items:center;justify-content:center;width:3rem;height:3rem;border:2px solid #fff;border-radius:50%;background:#fff1f7;color:#6c2f55;text-decoration:none;box-shadow:0 4px 14px #3f163033;line-height:1}
+.ux-help span{font-size:1.2rem;font-weight:800}
+.ux-help small{font-size:.55rem;font-weight:700}
+.ux-help:hover{background:#ffd9ea}
+body.ux-immersive .ux-help{display:none}
+
+/* Carte de bienvenue (première visite) */
+.ux-welcome{position:relative;margin:1.4rem auto;max-width:1100px;padding:1.3rem 1.4rem;border:2px dashed #d9a9c3;border-radius:22px;background:#fff8fb}
+.ux-welcome-kicker{margin:0;color:#a0466f;font-size:.8rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.ux-welcome h2{margin:.2rem 0 .9rem;color:#4b2240}
+.ux-welcome ol{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.8rem;margin:0 0 1rem;padding:0;list-style:none;counter-reset:etape}
+.ux-welcome li{display:flex;flex-direction:column;gap:.25rem;padding:.8rem .9rem;border-radius:16px;background:#f7e6ef}
+.ux-welcome li strong{color:#5f2c4b;font-size:1.02rem}
+.ux-welcome li span{color:#5a4452;font-size:.94rem;line-height:1.4}
+.ux-welcome-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem}
+.ux-welcome-link{color:#6c2f55;font-weight:700}
+.ux-welcome-close{margin-left:auto;padding:.45rem 1rem;border:1px solid #c79ab2;border-radius:2rem;background:#fff;color:#5f2c4b;font:inherit;font-weight:700;cursor:pointer}
+@media (max-width:700px){.ux-help{left:.75rem;bottom:.75rem;width:2.75rem;height:2.75rem}.ux-welcome{margin:1rem 0;padding:1rem}.ux-welcome-close{margin-left:0}}
