@@ -1524,7 +1524,7 @@ function bookFileActions(book, meta) {
   }
   const pdf = meta.pdf || meta.pdfPath;
   if(book.catalogueSource==='notices'&&!pdf){
-    return '<p class="note">'+lockBadge(book)+' Fiche disponible · PDF indisponible sur le site.</p>';
+    return '<p class="note">'+(book.editorialBadge?'':lockBadge(book))+'Fiche disponible · PDF indisponible sur le site.</p>';
   }
   const readLabel = pdf ? 'Lire le PDF ici' : 'Ouvrir le texte';
   const readHint = pdf ? 'Lecteur intégré · surlignage et notes' : 'Lire et prendre des notes';
@@ -4711,7 +4711,12 @@ for(const book of LIVRES_INITIAUX){
     existing.cover=book.cover;
   }
 }
-try { await loadServiceState(); } catch(error) { showCarnetWarning('Impossible de charger ton carnet personnel : '+error.message); }
+try { await loadServiceState(); } catch(error) {
+  console.warn('Synchronisation du carnet impossible',error);
+  showCarnetWarning('Ton carnet ne s’est pas synchronisé pour le moment. Tes notes restent enregistrées sur cet appareil.');
+  const notice=$('carnet-sync-status');
+  if(notice&&!notice.querySelector('.ux-retry')){const retry=document.createElement('button');retry.type='button';retry.className='ux-retry';retry.textContent='Réessayer';retry.onclick=()=>location.reload();notice.append(retry);}
+}
 if(ellUser){
   const owner=ellUser.id;
   const unsubscribe=ellFirebaseAuth.onAuthStateChanged(account=>{
