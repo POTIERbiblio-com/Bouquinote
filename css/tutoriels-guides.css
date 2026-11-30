@@ -17,3 +17,9 @@
 .tutorial-clock{font-size:.78rem;font-variant-numeric:tabular-nums;white-space:nowrap}
 .tutorial-status{margin:0;padding:.5rem .7rem;font-size:.85rem}
 .tutorial-status:empty{display:none}
+
+.tutorial-page{margin:0;padding:.55rem .65rem;font-size:.9rem;font-weight:750;color:#603750;background:#f9edf4}
+.tutorial-click .tutorial-pointer{animation:tutorial-press .5s ease-out}
+@keyframes tutorial-press{0%,100%{transform:rotate(-123deg) scale(1)}35%{transform:rotate(-123deg) scale(.72)}}
+@media(prefers-reduced-motion:reduce){.tutorial-click .tutorial-pointer{animation:none}}
+#tutoriels-du-site{display:block}

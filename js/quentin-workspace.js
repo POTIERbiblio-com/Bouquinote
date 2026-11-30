@@ -18,9 +18,10 @@ onAccount(async account=>{
   workspace.hidden=true;
   workspace.replaceChildren();
   inbox.hidden=true;
+  document.getElementById('recent-reviews-list').replaceChildren();
   footer?.remove();
   footer=null;
-  if(account?.email?.toLowerCase()!=='quentinmorel1912@gmail.com')return;
+  if(account?.email?.trim().toLowerCase()!=='quentinmorel1912@gmail.com')return;
   try{
     await account.getIdToken(account.emailVerified!==true);
     const {quentin}=await requestService('quentin-workspace',{},account);
@@ -39,15 +40,33 @@ onAccount(async account=>{
     const reviews=document.createElement('a');
     reviews.className='btn secondary';
     reviews.href='#critiques-recentes';
-    reviews.textContent='Critiques des lecteurs';
+    reviews.textContent='Critiques récentes';
     const count=document.createElement('span');
     count.dataset.unread='';
     count.textContent=unread?' ('+unread+')':'';
     reviews.append(count);
-    navigation.append(library,reviews);
+    const addBook=document.createElement('a');
+    addBook.className='btn secondary';
+    addBook.href='publier-livre.html?selection=privee';
+    addBook.textContent='Ajouter un livre privé';
+    navigation.append(library,addBook,reviews);
     workspace.append(heading,navigation);
     workspace.hidden=false;
     inbox.hidden=false;
+    if(!document.querySelector('script[data-quentin-catalogue]')){
+      const catalogue=document.createElement('script');
+      catalogue.dataset.quentinCatalogue='';
+      catalogue.src='js/app.js?v=editions-20261130';
+      catalogue.onerror=()=>{
+        catalogue.remove();
+        if(request!==generation)return;
+        const status=document.createElement('p');
+        status.setAttribute('role','status');
+        status.textContent='Impossible de charger les critiques. Recharge la page pour réessayer.';
+        workspace.append(status);
+      };
+      document.body.append(catalogue);
+    }
     footer=footerTemplate.content.firstElementChild.cloneNode(true);
     footerTemplate.after(footer);
   }catch(error){

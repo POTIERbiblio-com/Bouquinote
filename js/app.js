@@ -3466,6 +3466,7 @@ function bookPassport(book, meta, guide) {
     ['Éditeur', (edition.publisher ?? meta.publisher) || 'Non renseigné', 'maison'],
     ['Parution de l’édition', (edition.year ?? meta.year) || 'Non établie', 'date'],
     ['Première parution', edition.original, 'originale'],
+    ['Traduction', edition.translator, 'traduction'],
     [edition.kind || 'ISBN', isbn || 'Non confirmé', 'isbn'],
     ['Autres ISBN', edition.otherIsbn, 'autre-isbn'],
     ['ISSN', edition.issn, 'issn'],
@@ -3523,10 +3524,20 @@ ${unit === 'Repères d’après le sommaire' ? '<p class="book-chapter-context">
   </section>`;
 }
 
+function bookReviewLinks(links){
+ const reviews=(Array.isArray(links)?links:[]).flatMap(url=>{
+  try{
+   const site=new URL(url);
+   return site.protocol==='https:'?[{url:site.href,name:site.hostname.replace(/^www\./,'')}]:[];
+  }catch{return [];}
+ });
+ if(!reviews.length)return '';
+ return '<section class="book-guides"><h2>Critiques et avis externes</h2><ul>'+reviews.map(review=>'<li><a href="'+esc(review.url)+'" target="_blank" rel="noopener noreferrer">Lire sur '+esc(review.name)+' ↗</a></li>').join('')+'</ul></section>';
+}
 function detailMarkup(b){const meta={...b};const guide=Object.hasOwn(READING_GUIDES,b.id)?READING_GUIDES[b.id]:null;const art=BOOK_ART[b.id]||({liv0015:['train-fleuri.jpg','Quel chemin prendre ?'],liv0016:['telephone-rose.jpg','Le premier appel'],liv0017:['lecteur-journal.jpg','Diriger une équipe'],liv0018:['chuchotement.jpg','Nos influences'],liv0019:['portrait-bulle.jpg','Prendre la parole'],liv0020:['telephone-pastel.jpg','Le téléphone côté atelier'],liv0021:['conversation-sur-canape.jpg','Le temps d’écouter'],liv0022:['televiseurs-roses.jpg','Derrière l’écran'],liv0023:['regard-curieux.jpg','De l’action à la pensée'],liv0024:['ampoule-etoiles.jpg','Ce que l’on croit possible']})[b.id]||['livre-paysage.jpg','Un monde entre les pages'];const tags=meta.themes||[];
 return '<div class="book-dossier album-book"><header class="album-opening"><div class="album-heading"><p class="album-rayon"><a href="'+siteHref(b.quentinOnly?'bibliotheque-privee.html?genre='+encodeURIComponent(b.genre)+'&amp;sub='+encodeURIComponent(b.sub):b.genre==='a-classer'?'mes-livres.html?genre=a-classer':'livres-'+b.genre+'-'+b.sub+'.html')+'">'+esc(GENRES[b.genre]?.[1][b.sub])+' ↗</a></p><h1>'+esc(b.title)+'</h1><p class="album-author">'+esc(b.author)+'</p></div><figure class="album-montage"><img class="album-landscape" src="'+esc(assetHref('images/atelier/'+art[0]))+'" alt=""><img class="album-endpaper" src="'+esc(assetHref('images/collage/papier-fleuri.jpg'))+'" alt=""><div class="album-cover-polaroid">'+smallCover({...b,cover:b.cover||meta.cover})+'<img class="album-cover-flower" src="'+esc(assetHref('images/carnet-illustre/sticker-fleur.svg'))+'" alt=""></div></figure>'+bookFileActions(b,meta)+'</header>'+
 bookPassport(b,meta,guide)+bookGuideMarkup(b,guide)+
-(meta.reviewLinks?.length?'<section class="book-guides"><h2>Critiques et avis externes</h2><ul>'+meta.reviewLinks.filter(url=>typeof url==='string'&&/^https:\/\//.test(url)).map((url,i)=>'<li><a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">Consulter la source externe '+(i+1)+'</a></li>').join('')+'</ul></section>':'')+
+bookReviewLinks(meta.reviewLinks)+
 (b.quentinOnly?privateBookControls(b):catalogueControls(b))+(adminEnabled&&!b.quentinOnly?'<p><a class="btn secondary" href="'+esc(siteHref('ajouter-livre.html?id='+encodeURIComponent(b.id)))+'">Modifier cette fiche</a></p>':'')+
 (tags.length?'<section class="album-threads"><h2>Les fils du livre</h2><div>'+tags.map(t=>'<span>'+esc(t)+'</span>').join('')+'</div><img src="'+esc(assetHref('images/objets/annotation.svg'))+'" alt=""></section>':'')+
 '<div class="book-reception-pair">'+externalReception(meta)+localReception(b)+'</div>'+'<nav class="book-dossier-bottom" aria-label="Garder une trace"><a href="'+siteHref('fiches.html?livre='+encodeURIComponent(b.id))+'">'+smallCover(b)+'Ma fiche de lecture ↗</a><a href="'+siteHref('journaux.html?livre='+encodeURIComponent(b.id))+'"><img src="'+esc(assetHref('images/objets/journal.svg'))+'" alt="">Mon journal ↗</a>'+(b.quentinOnly?'':'<a class="book-review-link" href="'+bookLink(b,'avis')+'"><img src="'+esc(assetHref('images/objets/avis.svg'))+'" alt="">Ma critique sur ce livre ↗</a>')+(adminEnabled&&!b.quentinOnly?'<a href="'+bookLink(b,'ajouter-livre')+'">Modifier la fiche du catalogue ↗</a>':'')+'</nav></div>';
@@ -3732,7 +3743,7 @@ async function connectService(){
   const account=auth.currentUser;
   ellUser=account?{id:account.uid,email:account.email}:null;
   editorialAdmin=account?.emailVerified===true&&['quentinmorel1912@gmail.com','juliepotier2006@gmail.com'].includes(account.email?.toLowerCase());
-  if(account?.email?.toLowerCase()==='quentinmorel1912@gmail.com'){
+  if(account?.email?.trim().toLowerCase()==='quentinmorel1912@gmail.com'){
    try{
     await account.getIdToken(account.emailVerified!==true);
     ({quentin:catalogueManager}=await requestService('quentin-workspace',{},account));

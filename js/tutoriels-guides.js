@@ -4,7 +4,7 @@ const reader='lire.html?id=edition-6e9408ef-af2f-5583-949d-742806ca90ff&pdfpage=
 const proposal='demander-un-livre.html';
 const paths={
  genres:[
-  ['genres.html','.site-nav a[href="genres.html"]','Genres',true],
+  ['index.html','.site-nav a[href="genres.html"]','Accueil',true],
   ['genres.html','a.genre-plate[href="fiction.html"] .genre-book-count','L’index des genres'],
   ['genres.html','a.genre-plate[href="fiction.html"]','L’index des genres',true],
   ['fiction.html','a.rayon-image[href="livres-fiction-7.html"] .genre-book-count','Romans et fiction'],
@@ -22,7 +22,7 @@ const paths={
   ['journaux.html','#journal-collection-form button[type="submit"]','Mes journaux de livres',true,'demo']
  ],
  proposer:[
-  [proposal,'.site-nav a[href="demander-un-livre.html"]','Proposer un livre',true,'demo'],
+  ['index.html','.site-nav a[href="demander-un-livre.html"]','Accueil',true,'demo'],
   [proposal,'.request-banner-link','Proposer un livre',true,'demo'],
   [proposal,'#request-form input[name="title"]','Ma proposition',true,'demo'],
   [proposal,'#request-form select[name="genre"]','Ma proposition',true,'demo'],
@@ -41,8 +41,7 @@ const paths={
   ['le-cercle.html','[data-subscribe-plan="passion"]','Souscrire',true,'demo']
  ]
 };
-const frameWidth=760;
-const frameHeight=486;
+
 
 function element(parent,tag,cls,text){
  const node=document.createElement(tag);
@@ -88,6 +87,8 @@ function makeGuide(host,steps){
  audio.src='videos/narration/'+host.dataset.tutorial+'.mp3?v=3';
  audio.preload='metadata';
  const duration=cues.at(-1)[1];
+ const context=element(host,'p','tutorial-page');
+ const frameSize=()=>view.clientWidth<440?{width:480,height:560}:{width:760,height:486};
  const view=element(host,'div','tutorial-view');
  const overlay=element(view,'div','tutorial-overlay');
  overlay.setAttribute('aria-hidden','true');
@@ -150,12 +151,16 @@ function makeGuide(host,steps){
    if(token!==generation||!playing)return;
    if(comparison)comparison.scrollTo({left:comparison.scrollWidth,behavior:'smooth'});
    else overlay.classList.add('tutorial-click');
-  },comparison?1700:stage<2?900:1300);
+  },comparison?1700:Math.max(100,(cues[stage][1]-audio.currentTime)*1000-900));
  }
  updatePlay();
  function resize(){
   if(!iframe||!view.clientWidth)return;
+  const {width:frameWidth,height:frameHeight}=frameSize();
   const scale=view.clientWidth/frameWidth;
+  iframe.style.width=frameWidth+'px';
+  iframe.style.height=frameHeight+'px';
+  view.style.aspectRatio=frameWidth+'/'+frameHeight;
   iframe.style.transform='scale('+scale+')';
   if(!target){overlay.hidden=true;return;}
   const box=target.getBoundingClientRect();
@@ -211,18 +216,21 @@ function makeGuide(host,steps){
   if(stage!==previousStage||!readyStage){void render();return;}
   audio.currentTime=offset;
   if(playing&&audio.paused)playCue(generation);
+  else if(playing)animateClick(steps[stage][3],generation);
  }
  async function render(){
   const token=++generation;
   readyStage=false;
   audio.pause();
   observer?.disconnect();
+  target?.ownerDocument.defaultView.removeEventListener('scroll',resize);
   clearTimeout(clickTimer);
   target=null;
   overlay.hidden=true;
   overlay.classList.remove('tutorial-click');
   comparison=null;
   const [path,selector,name,,demo]=steps[stage];
+  context.textContent=name+' · '+(stage+1)+' / '+steps.length;
   view.setAttribute('aria-label',name);
   const doc=await preview(path,demo);
   if(token!==generation||!doc?.body)return;
@@ -260,6 +268,7 @@ function makeGuide(host,steps){
    await new Promise(resolve=>requestAnimationFrame(resolve));
    if(token!==generation)return;
    resize();
+   doc.defaultView.addEventListener('scroll',resize,{passive:true});
    observer=new ResizeObserver(resize);
    observer.observe(target);
    if(name==='Le tableau comparatif'){
