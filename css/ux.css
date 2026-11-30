@@ -161,3 +161,8 @@ body.ux-immersive .ux-help{display:none}
  .home-tv .tele-scene{max-width:340px}
  .home-tv-caption{font-size:.88rem}
 }
+.home-how{grid-template-columns:minmax(0,1fr);max-width:min(1000px,100%)}
+.home-how .home-steps ol{grid-template-columns:repeat(3,minmax(0,1fr))}
+.home-how .home-steps li:nth-child(2){margin-left:0}
+@media (max-width:760px){.home-how .home-steps ol{grid-template-columns:none}}
+.page-accueil .artist-cinema{margin-top:2rem}
