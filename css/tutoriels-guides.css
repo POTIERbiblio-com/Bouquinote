@@ -1,5 +1,5 @@
 .tutorial-guide{background:#fef9fc;color:#38223c;font:inherit;text-align:left}
-.tutorial-view{position:relative;width:100%;aspect-ratio:760/486;overflow:hidden;background:linear-gradient(150deg,#f5e6ef,#eee8f9)}
+.tutorial-view{position:relative;width:100%;aspect-ratio:920/620;overflow:hidden;background:linear-gradient(150deg,#f5e6ef,#eee8f9)}
 .tutorial-view iframe{display:block;position:absolute;inset:0;border:0;width:760px;height:486px;transform-origin:top left;pointer-events:none;background:#fff9fc}
 .tutorial-overlay{position:absolute;inset:0;pointer-events:none}
 .tutorial-overlay[hidden]{display:none}
@@ -9,6 +9,8 @@
 @keyframes tutorial-ripple{0%{opacity:1;transform:scale(.3)}100%{opacity:0;transform:scale(1.85)}}
 @media(prefers-reduced-motion:reduce){.tutorial-click .tutorial-pointer::after{animation:none}}
 .tutos-ecran>.tutorial-wide{grid-column:1/-1}
+.tutos-ecran>article:has([data-tutorial]){grid-column:1/-1}
+.tutos-ecran>article.tutorial-compact{grid-column:auto}
 .tutorial-controls{display:flex;gap:.35rem;align-items:center;padding:.2rem .4rem;background:#f9edf4}
 .tutorial-controls button{flex:none;min-width:2.6rem;min-height:2.75rem;margin:0;padding:.2rem;border:0;border-radius:.4rem;background:transparent;color:#572849;font:inherit;cursor:pointer}
 .tutorial-controls button:hover{background:#f0dfed;color:#572849}
@@ -17,6 +19,8 @@
 .tutorial-clock{font-size:.78rem;font-variant-numeric:tabular-nums;white-space:nowrap}
 .tutorial-status{margin:0;padding:.5rem .7rem;font-size:.85rem}
 .tutorial-status:empty{display:none}
+.tutorial-caption{min-height:3.8em;margin:0;padding:.65rem .8rem;background:#f9edf4;line-height:1.45}
+.tutorial-controls button:disabled{opacity:.45;cursor:default}
 
 .tutorial-page{margin:0;padding:.55rem .65rem;font-size:.9rem;font-weight:750;color:#603750;background:#f9edf4}
 .tutorial-click .tutorial-pointer{animation:tutorial-press .5s ease-out}

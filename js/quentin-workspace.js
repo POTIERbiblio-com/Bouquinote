@@ -1,4 +1,4 @@
-import {onAccount,requestService} from './request-service.js';
+import {hasQuentinAccess,isQuentinAccount,onAccount} from './request-service.js';
 
 const workspace=document.getElementById('quentin-workspace');
 const inbox=document.getElementById('review-inbox');
@@ -13,7 +13,7 @@ document.addEventListener('ell-review-count',({detail})=>{
   if(count)count.textContent=unread?' ('+unread+')':'';
 });
 
-onAccount(async account=>{
+async function renderWorkspace(account){
   const request=++generation;
   workspace.hidden=true;
   workspace.replaceChildren();
@@ -21,10 +21,9 @@ onAccount(async account=>{
   document.getElementById('recent-reviews-list').replaceChildren();
   footer?.remove();
   footer=null;
-  if(account?.email?.trim().toLowerCase()!=='quentinmorel1912@gmail.com')return;
+  if(!isQuentinAccount(account))return;
   try{
-    await account.getIdToken(account.emailVerified!==true);
-    const {quentin}=await requestService('quentin-workspace',{},account);
+    const quentin=await hasQuentinAccess(account);
     if(request!==generation)return;
     if(!quentin)throw Error('Compte non confirmé.');
 
@@ -75,6 +74,13 @@ onAccount(async account=>{
     status.setAttribute('role','status');
     status.textContent=account.emailVerified?'Accès Quentin indisponible. Recharge la page pour réessayer.':'Vérifie ton adresse e-mail, puis reconnecte-toi pour ouvrir ton espace.';
     workspace.append(status);
+    const retry=document.createElement('button');
+    retry.type='button';
+    retry.className='btn secondary';
+    retry.textContent='Revérifier mon accès';
+    retry.onclick=()=>void renderWorkspace(account);
+    workspace.append(retry);
     workspace.hidden=false;
   }
-});
+}
+onAccount(renderWorkspace);

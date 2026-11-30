@@ -1,6 +1,7 @@
-import {narrationCues} from './tutoriels-audio.js?v=voix-3';
+import {narrationCues,narrationText} from './tutoriels-audio.js?v=voix-4';
 
-const reader='lire.html?id=edition-6e9408ef-af2f-5583-949d-742806ca90ff&pdfpage=5';
+const readingBook='notices-marivaux-jeu-amour-hasard';
+const reader='lire.html?id='+readingBook+'&pdfpage=2';
 const proposal='demander-un-livre.html';
 const paths={
  genres:[
@@ -9,14 +10,14 @@ const paths={
   ['genres.html','a.genre-plate[href="fiction.html"]','L’index des genres',true],
   ['fiction.html','a.rayon-image[href="livres-fiction-7.html"] .genre-book-count','Romans et fiction'],
   ['fiction.html','a.rayon-image[href="livres-fiction-7.html"]','Romans et fiction',true],
-  ['livres-fiction-7.html','#books article a.btn','Contes et nouvelles',true]
+  ['livres-fiction-7.html','#books article a.btn','Contes et nouvelles']
  ],
  carnet:[
-  ['livre.html?id=edition-6e9408ef-af2f-5583-949d-742806ca90ff','.book-file-actions a[href^="lire.html"]','Présentation du livre',true],
+  ['livre.html?id='+readingBook,'.book-file-actions a[href^="lire.html"]','Présentation du livre',true],
   [reader,'.reader-pencils .pencil','Le lecteur PDF',true],
   [reader,'#pdf-text-layer span[role="presentation"]','Le lecteur PDF'],
   [reader,'#save-selection','Le lecteur PDF',true],
-  [reader,'#reader-annotation','Mon passage choisi',true],
+  [reader,'#save-reader-passage','Mon passage choisi',true],
   [reader,'#save-reader-sheet','Ma fiche de lecture',true],
   ['mon-espace.html','a.object-link[href="journaux.html"]','Mon espace',true,'demo'],
   ['journaux.html','#journal-collection-form button[type="submit"]','Mes journaux de livres',true,'demo']
@@ -76,6 +77,12 @@ function showDemo(doc,path){
   doc.getElementById('journal-builder').hidden=false;
   doc.getElementById('journal-collection-form').hidden=false;
   doc.querySelector('#journal-collection-form [name="title"]').value='Mes passages préférés';
+  const candidates=doc.getElementById('journal-candidates');
+  if(!candidates.children.length){
+   const label=element(candidates,'label','','La Ferme des animaux (exemple) ');
+   element(label,'input','').type='checkbox';
+   label.lastChild.checked=true;
+  }
  }
 }
 let pauseActiveGuide=()=>{};
@@ -84,18 +91,23 @@ function makeGuide(host,steps){
  const cues=narrationCues[host.dataset.tutorial];
  const audio=element(host,'audio','');
  audio.hidden=true;
- audio.src='videos/narration/'+host.dataset.tutorial+'.mp3?v=3';
+ audio.src='videos/narration/'+host.dataset.tutorial+'.mp3?v=4';
  audio.preload='metadata';
  const duration=cues.at(-1)[1];
  const context=element(host,'p','tutorial-page');
- const frameSize=()=>view.clientWidth<440?{width:480,height:560}:{width:760,height:486};
+ const frameSize=()=>view.clientWidth<560?{width:410,height:610}:{width:920,height:620};
  const view=element(host,'div','tutorial-view');
  const overlay=element(view,'div','tutorial-overlay');
  overlay.setAttribute('aria-hidden','true');
+ overlay.hidden=true;
  const rect=element(overlay,'div','tutorial-focus');
  const pointer=element(overlay,'span','tutorial-pointer','➤');
  const bar=element(host,'div','tutorial-controls');
  const play=element(bar,'button','','▶');
+ const previous=element(bar,'button','','‹');
+ previous.setAttribute('aria-label','Étape précédente');
+ const next=element(bar,'button','','›');
+ next.setAttribute('aria-label','Étape suivante');
  const progress=element(bar,'input','tutorial-progress');
  progress.type='range';
  progress.min='0';
@@ -105,11 +117,12 @@ function makeGuide(host,steps){
  progress.setAttribute('aria-label','Position dans le tutoriel');
  const clock=element(bar,'span','tutorial-clock');
  const expand=element(bar,'button','','⛶');
- expand.setAttribute('aria-label','Agrandir');
- expand.setAttribute('aria-pressed','false');
+ expand.setAttribute('aria-label','Réduire');
+ expand.setAttribute('aria-pressed','true');
  for(const control of bar.querySelectorAll('button'))control.type='button';
  const status=element(host,'p','tutorial-status');
  status.setAttribute('role','status');
+ const captions=element(host,'p','tutorial-caption');
  let stage=0, generation=0, playing=false, readyStage=false, position=0;
  let iframe, lastPath, ready, target, clickTimer, observer, comparison;
  function formatTime(time){
@@ -151,7 +164,7 @@ function makeGuide(host,steps){
    if(token!==generation||!playing)return;
    if(comparison)comparison.scrollTo({left:comparison.scrollWidth,behavior:'smooth'});
    else overlay.classList.add('tutorial-click');
-  },comparison?1700:Math.max(100,(cues[stage][1]-audio.currentTime)*1000-900));
+  },comparison?1700:Math.max(100,(cues[stage][1]-audio.currentTime)*1000-1450));
  }
  updatePlay();
  function resize(){
@@ -171,8 +184,8 @@ function makeGuide(host,steps){
   overlay.hidden=width<=0||height<=0;
   if(overlay.hidden)return;
   Object.assign(rect.style,{left:(left*scale)+'px',top:(top*scale)+'px',width:(width*scale)+'px',height:(height*scale)+'px'});
-  pointer.style.left=Math.min(view.clientWidth-26,(left+width*.56)*scale)+'px';
-  pointer.style.top=Math.min(view.clientHeight-25,(top+height*.68)*scale)+'px';
+  pointer.style.left=Math.min(view.clientWidth-26,(left+width*.62)*scale)+'px';
+  pointer.style.top=Math.min(view.clientHeight-25,(top+height*.76)*scale)+'px';
  }
  function preview(path,demo){
   if(iframe&&lastPath===path)return ready;
@@ -230,7 +243,11 @@ function makeGuide(host,steps){
   overlay.classList.remove('tutorial-click');
   comparison=null;
   const [path,selector,name,,demo]=steps[stage];
+  status.textContent='';
   context.textContent=name+' · '+(stage+1)+' / '+steps.length;
+  captions.textContent=narrationText[host.dataset.tutorial][stage];
+  previous.disabled=stage===0;
+  next.disabled=stage===steps.length-1;
   view.setAttribute('aria-label',name);
   const doc=await preview(path,demo);
   if(token!==generation||!doc?.body)return;
@@ -242,7 +259,10 @@ function makeGuide(host,steps){
    const sample=path===reader?[...doc.querySelectorAll('#pdf-text-layer span[role="presentation"]')]
      .reduce((line,span)=>(span.textContent.trim().length>(line?.textContent.trim().length||0)?span:line),null):null;
    if(sample&&stage===2)target=sample;
-   target.scrollIntoView({block:'center',inline:'nearest',behavior:'instant'});
+   const box=target.getBoundingClientRect();
+   if(box.top<0||box.bottom>doc.defaultView.innerHeight){
+    target.scrollIntoView({block:'center',inline:'nearest',behavior:'instant'});
+   }
    if(path===reader){
     const selection=doc.defaultView.getSelection();
     selection?.removeAllRanges();
@@ -250,16 +270,17 @@ function makeGuide(host,steps){
      const range=doc.createRange();
      range.selectNodeContents(sample);
      selection.addRange(range);
+     doc.getElementById('save-selection').disabled=false;
     }
     if(stage===4){
      const note=doc.getElementById('reader-annotation');
      note.disabled=false;
-     note.value='Ce passage présente les animaux de la ferme.';
+     note.value='Ce passage ouvre le dialogue entre Silvia et Lisette.';
      doc.getElementById('save-reader-passage').disabled=false;
      if(sample?.textContent)doc.getElementById('chosen-excerpt').textContent=sample.textContent;
     }
     if(stage===5){
-     doc.getElementById('reader-sheet-page').value='5';
+     doc.getElementById('reader-sheet-page').value='2';
      doc.getElementById('reader-sheet-passage').value=sample?.textContent||'Le début du chapitre';
      doc.getElementById('reader-sheet-text').value='Observer comment l’auteur installe le récit.';
     }
@@ -276,11 +297,14 @@ function makeGuide(host,steps){
     if(table&&table.scrollWidth>table.clientWidth)comparison=table;
    }
   }
+  else status.textContent='Cet élément de la page n’a pas pu s’afficher.';
   readyStage=true;
   audio.currentTime=position;
   playCue(token);
  }
  progress.addEventListener('input',()=>seek(progress.valueAsNumber));
+ previous.onclick=()=>seek(cues[Math.max(0,stage-1)][0]);
+ next.onclick=()=>seek(cues[Math.min(steps.length-1,stage+1)][0]);
  play.onclick=()=>{
   if(playing){pause();return;}
   pauseActiveGuide();
@@ -303,7 +327,7 @@ function makeGuide(host,steps){
  },{rootMargin:'160px'});
  preload.observe(host);
  expand.onclick=()=>{
-  const wide=host.closest('article').classList.toggle('tutorial-wide');
+  const wide=!host.closest('article').classList.toggle('tutorial-compact');
   expand.setAttribute('aria-pressed',String(wide));
   expand.setAttribute('aria-label',wide?'Réduire':'Agrandir');
  };

@@ -33,6 +33,7 @@ export function bindRecentReviews({books,genres,aliases}) {
     const kind=fields.interaction.value;
     const matching=filtered.filter(row=>!kind||(kind==='unread'?row.firebase_uid!==account.uid&&(!seen||Date.parse(row.updated_at)>Date.parse(seen)):row.thread?.[kind]));
     if(fields.order.value==='old')matching.reverse();
+    if(fields.order.value==='account')matching.sort((a,b)=>titleOrder.compare(a.accountLabel,b.accountLabel));
     const turn=++display;
     list.replaceChildren(...matching.slice(0,limit).map(row=>{
       const entry=document.createElement('article');
@@ -41,9 +42,11 @@ export function bindRecentReviews({books,genres,aliases}) {
       const link=document.createElement('a');
       const query=new URLSearchParams({id:row.book.id});
       if(row.book_id!==row.book.id)query.set('source',row.book_id);
-      link.href='livre.html?'+query+'#critique-'+row.id;
-      link.textContent=row.book.title;
-      heading.append(link);
+      if(row.book.title){
+        link.href='livre.html?'+query+'#critique-'+row.id;
+        link.textContent=row.book.title;
+        heading.append(link);
+      }else heading.textContent='Fiche du livre indisponible';
       const score=document.createElement('strong');
       score.textContent='★ '+numbers.format(row.rating)+' / 5';
       const date=document.createElement('time');
@@ -114,13 +117,12 @@ export function bindRecentReviews({books,genres,aliases}) {
         cursor=page.cursor;
       } while(cursor);
       const labels=new Map(data.filter(row=>row.reviewer_name).reverse().map(row=>[row.firebase_uid,row.reviewer_name]));
-      rows=data.flatMap(row=>{
-        const book=booksById.get(aliases.get(row.book_id)||row.book_id);
-        if(!book)return [];
-        return [{...row,book,genre:book.genre,subkey:book.genre+':'+book.sub,
-          sub:genres[book.genre]?.[1][book.sub]||'',accountLabel:labels.get(row.firebase_uid)||'Compte '+row.firebase_uid.slice(-10)}];
+      rows=data.map(row=>{
+        const book=booksById.get(aliases.get(row.book_id)||row.book_id)||{id:row.book_id};
+        return {...row,book,genre:book.genre,subkey:book.genre?book.genre+':'+book.sub:'',
+          sub:genres[book.genre]?.[1][book.sub]||'',accountLabel:labels.get(row.firebase_uid)||'Compte '+row.firebase_uid.slice(-10)};
       });
-      setOptions(fields.book,rows.map(row=>[row.book.id,row.book.title]));
+      setOptions(fields.book,rows.filter(row=>row.book.title).map(row=>[row.book.id,row.book.title]));
       setOptions(fields.genre,rows.map(row=>[row.genre,genres[row.genre]?.[0]||row.genre]));
       setOptions(fields.author,rows.map(row=>[row.book.author,row.book.author]));
       setOptions(fields.rating,rows.map(row=>[String(row.rating),numbers.format(row.rating)+' / 5']));

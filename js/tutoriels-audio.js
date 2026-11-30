@@ -1,126 +1,166 @@
 export const narrationCues = {
   "genres": [
     [
-      0.0,
-      3.896
+      0,
+      5.676
     ],
     [
-      3.896,
-      8.38
+      5.676,
+      17.328
     ],
     [
-      8.38,
-      12.594
+      17.328,
+      22.884
     ],
     [
-      12.594,
-      17.194
+      22.884,
+      33.024
     ],
     [
-      17.194,
-      19.906
+      33.024,
+      37.692
     ],
     [
-      19.906,
-      25.675
+      37.692,
+      48.264
     ]
   ],
   "carnet": [
     [
-      0.0,
-      5.317
+      0,
+      8.988
     ],
     [
-      5.317,
-      9.458
+      8.988,
+      16.776
     ],
     [
-      9.458,
-      16.353
+      16.776,
+      28.836
     ],
     [
-      16.353,
-      20.646
+      28.836,
+      38.88
     ],
     [
-      20.646,
-      25.983
+      38.88,
+      48.108
     ],
     [
-      25.983,
-      32.511
+      48.108,
+      58.2
     ],
     [
-      32.511,
-      37.303
+      58.2,
+      65.46
     ],
     [
-      37.303,
-      43.788
+      65.46,
+      73.416
     ]
   ],
   "proposer": [
     [
-      0.0,
-      4.851
+      0,
+      5.652
     ],
     [
-      4.851,
-      9.595
+      5.652,
+      15.0
     ],
     [
-      9.595,
-      14.338
+      15.0,
+      25.044
     ],
     [
-      14.338,
-      18.331
+      25.044,
+      31.968
     ],
     [
-      18.331,
-      22.633
+      31.968,
+      41.58
     ],
     [
-      22.633,
-      25.975
+      41.58,
+      47.52
     ],
     [
-      25.975,
-      31.68
+      47.52,
+      58.908
     ]
   ],
   "abonnements": [
     [
-      0.0,
-      5.409
+      0,
+      5.532
     ],
     [
-      5.409,
-      10.331
+      5.532,
+      11.232
     ],
     [
-      10.331,
-      18.236
+      11.232,
+      20.652
     ],
     [
-      18.236,
-      24.277
+      20.652,
+      29.088
     ],
     [
-      24.277,
-      31.031
+      29.088,
+      38.1
     ],
     [
-      31.031,
-      34.988
+      38.1,
+      44.352
     ],
     [
-      34.988,
-      39.345
+      44.352,
+      54.732
     ],
     [
-      39.345,
-      44.509
+      54.732,
+      64.776
     ]
+  ]
+};
+
+export const narrationText = {
+  "genres": [
+    "Depuis l’accueil, clique sur Genres, dans le menu du haut.",
+    "Sur cette page, chaque carte représente un genre. Le petit compteur, en haut à gauche de la carte, indique combien de livres tu peux y trouver.",
+    "Clique sur la carte Romans et fiction pour ouvrir ses sous-genres.",
+    "Tu es maintenant dans Romans et fiction. Ici, le compteur de Contes et nouvelles indique combien de livres sont rangés dans ce sous-genre.",
+    "Clique sur Contes et nouvelles pour ouvrir ce rayon.",
+    "Tu vois maintenant les livres de ce rayon. Sur la carte qui t’intéresse, clique sur Présentation du livre pour découvrir la fiche."
+  ],
+  "carnet": [
+    "Sur la fiche du livre, repère le bouton qui ouvre le lecteur. Clique dessus pour afficher le PDF.",
+    "Dans le lecteur, choisis un crayon de couleur dans la barre des outils, juste au-dessus de la page.",
+    "Dans la page du livre, fais glisser le curseur sur les mots à garder. Sur téléphone, maintiens ton doigt sur le texte, puis ajuste la sélection.",
+    "Avec le texte encore sélectionné, clique sur Surligner la sélection. Le passage coloré reste visible dans la page.",
+    "Dans le panneau du passage choisi, écris ton annotation, puis clique sur Enregistrer le passage pour la retrouver plus tard.",
+    "Descends à Ma fiche de lecture. Indique la page, ajoute ton passage ou tes notes, puis clique sur Enregistrer la fiche.",
+    "Pour retrouver tes lectures dans un journal, ouvre Mon espace, puis clique sur Journaux.",
+    "Choisis le ou les livres à réunir, donne un titre au journal, puis clique sur le bouton de création."
+  ],
+  "proposer": [
+    "Depuis l’accueil, ouvre Proposer un livre dans le menu du haut.",
+    "Sur la page de présentation, clique sur Remplir ma proposition. Connecte-toi si le site te le demande.",
+    "Dans le formulaire, saisis le titre exact du livre. Tu peux aussi renseigner le nom de son auteur ou de son autrice.",
+    "Juste en dessous, tu peux indiquer le genre et le sous-genre pour faciliter son classement.",
+    "Plus bas, tu peux joindre un PDF que tu as le droit de partager. Tu peux aussi proposer le livre sans fichier.",
+    "Relis les informations, puis clique sur Envoyer ma proposition.",
+    "Pour suivre ta demande, reviens sur cette page avec ton compte. Descends jusqu’à Mes propositions pour consulter son statut et la réponse de l’équipe."
+  ],
+  "abonnements": [
+    "Depuis l’accueil, ouvre Le Cercle pour retrouver les formules.",
+    "Sur cette page, clique sur le bouton qui mène aux formules.",
+    "Lis la carte Découverte. Le nom, le tarif affiché et le détail des avantages se trouvent au même endroit.",
+    "Passe à la carte Passion. Vérifie les avantages de cette formule avant de passer à la suivante.",
+    "Sur la carte Illimité, fais la même vérification. Tu peux revenir en arrière pour relire les cartes.",
+    "Pour voir les différences côte à côte, clique sur Comparer les avantages.",
+    "Dans le tableau, lis les lignes une à une. Sur téléphone, fais glisser le tableau vers la gauche pour voir les autres colonnes.",
+    "Si tu as choisi une formule, utilise son bouton de souscription. Le montant figure sur la page avant la validation."
   ]
 };

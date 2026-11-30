@@ -1,9 +1,21 @@
 import {initializeApp,getApps} from 'https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js';
-import {getAuth,onAuthStateChanged} from 'https://www.gstatic.com/firebasejs/13.4.0/firebase-auth.js';
+import {getAuth,onAuthStateChanged,reload} from 'https://www.gstatic.com/firebasejs/13.4.0/firebase-auth.js';
 
 const config={apiKey:"AIzaSyCHrFPytJh3voKVEV1ZZdgcwTyOCl03dNY",authDomain:"lecture-entre-les-lignes.firebaseapp.com",projectId:"lecture-entre-les-lignes",appId:"1:876044393565:web:da359169bccbfc709081b4"};
 export const auth=getAuth(getApps()[0]||initializeApp(config));
 export const onAccount=callback=>onAuthStateChanged(auth,callback);
+const quentinEmail='quentinmorel1912@gmail.com';
+export const isQuentinAccount=account=>account?.email?.trim().toLowerCase()===quentinEmail;
+export async function hasQuentinAccess(account){
+  if(!isQuentinAccount(account))return false;
+  if(!account.emailVerified){
+    await reload(account);
+    if(!account.emailVerified)return false;
+    await account.getIdToken(true);
+  }
+  const {quentin}=await requestService('quentin-workspace',{},account);
+  return quentin===true;
+}
 export async function requestService(action, fields={}, account){
   await auth.authStateReady();
   account??=auth.currentUser;

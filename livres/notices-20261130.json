@@ -6,33 +6,36 @@
     "genre": "fiction",
     "sub": 6,
     "cover": "images/couvertures/marivaux-jeu-amour-hasard.webp",
-    "summary": "Silvia et Dorante, que leurs pères destinent au mariage, veulent s’observer incognito. Chacun échange son rôle avec son domestique. Sous les yeux d’Orgon et de Mario, cette double comédie met leurs sentiments à l’épreuve des différences de rang.",
+    "summary": "Avant d’épouser Dorante, qu’elle ne connaît pas, Silvia échange ses vêtements avec sa femme de chambre Lisette pour pouvoir l’observer. Dorante a eu la même idée avec son valet Arlequin. Monsieur Orgon et Mario assistent au jeu des déguisements, tandis que les deux jeunes gens s’éprennent l’un de l’autre à travers les rôles qu’ils se sont inventés.",
     "edition": {
       "publisher": "Libre Théâtre",
       "year": "2016",
       "isbn": "",
       "translator": "",
-      "language": "Français"
+      "language": "Français",
+      "original": "1730 · première représentation",
+      "note": "Texte du domaine public présenté par Libre Théâtre."
     },
     "chapterUnit": "Acte par acte",
     "chapters": [
       {
         "title": "Acte I",
-        "summary": "Silvia obtient d’Orgon la permission de se faire passer pour Lisette. Dorante arrive lui-même sous le nom de Bourguignon, laissant Arlequin tenir son rôle. Orgon et Mario connaissent les deux secrets. Les jeunes gens se plaisent d’emblée tout en croyant avoir affaire à un domestique.",
+        "summary": "Silvia obtient de son père la permission de se faire passer pour Lisette. Orgon révèle à Mario que Dorante a prévu d’arriver déguisé en valet. Ils gardent le secret. Silvia, troublée par le prétendu Bourguignon, et Dorante, agacé par Arlequin qui joue son rôle avec excès, découvrent les premiers effets de leur stratagème.",
         "page": 2
       },
       {
         "title": "Acte II",
-        "summary": "Lisette et Arlequin se courtisent sous leurs faux noms. Silvia demande à son père de mettre fin au jeu, mais Orgon la laisse poursuivre. Dorante lui révèle son identité. Soulagée, Silvia conserve son déguisement pour découvrir s’il serait prêt à l’épouser dans la condition qu’il lui prête.",
+        "summary": "Lisette et Arlequin se courtisent sous les habits de leurs maîtres. Silvia s’irrite qu’on la croie séduite par un valet et tente de le convaincre de partir. Dorante lui avoue finalement son véritable nom. Silvia comprend qui elle aime et décide de garder son propre déguisement un peu plus longtemps.",
         "page": 16
       },
       {
         "title": "Acte III",
-        "summary": "Arlequin et Lisette s’avouent leurs véritables identités et acceptent leur situation. Mario attise la jalousie de Dorante, qui finit par offrir le mariage à celle qu’il croit toujours servante. Silvia lui révèle alors qui elle est et les deux couples peuvent se former.",
+        "summary": "Mario feint de vouloir séduire Silvia pour presser Dorante de se déclarer. Lisette et Arlequin s’avouent leurs véritables conditions et s’acceptent. Dorante propose d’épouser celle qu’il croit toujours servante. Silvia peut alors se faire reconnaître, et les deux couples se forment.",
         "page": 34
       }
     ],
     "review_links": [
+      "https://www.artcena.fr/magazine/critiques/le-jeu-de-lamour-et-du-hasard-de-marivaux-mise-en-scene-par-frederic-cherboeuf",
       "https://outils.vread.fr/lectoguide/le-jeu-de-l-amour-et-du-hasard/"
     ],
     "editorialBadge": "orange",
@@ -46,7 +49,7 @@
     "genre": "fiction",
     "sub": 0,
     "cover": "images/couvertures/sabard-femme-manteau-violet.webp",
-    "summary": "En 2018, Jo part en Angleterre avec sa sœur Adeline pour retrouver Doris Evans. Ce que Doris leur apprend sur Charlotte les ramène au New York des années 1920 et 1930. Le roman alterne l’enquête familiale de Jo et la vie de Charlotte, faisant apparaître les choix et les silences qui relient les générations.",
+    "summary": "Après un accident, Jo apprend qu’elle a un anévrisme. Un médaillon confié par son grand-père l’amène en Angleterre, où Doris lui raconte la vie de Charlotte. À New York à la fin des années 1920, Charlotte est séparée de son fils Gabriel et tente de se reconstruire dans une ville traversée par la crise et la Prohibition.",
     "edition": {
       "publisher": "Charleston",
       "year": 2020,
@@ -58,145 +61,152 @@
     "chapters": [
       {
         "title": "Prologue",
-        "summary": "En mars 1957, Victor remarque dans les gradins d’un combat de boxe une femme en manteau violet. Cette rencontre pose une énigme que le récit familial éclaircira."
+        "summary": "En 1957 à Paris, le boxeur Victor aperçoit dans le public une femme au manteau violet. Sa présence le ramène à une visite de son enfance et à Gabriel, dont elle veut lui parler après le combat."
       },
       {
         "title": "Chapitre 1",
-        "summary": "En 2018, Jo retrouve Adrien. Le trajet en voiture et leurs échanges introduisent leur relation, juste avant le bouleversement qui va l’occuper."
+        "summary": "En 2018, Jo passe une soirée avec Adrien. Leur complicité l’oblige à reconnaître ce qu’elle éprouve pour lui, même si elle ignore encore ce que cette découverte changera entre eux."
       },
       {
         "title": "Chapitre 2",
-        "summary": "Jo rend visite à Lucette comme chaque lundi. La conversation revient vers la vie de Jo et ce qu’elle garde pour elle."
+        "summary": "Après un échange avec Lucette, Jo part retrouver ses proches à Nantes. Pressée, elle est victime d’un accident dans la rue et perd connaissance."
       },
       {
         "title": "Chapitre 3",
-        "summary": "Adeline rejoint Jo aux urgences après son accident. L’examen médical devient le point de départ d’une nouvelle inquiétude."
+        "summary": "Aux urgences, Adeline retrouve Jo. Le scanner révèle un anévrisme et le neurologue décrit une intervention possible. La découverte rend l’avenir brutalement incertain pour Jo."
       },
       {
         "title": "Chapitre 4",
-        "summary": "De retour chez elle, Jo a annulé son rendez-vous avec Adrien. Sa sœur la pousse à prendre au sérieux ce qu’elle traverse."
+        "summary": "En dépit de ses inquiétudes, Jo rend visite à son grand-père. Leur conversation fait surgir Adrien, la peur de perdre ceux qu’on aime et la confiance qui les unit."
       },
       {
         "title": "Chapitre 5",
-        "summary": "Jo cherche dans le miroir un signe visible de ce qu’elle redoute. Une information médicale pèse désormais sur ses décisions."
+        "summary": "Le grand-père de Jo lui montre un médaillon et lui confie une piste à suivre en Angleterre. Jo hésite entre le voyage et une opération immédiate, puis demande où commencer les recherches."
       },
       {
         "title": "Chapitre 6",
-        "summary": "Jo et Adeline arrivent à Luton. L’inquiétude d’Adeline pour sa sœur accompagne le début de leur recherche en Angleterre."
+        "summary": "Adeline accompagne Jo jusqu’à Ilfracombe, dans le Devon. Le trajet et leur première soirée sur place leur laissent le temps de parler des doutes qui agitent chacune de leurs vies sentimentales."
       },
       {
         "title": "Chapitre 7",
-        "summary": "Les deux sœurs partent de l’adresse qu’elles possèdent pour retrouver Doris Evans et entendre son histoire."
+        "summary": "Jo et Adeline cherchent Doris Evans. Elles rencontrent Gavin puis Doris, qui les reçoit et propose de raconter l’histoire de sa mère Charlotte en revenant à 1929."
       },
       {
         "title": "Chapitre 8",
-        "summary": "Retour en 1929. Charlotte découvre New York et entre au Plaza avec son mari, au seuil d’une vie américaine dont elle ignore les épreuves."
+        "summary": "Charlotte arrive à New York avec son mari Émile et découvre le Plaza. Au cours d’une soirée liée aux affaires de son mari, Ryan Dolan l’invite à danser et la trouble."
       },
       {
         "title": "Chapitre 9",
-        "summary": "Charlotte accepte une invitation de Mme Dolan. Leur rencontre la rapproche d’un milieu dont elle appréhende les usages."
+        "summary": "La visite prévue chez Mme Dolan donne à Charlotte l’occasion de revoir Ryan et de découvrir ses origines. Le départ imminent de Charlotte donne à leurs adieux un tour définitif en apparence."
       },
       {
         "title": "Chapitre 10",
-        "summary": "Le récit retrouve Charlotte à New York et installe son quotidien entre les images séduisantes de l’époque et les tensions de sa propre situation."
+        "summary": "Charlotte et Ryan cèdent à leur attirance. Émile la frappe puis repart vers la France avec Gabriel et les affaires de Charlotte, la laissant seule au Plaza."
       },
       {
         "title": "Chapitre 11",
-        "summary": "De retour en 2018, Doris observe la réaction de Jo et lui laisse le temps d’absorber ce qu’elle vient d’apprendre."
+        "summary": "Revenue au présent, Jo essaie de comprendre ce que le récit de Doris signifie pour sa famille. En refaisant les dates, elle soupçonne qu’Émile aussi a eu une liaison."
       },
       {
         "title": "Chapitre 12",
-        "summary": "Seule dans sa chambre d’hôtel, Jo repasse le récit de Doris. Elle voudrait joindre son grand-père pour lui poser les questions que ces révélations soulèvent."
+        "summary": "Jo revoit Gavin et Jack, puis interroge Doris sur la suite à New York. Doris explique pourquoi le retour en France serait difficile et comment Ryan a été appelé après le départ d’Émile."
       },
       {
         "title": "Chapitre 13",
-        "summary": "En 1929-1930, Ryan découvre Charlotte bouleversée et la rejoint. Leur dialogue marque une rupture dans la vie qu’elle s’était imaginée."
+        "summary": "Ryan vient aider Charlotte, qui essaie de se repérer seule dans New York. Ce qu’elle découvre de son entourage et de ses relations avec la pègre l’effraie au point de quitter le Plaza."
       },
       {
         "title": "Chapitre 14",
-        "summary": "Charlotte se rend dans une compagnie maritime. Le voyage qu’elle envisage rend concrète une décision jusque-là difficile à prendre."
+        "summary": "Charlotte se rend à la compagnie maritime et cherche un moyen de récupérer Gabriel. Elle demande aussi à Ryan d’aider un musicien à se faire engager et mesure le prix de sa proximité avec le milieu du Cotton Club."
       },
       {
         "title": "Chapitre 15",
-        "summary": "Ryan propose à Charlotte de passer le réveillon au Cotton Club. Cette sortie à deux fait évoluer leur proximité."
+        "summary": "Au réveillon du Cotton Club, Charlotte voit Curtis jouer et rencontre Harold Ward. Malgré ses appréhensions, elle décide de saisir la possibilité de travailler dans une ville éprouvée par la crise."
       },
       {
         "title": "Chapitre 16",
-        "summary": "En 2018, Jo et Adeline poursuivent leurs échanges avec Doris, dont le petit-fils Jack et son père font momentanément revenir la conversation au présent."
+        "summary": "Jo tente d’expliquer à Adrien ce qui lui arrive. Le malentendu sur la distance qu’elle a mise entre eux s’aggrave pendant leur conversation en vidéo, et Adrien demande du temps."
       },
       {
         "title": "Chapitre 17",
-        "summary": "Une nouvelle bouleverse Jo, qui abandonne son écran et rejoint Adeline. Elle s’appuie sur sa sœur quand ses propres inquiétudes deviennent trop lourdes."
+        "summary": "Après cet appel, Jo reste en Angleterre pour poursuivre son enquête. Doris retrouve des photos de Charlotte et reprend son histoire au moment où celle-ci a commencé à travailler chez Macy’s."
       },
       {
         "title": "Chapitre 18",
-        "summary": "En 1930, Maggie prépare Charlotte à son travail et lui explique l’importance du sourire et de la présentation. Charlotte doit apprendre à se faire une place."
+        "summary": "Chez Macy’s, Maggie aide Charlotte à prendre ses marques. Charlotte continue de fréquenter Ryan et lui demande de ramener Gabriel s’il se rend en France."
       },
       {
         "title": "Chapitre 19",
-        "summary": "En juin 1930, Charlotte poste une lettre à laquelle elle a beaucoup réfléchi. Le fait d’agir lui redonne une possibilité d’espérer."
+        "summary": "Charlotte écrit en France et reçoit d’Émile une lettre lui annonçant la mort de Gabriel. Anéantie et rongée par la culpabilité, elle trouve auprès de Curtis un ami auquel parler."
       },
       {
         "title": "Chapitre 20",
-        "summary": "Charlotte se prépare avec soin avant de sortir. Au fil du chapitre, sa vie sociale et ses engagements intimes deviennent difficiles à dissocier."
+        "summary": "Charlotte reprend peu à peu goût à la vie. Elle fête ses vingt et un ans avec Ryan et Curtis, mais les dangers auxquels Ryan s’expose la poussent à vouloir le détourner de ses activités."
       },
       {
         "title": "Chapitre 21",
-        "summary": "Après une conversation avec Curtis, Charlotte reconnaît combien Ryan compte pour elle. Elle doit composer avec les conséquences de ce choix."
+        "summary": "Charlotte voit de près la violence qui entoure Ryan et lui demande enfin qui il est. Ils se séparent après un dernier baiser, incapables de concilier ce qu’ils éprouvent et le danger de leur situation."
       },
       {
         "title": "Chapitre 22",
-        "summary": "Jo se réveille dans le studio où elle séjourne avec Adeline. Le récit de Doris continue de l’occuper et redessine leur recherche."
+        "summary": "Jo et Adeline prolongent leur séjour chez les proches de Doris. Jo prend une décision au sujet de sa santé, même si Adrien demeure silencieux, et la soirée aide les deux amies à souffler."
       },
       {
         "title": "Chapitre 23",
-        "summary": "Une soirée sur la plage ouvre un moment de confidence sur les relations et la vie sentimentale dans le récit de Jo."
+        "summary": "Une soirée au bord de l’eau précède une nouvelle conversation entre Jo et Doris. En parlant des proches de Charlotte et de Curtis, Doris amène Jo à s’interroger sur l’identité du père de Doris."
       },
       {
         "title": "Chapitre 24",
-        "summary": "Après la rupture avec Ryan, Charlotte s’isole. Maggie vient la voir et mesure l’effet de la séparation sur sa santé et son quotidien."
+        "summary": "Maggie soutient Charlotte après la rupture. Des années plus tard, un article annonce la mort d’un agent infiltré, Jack O’Dell, dont Charlotte reconnaît le visage. Fuller lui explique le rôle qu’il jouait sous le nom de Ryan Dolan."
       },
       {
         "title": "Chapitre 25",
-        "summary": "Charlotte comprend que ses nausées pourraient avoir une cause plus concrète que les chocs émotionnels. La possibilité d’une grossesse change les décisions qu’elle doit prendre."
+        "summary": "Charlotte découvre qu’elle attend un enfant. Elle quitte son emploi et trouve auprès de Maggie, Curtis et Norma des appuis, alors qu’elle hésite encore à garder le bébé."
       },
       {
         "title": "Chapitre 26",
-        "summary": "Norma part chercher de l’aide tandis que Charlotte accouche. La scène donne une place centrale aux femmes qui lui viennent en aide."
+        "summary": "Charlotte met au monde Doris et tente de faire une nouvelle vie autour d’elle. Un homme se présente devant elles et Charlotte reconnaît Ryan, qu’elle croyait mort."
       },
       {
         "title": "Chapitre 27",
-        "summary": "Charlotte se retrouve face à Jack O’Dell. L’émotion de cette rencontre éclaire le récit que Doris transmettra plus tard."
+        "summary": "Jack explique sa situation à Charlotte. Elle échange avec ses proches sur le risque de le suivre, avant que le couple puisse se retrouver avec Doris et reconstruire une vie ensemble."
       },
       {
         "title": "Chapitre 28",
-        "summary": "En écoutant Doris, Jo revient sur le rôle de Jack O’Dell et sur ce que cette histoire a laissé dans leur famille."
+        "summary": "Les photographies d’Ilfracombe aident Jo à se représenter les années anglaises de Charlotte. Doris est prête à raconter ce qu’elle a compris de la peur de ses parents durant son adolescence."
       },
       {
         "title": "Chapitre 29",
-        "summary": "Le point de vue passe à Doris entre 1946 et 1957. Ses souvenirs permettent de rejoindre la période ouverte par le prologue."
+        "summary": "Doris se souvient des années d’après-guerre, des silences de ses parents et des séjours de Charlotte en France. Elle finit par envisager de retourner aux États-Unis, où vivent les amis qui ont entouré son enfance."
       },
       {
         "title": "Chapitre 30",
-        "summary": "Jo écoute Doris jusqu’au bout. Sa colère et son incompréhension mesurent la distance entre ce qu’elle croyait et ce qui lui a été transmis."
+        "summary": "De retour au présent, Jo rattache le récit de Doris à ce que lui a dit son grand-père et découvre ses liens avec Gavin. Elle retrouve Adrien et demande à Doris un dernier souvenir de Charlotte."
       },
       {
         "title": "Chapitre 31",
-        "summary": "En 1991, un moment d’émotion réunit Charlotte, Marvin et sa fille. Cette scène fait entendre une génération qui a longtemps vécu avec les suites de l’histoire."
+        "summary": "Doris revient sur un moment de la vieillesse de Charlotte, en 1991. Le souvenir met l’accent sur les liens et les joies qui ont survécu aux pertes racontées jusque-là."
       },
       {
         "title": "Chapitre 32",
-        "summary": "Jo rentre en France avec Adrien après le mariage. Leur rapprochement lui permet d’envisager l’avenir qu’elle avait jusque-là redouté."
+        "summary": "Jo rentre en France avec Adrien après le mariage. Ils cherchent à se retrouver et à construire la suite avec ce que Jo sait désormais d’elle-même et de sa famille."
       },
       {
         "title": "Épilogue",
-        "summary": "Deux mois plus tard, Jo revient près de la maison que son grand-père avait promis de lui transmettre. Elle doit désormais y prendre sa place avec ce qu’elle sait de son histoire."
+        "summary": "Deux mois plus tard, Jo et Adrien rendent visite à son grand-père. Les échanges familiaux répondent aux inquiétudes du début et donnent un autre sens à la question de l’avenir."
       }
     ],
     "review_links": [
+      "https://www.fnac.com/La-Femme-au-manteau-violet/a15596477/avis",
       "https://www.critiqueslibres.com/livre/61627-la-femme-au-manteau-violet-sabard-clarisse"
     ],
-    "editorialBadge": "jaune"
+    "editorialBadge": "jaune",
+    "shelves": [
+      {
+        "genre": "fiction",
+        "sub": "4"
+      }
+    ]
   },
   {
     "id": "sontag-amant-volcan",
@@ -205,95 +215,96 @@
     "genre": "fiction",
     "sub": 4,
     "cover": "images/couvertures/sontag-amant-volcan.webp",
-    "summary": "À Naples, le diplomate britannique William Hamilton collectionne les antiquités et observe le Vésuve. Son mariage avec Emma et la liaison de celle-ci avec Nelson se nouent dans l’Europe des guerres révolutionnaires. Sontag mêle leur histoire à une réflexion sur la passion de posséder et fait entendre, à la fin, des voix laissées en marge du récit officiel.",
+    "summary": "À Naples, l’ambassadeur britannique William Hamilton observe le Vésuve, collectionne des œuvres et accueille Emma Hart, devenue ensuite son épouse. La rencontre d’Emma avec l’amiral Nelson donne au roman son triangle amoureux. La chute de la République napolitaine et les voix des femmes qui interviennent à la fin replacent leurs choix au milieu des violences de l’époque.",
     "edition": {
       "publisher": "Christian Bourgois",
       "year": "",
       "isbn": "",
       "translator": "Sophie Bastide-Foltz",
-      "language": "Français"
+      "language": "Français",
+      "original": "1992 · The Volcano Lover"
     },
     "chapterUnit": "Chapitres",
     "chapters": [
       {
         "title": "Prologue",
-        "summary": "Une visite au marché aux puces introduit le désir de trouver, de regarder et de posséder qui traversera le roman."
+        "summary": "Une visite à un marché aux puces ouvre une réflexion sur le regard du collectionneur. Des scènes séparées par les siècles rapprochent les objets d’art, le désir de les posséder et les éruptions du Vésuve."
       },
       {
         "title": "I · Chapitre 1",
-        "summary": "Le Cavaliere retourne à son poste à Naples. Sa visite au volcan devient un moyen d’aborder sa curiosité de collectionneur et d’observateur."
+        "summary": "Au terme d’un séjour en Angleterre, le Cavaliere reprend la route de Naples avec Catherine. Dans la voiture, leurs lectures et les difficultés respiratoires de Catherine donnent à voir deux façons d’affronter le voyage."
       },
       {
         "title": "I · Chapitre 2",
-        "summary": "Le récit remonte au mariage du Cavaliere avec Catherine, dont la fortune rend sa carrière possible, et à la place que les collections prennent dans leur vie."
+        "summary": "L’histoire du mariage de William et Catherine éclaire les moyens et les habitudes du collectionneur. À Naples, celui-ci s’aventure de nuit sur le volcan et observe la lave de près, mêlant curiosité et plaisir du danger."
       },
       {
         "title": "I · Chapitre 3",
-        "summary": "Un été marqué par les manifestations du Vésuve relie l’observation du volcan au risque vécu dans la baie de Naples."
+        "summary": "Une éruption estivale et une soirée à l’opéra font alterner le spectacle de la nature et celui de la cour. Catherine réfléchit à la puissance des odeurs et à la perte qui accompagne les plaisirs impossibles à conserver."
       },
       {
         "title": "I · Chapitre 4",
-        "summary": "La vie de cour, les chasses et les visites savantes rythment un nouvel hiver. Les obligations diplomatiques se croisent avec les travaux du collectionneur."
+        "summary": "La vie de cour se poursuit entre chasses, réceptions et travaux savants. Le Cavaliere envisage d’explorer un Vésuve en sommeil et imagine, à partir de ce qu’il contemple, la possible destruction du paysage qu’il admire."
       },
       {
         "title": "I · Chapitre 5",
-        "summary": "Le séjour italien du marquis de Sade introduit un autre regard sur l’Italie et sur le milieu fréquenté par le Cavaliere."
+        "summary": "Les visiteurs étrangers donnent à voir plusieurs manières de regarder Naples. En compagnie de Bartolomeo, le Cavaliere examine les traces du volcan et cherche une explication physique à la mort de deux personnes retrouvées pétrifiées en apparence."
       },
       {
         "title": "I · Chapitre 6",
-        "summary": "William Beckford, jeune parent fortuné, rejoint le Cavaliere. Sa présence met en regard deux formes de goût et d’excès."
+        "summary": "William Beckford, parent du Cavaliere, arrive à Naples. Il partage avec Catherine des moments de musique qui la bouleversent. Après son départ, elle découvre combien il lui est difficile de retrouver l’intensité de ces instants."
       },
       {
         "title": "I · Chapitre 7",
-        "summary": "La maladie de Catherine atteint le couple. Le récit confronte la curiosité du Cavaliere à une souffrance qu’il ne peut tenir à distance."
+        "summary": "Catherine tombe gravement malade. Sa mort laisse le Cavaliere face à une solitude qu’aucune collection ne suffit à combler. Sa vie avec Catherine prend la forme d’un passé qu’il ne peut ni retrouver ni classer."
       },
       {
         "title": "II · Chapitre 1",
-        "summary": "Après le deuil, une joie inattendue vient déranger le retrait du Cavaliere. Emma bouleverse un quotidien dominé par les objets et les habitudes."
+        "summary": "Charles envoie Emma à Naples, où elle découvre que le Cavaliere doit désormais prendre soin d’elle. L’ambassadeur lui ouvre les portes de la société napolitaine, et Emma apprend à manier son pouvoir de séduction et son talent pour le spectacle."
       },
       {
         "title": "II · Chapitre 2",
-        "summary": "Les personnages regardent un volcan en activité comme un tableau vivant. La mise en scène fait se rencontrer spectacle naturel et goût des images."
+        "summary": "Les attitudes d’Emma transforment les gestes et les drapés en tableaux vivants. La performance fascine des visiteurs comme Goethe, tandis que la narration observe les cours européennes et la fragilité de leur pouvoir absolu."
       },
       {
         "title": "II · Chapitre 3",
-        "summary": "Un hiver glacial traverse l’Italie et Naples. Le cadre domestique et mondain d’Emma et du Cavaliere se transforme à l’approche des événements politiques."
+        "summary": "Le Cavaliere envisage puis assume son mariage avec Emma malgré le risque de scandale. Les réflexions sur les collections prolongent cette histoire d’attachement, en passant du désir d’acquérir à la crainte de perdre."
       },
       {
         "title": "II · Chapitre 4",
-        "summary": "Nelson entre au premier plan. Son apparence, sa réputation et l’attachement d’Emma font évoluer la relation du trio."
+        "summary": "La figure de Nelson prend forme à travers son corps blessé, sa réputation et ses rapports avec les Hamilton. Son intimité avec Emma grandit au moment où la guerre et les dangers de la traversée resserrent les liens entre eux."
       },
       {
         "title": "II · Chapitre 5",
-        "summary": "La traversée en tempête inscrit le départ de Naples dans une Méditerranée en guerre. Le voyage révèle la fragilité des positions acquises."
+        "summary": "Tempêtes et guerre entraînent le récit vers la Sicile, où les Hamilton côtoient une cour déplacée. Le lien entre Emma et Nelson se confirme sur fond de nouvelles du blocus et de la progression des forces du cardinal Ruffo."
       },
       {
         "title": "II · Chapitre 6",
-        "summary": "Le portrait de Scarpia et de la répression napolitaine rapproche le récit amoureux de la violence exercée contre les républicains."
+        "summary": "À Naples, la répression des républicains donne au récit un tour politique. La restauration monarchique, soutenue par Nelson, pose la question du traitement des prisonniers et oppose l’usage de la force à la possibilité de la clémence."
       },
       {
         "title": "II · Chapitre 7",
-        "summary": "Alors que l’histoire politique rattrape le Cavaliere, les questions de collection, de jugement et de fidélité s’entrecroisent."
+        "summary": "Les arrangements domestiques et le retour à la vie anglaise montrent le prix personnel du lien entre Emma et Nelson. Les méditations sur la politique et la collection accompagnent le déclin du Cavaliere."
       },
       {
         "title": "III · 6 avril 1803",
-        "summary": "La date recentre le récit sur les derniers moments du Cavaliere et sur les liens tissés autour de lui."
+        "summary": "Le Cavaliere aborde ses derniers moments avec ses habitudes de savant et la discipline qu’il exige de lui-même. Ses remarques sur le corps et les animaux côtoient l’aveu du désarroi qu’il éprouve quand ses appuis cèdent."
       },
       {
         "title": "IV · Chapitre 1",
-        "summary": "Catherine prend la parole et raconte ce qu’a été son mariage depuis son propre point de vue."
+        "summary": "Catherine prend la parole. Elle revient sur son mariage, ses goûts et sa relation avec la musique. Son attachement au petit portrait de William raconte une forme de collection intime."
       },
       {
         "title": "IV · Chapitre 2",
-        "summary": "La mère d’Emma évoque la vie de sa fille et la discrétion que lui a imposée sa place auprès d’elle."
+        "summary": "La mère d’Emma raconte sa fille à partir de sa propre place, souvent confondue avec celle d’une domestique. Sa fierté devant la réussite d’Emma coexiste avec le souvenir de son abandon et de sa détresse."
       },
       {
         "title": "IV · Chapitre 3",
-        "summary": "Emma revient sur son charme, sa célébrité et les histoires que d’autres ont construites à son sujet."
+        "summary": "Emma revient sur sa beauté, sur le regard du public et sur les versions cruelles de son histoire. À la fin de sa vie, elle mesure l’écart entre l’image que les autres ont faite d’elle et ce qu’elle aurait voulu pouvoir devenir."
       },
       {
         "title": "IV · Chapitre 4",
-        "summary": "La républicaine Eleonora de Fonseca Pimentel raconte, depuis sa captivité, les conséquences du renversement du traité et de la restauration napolitaine."
+        "summary": "La républicaine Eleonora de Fonseca Pimentel revient sur son arrestation et sur la fin de la République napolitaine. Sa voix fait entendre le prix politique des décisions de Nelson et des Hamilton, et clôt le roman sur un refus de l’oubli."
       }
     ],
     "review_links": [
@@ -520,42 +531,117 @@
     "id": "cela-toreros-salon",
     "title": "Toreros de salon",
     "author": "Camilo José Cela",
-    "genre": "arts",
-    "sub": 4,
+    "genre": "fiction",
+    "sub": 7,
     "cover": "images/couvertures/cela-toreros-salon.webp",
-    "summary": "Cette farce met en scène une tauromachie pratiquée sans taureau, devant un miroir, face au vent ou avec un partenaire. Entre préface, portraits et scènes théâtrales, Cela joue avec les gestes, les mots et les figures du monde de la corrida.",
+    "summary": "Sous la forme d’une farce, Camilo José Cela observe une galerie de pratiquants de la tauromachie de salon. Les épées en bois, les accessoires et les poses de l’arène deviennent les objets de brefs portraits satiriques, peuplés de personnages qui s’inventent une grandeur à leur mesure.",
     "edition": {
       "publisher": "Verdier",
       "year": 1989,
       "isbn": "2-86432-090-8",
       "translator": "Antoine Martin",
-      "language": "Français"
+      "language": "Français",
+      "original": "1963 · Toreo de salón"
     },
-    "chapterUnit": "Préface et quatre parties",
+    "chapterUnit": "Tableau par tableau",
     "chapters": [
       {
         "title": "Préface légèrement didactique",
-        "summary": "Cela décrit une pratique qui se passe d’arène et de taureau. Le partenaire, l’ombre ou le miroir suffisent à transformer la répétition des gestes en jeu de leurres."
+        "summary": "Le texte décrit des toreros qui répètent les gestes de l’arène sans taureau réel. Il replace cette pratique et ses « capitalistes » dans une Espagne populaire où se croisent entraînement, spectacle et débrouille."
       },
       {
-        "title": "Opus primum · Palaestra",
-        "summary": "Les premières pièces installent l’exercice de salon et son vocabulaire, sur un ton qui transforme le cérémonial en farce."
+        "title": "Introitus",
+        "summary": "Un parallèle avec la prestidigitation pose la difficulté de produire un effet crédible avec des moyens dérisoires. La tauromachie de salon est présentée comme un art de l’illusion."
       },
       {
-        "title": "Opus secundum · Mimi personae",
-        "summary": "La succession de personnages compose une galerie de figures autour desquelles la tauromachie de salon prend la forme d’un petit théâtre."
+        "title": "Première partie · Palæstra · Gladius, gladius, gladius…",
+        "summary": "Sept épées en bois servent à opposer les accessoires modestes des toreros de salon aux armes des figures célèbres de l’arène. Le narrateur joue avec la généalogie imaginaire de ces objets."
       },
       {
-        "title": "Opus tertium · Schola doctrinae",
-        "summary": "Ce volet met en scène l’apprentissage et prolonge la parodie didactique avec des explications de vocabulaire."
+        "title": "Première partie · Palæstra · Epistola ad amantes",
+        "summary": "Une bicyclette appuyée au mur et les danseurs des alentours conduisent le regard hors de l’arène. Le narrateur observe avec ironie les manières de séduire et de se donner en spectacle."
       },
       {
-        "title": "Opus quartum · Repraesentatio",
-        "summary": "La représentation finale rassemble des figures et des situations qui donnent corps à la farce annoncée au début du livre."
+        "title": "Première partie · Palæstra · Alvearius",
+        "summary": "La vie des abeilles sert de détour pour observer des visages et des attitudes humaines. Le portrait de Joaquín et l’évocation du passé de son père font entrer la politique et la vie ordinaire dans la galerie."
+      },
+      {
+        "title": "Première partie · Palæstra · Trappe",
+        "summary": "Le narrateur détaille des manières de manier la muleta à gauche. Le classement attribué à l’ancien banderillero Vicentico donne à l’exercice une précision volontairement savante."
+      },
+      {
+        "title": "Deuxième partie · Mimi personæ · Ave Caesar !",
+        "summary": "Le chapitre rappelle le salut du gladiateur et se moque de ceux qui le tournent en ridicule. Il imagine le pouvoir du torero dans l’espace qu’il s’est inventé."
+      },
+      {
+        "title": "Deuxième partie · Mimi personæ · Procos",
+        "summary": "Obdulio Pimentel Gutiérrez est présenté par son visage, sa vocation de vainqueur et son surnom. L’identité que lui donne le milieu des toreros de salon compte autant que son état civil."
+      },
+      {
+        "title": "Deuxième partie · Mimi personæ · Domus merdæ",
+        "summary": "La maison est décrite par ses odeurs, des moins flatteuses aux plus intimes. Le latin solennel du titre contraste avec le lieu et avec les souvenirs de toreros que le lieu fait remonter."
+      },
+      {
+        "title": "Deuxième partie · Mimi personæ · Petronius",
+        "summary": "Le narrateur observe le torero Petronio, ses bas roses et ses habitudes. Ses échanges avec Monserrat installent un portrait familier au milieu de la galerie des faux héros."
+      },
+      {
+        "title": "Deuxième partie · Mimi personæ · S.V.B.E.E.V.",
+        "summary": "Cette scène joue avec une formule de salutation latine et avec la curiosité indiscrète du spectateur. Elle rappelle, sur le ton de la plaisanterie, qu’il y a des choses que le regard n’a pas le droit de s’approprier."
+      },
+      {
+        "title": "Deuxième partie · Mimi personæ · Puer Taraconensis",
+        "summary": "Le Niño de Tarragona apparaît à travers son physique, sa voix et sa bigoterie. Ses rapports avec celle que le narrateur appelle la femme-viking rendent le portrait plus contradictoire."
+      },
+      {
+        "title": "Deuxième partie · Mimi personæ · De profundis",
+        "summary": "Les consignes données pour une photographie transforment une pose sérieuse en scène comique. Malgré les précautions, les mégots restent dans l’image, comme d’autres détails que le portrait voudrait faire disparaître."
+      },
+      {
+        "title": "Deuxième partie · Mimi personæ · In illo tempore",
+        "summary": "Rufo Sánchez adopte des poses de torero à l’ancienne. Ses manières font revivre plusieurs traditions de l’arène, même si la gloire qu’il évoque n’est déjà plus de son époque."
+      },
+      {
+        "title": "Deuxième partie · Mimi personæ · Vademecum",
+        "summary": "La tenue et la silhouette de Vademecum déclenchent une discussion sur l’allure des toreros. Le narrateur distingue la qualité de leur travail des apparences qu’on attend d’eux."
+      },
+      {
+        "title": "Troisième partie · Schola doctrinæ · Explicationes verbi gratia",
+        "summary": "Obdulio raconte des moyens d’imiter l’animal, de l’accessoire à roulettes au taureau électronique imaginé. Ces inventions poussent la logique de l’entraînement jusqu’à l’absurde."
+      },
+      {
+        "title": "Quatrième partie · Repræsentatio · Vade retro",
+        "summary": "Le narrateur discute de la place des femmes dans et autour du spectacle. Les ordres que s’échangent Sebastián Ruiz et Pepet font ensuite entendre la mécanique des répétitions."
+      },
+      {
+        "title": "Quatrième partie · Repræsentatio · Quattordigiti IX",
+        "summary": "La dynastie des Quatredoigts défile à travers ses surnoms et ses métiers. Quelques carrières dans l’arène côtoient les vies de ceux qui en sortent ou essaient simplement de s’en tirer."
+      },
+      {
+        "title": "Quatrième partie · Repræsentatio · Ludi plebeii",
+        "summary": "Luisito et Remigio illustrent la troublante ressemblance entre le torero et celui qui joue le taureau. Un petit chien suffit à bouleverser la scène et à dévoiler la fragilité de la mise en scène."
+      },
+      {
+        "title": "Quatrième partie · Repræsentatio · Laus bestiarum",
+        "summary": "Le travail du partenaire qui joue le taureau exige des charges convaincantes et réglées. Un incident qui coûte des dents à l’un des participants rappelle que le jeu peut faire mal."
+      },
+      {
+        "title": "Quatrième partie · Repræsentatio · Furor quidam",
+        "summary": "Fermín Alzórriz est un amateur dont le tempérament rend le combat difficile à simuler. Le récit le retrouve aussi en dehors de son personnage de taureau et de ses colères."
+      },
+      {
+        "title": "Quatrième partie · Repræsentatio · Ite, mimus est",
+        "summary": "La farce se clôt par le congé donné au public. Le narrateur réfléchit à ce que gagne et à ce que perd la tauromachie de salon en remplaçant le sang de l’arène par le jeu."
       }
     ],
     "review_links": [],
-    "editorialBadge": ""
+    "editorialBadge": "orange",
+    "shelves": [
+      {
+        "genre": "arts",
+        "sub": "4"
+      }
+    ]
   },
   {
     "id": "dupin-valein-raisonnement",

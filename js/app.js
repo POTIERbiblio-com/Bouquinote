@@ -1232,7 +1232,7 @@ function bindPrivateBookControls(){
   finally{button.disabled=false;}
  });
 }
-function card(b,admin=false,dest='livre'){return '<article data-ell-book-id="'+esc(b.id)+'" class="panel book'+(isHorror(b)?' horror-book':'')+'">'+(b.cover?'<img src="'+esc(b.cover)+'" alt="Couverture de '+esc(b.title)+'">':'<div class="cover">'+esc(b.title)+'</div>')+'<div><h2>'+esc(b.title)+'</h2>'+lockBadge(b)+''+horrorMark(b)+'<p>'+esc(b.author)+'</p>'+(bookYear(b)?'<p class="book-meta-line">'+esc(bookYear(b))+' · '+esc(b.edition?.publisher ?? b.publisher ?? '')+'</p>':'')+(b.privatePdf?'<p class="book-pdf-label">PDF disponible</p>':b.pdfPath?'<p class="book-pdf-label">PDF inclus · '+b.pdfPages+' pages</p>':'')+'<a class="btn" href="'+bookLink(b,dest)+'">'+(dest==='avis'?'Ma critique':'Présentation du livre')+'</a><a class="btn secondary" href="'+bookLink(b,'lire')+'">Lire</a>'+(b.quentinOnly?privateBookControls(b):catalogueControls(b))+(admin?'<a class="btn secondary" href="'+bookLink(b,'ajouter-livre')+'">Modifier</a><button class="danger" data-delete-book="'+esc(b.id)+'">Supprimer</button>':'')+'</div></article>';}
+function card(b,admin=false,dest='livre'){return '<article data-ell-book-id="'+esc(b.id)+'" class="panel book'+(isHorror(b)?' horror-book':'')+'">'+(b.cover?'<img src="'+esc(b.cover)+'" alt="Couverture de '+esc(b.title)+'">':'<div class="cover">'+esc(b.title)+'</div>')+'<div><h2>'+esc(b.title)+'</h2>'+lockBadge(b)+''+horrorMark(b)+'<p>'+esc(b.author)+'</p>'+(bookYear(b)?'<p class="book-meta-line">'+esc(bookYear(b))+' · '+esc(b.edition?.publisher ?? b.publisher ?? '')+'</p>':'')+(b.privatePdf?'<p class="book-pdf-label">PDF disponible</p>':b.pdfPath?'<p class="book-pdf-label">PDF inclus · '+b.pdfPages+' pages</p>':'')+'<a class="btn" href="'+bookLink(b,dest)+'">'+(dest==='avis'?'Ma critique':'Présentation du livre')+'</a>'+(b.catalogueSource==='notices'&&!b.pdfPath&&!b.pdf&&!b.privatePdf?'':'<a class="btn secondary" href="'+bookLink(b,'lire')+'">Lire</a>')+(b.quentinOnly?privateBookControls(b):catalogueControls(b))+(admin?'<a class="btn secondary" href="'+bookLink(b,'ajouter-livre')+'">Modifier</a><button class="danger" data-delete-book="'+esc(b.id)+'">Supprimer</button>':'')+'</div></article>';}
 function searchTerms(value) {
   return value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
     .replace(/œ/g, 'oe').replace(/æ/g, 'ae').match(/[\p{L}\p{N}]+/gu) || [];
@@ -3740,7 +3740,7 @@ async function save(){
 async function connectService(){
  if(location.protocol==='file:')return null;
  try{
-  const {auth,requestService}=await import('./request-service.js');
+  const {auth,requestService,hasQuentinAccess}=await import('./request-service.js');
   ellFirebaseAuth=auth;
   await auth.authStateReady();
   const account=auth.currentUser;
@@ -3748,8 +3748,7 @@ async function connectService(){
   editorialAdmin=account?.emailVerified===true&&['quentinmorel1912@gmail.com','juliepotier2006@gmail.com'].includes(account.email?.toLowerCase());
   if(account?.email?.trim().toLowerCase()==='quentinmorel1912@gmail.com'){
    try{
-    await account.getIdToken(account.emailVerified!==true);
-    ({quentin:catalogueManager}=await requestService('quentin-workspace',{},account));
+    catalogueManager=await hasQuentinAccess(account);
     editorialAdmin=editorialAdmin||catalogueManager;
    }catch(error){console.warn('Vérification de l’accès privé indisponible',error);}
   }
@@ -4674,7 +4673,7 @@ if(isPrivateLibrary){
  privateStatus.hidden=true;
 }
 if(catalogueManager&&$('quentin-workspace')){
- const {bindRecentReviews}=await import('./critiques-recentes.js?v=compte-20261120');
+ const {bindRecentReviews}=await import('./critiques-recentes.js?v=compte-20261130');
  bindRecentReviews({books:state.books.filter(book=>!book.quentinOnly),genres:GENRES,aliases:catalogueAliases});
 }
 if(currentPage==='mes-livres.html')await loadCatalogueSortData();
@@ -4751,6 +4750,10 @@ if ($('catalogue-search')) {
   $('catalogue-search').onreset = () => requestAnimationFrame(renderBooks);
 }
 let b=state.books.find(b=>b.id===id);
+if(b?.catalogueSource==='notices'&&!b.pdfPath&&!b.pdf&&!b.privatePdf&&$('reader-content')){
+  $('reader-content').innerHTML=bookFileActions(b,b);
+  return;
+}
 if(b&&(b.accessLevel||b.privatePdf)&&$('reader-content')){
   if(b.accessLevel>readerLevel){$('reader-content').innerHTML=bookSubscriptionOffer(b);return;}
   try{
