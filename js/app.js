@@ -4688,7 +4688,7 @@ function renderRecommendations(){
 // Accueil : des livres visibles tout de suite (nouveautés et très recherchés)
 function renderHomeShelves(){
  if(document.getElementById('home-shelves'))return;
- const anchor=document.querySelector('.ux-welcome')||document.querySelector('.cover-affiche');
+ const anchor=document.querySelector('.home-steps')||document.querySelector('.cover-affiche');
  if(!anchor)return;
  const pool=state.books.filter(book=>!book.quentinOnly&&book.cover&&!String(book.id).startsWith('demo'));
  const time=book=>Date.parse(book.addedAt||'')||0;
@@ -4700,7 +4700,8 @@ function renderHomeShelves(){
  const section=document.createElement('section');
  section.id='home-shelves';section.className='home-shelves';section.setAttribute('aria-label','Livres à découvrir');
  section.innerHTML=row('Nouveautés',recent,'mes-livres.html')+row('Très recherchés',wanted,'mes-livres.html');
- anchor.after(section);
+  anchor.after(section);
+ document.querySelector('[data-home-fallback]')?.setAttribute('hidden','');
 }
 function addGenreCounts(){
  for(const link of document.querySelectorAll('a.genre-plate, a.rayon-image')){

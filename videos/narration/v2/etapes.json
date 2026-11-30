@@ -1,4 +1,82 @@
 {
+ "chercher": {
+  "title": "Chercher un livre et le lire",
+  "steps": [
+   {
+    "path": "index.html",
+    "selector": ".cover-affiche .edition-button",
+    "page": "Accueil",
+    "label": "Le bouton « Chercher un livre »",
+    "action": "click",
+    "say": "Coucou ! En moins d’une minute, je te montre comment trouver un livre et le lire. Sur l’accueil, appuie sur le bouton Chercher un livre.",
+    "duration": 8.72,
+    "marks": [
+     0.25,
+     1.38,
+     5.52
+    ]
+   },
+   {
+    "path": "mes-livres.html",
+    "selector": "#search",
+    "page": "Chercher un livre",
+    "label": "Tape un titre ou un auteur",
+    "action": "type",
+    "text": "Marivaux",
+    "say": "Voici la barre de recherche. Tape un titre, un auteur, ou même un thème. Par exemple : Marivaux.",
+    "duration": 6.78,
+    "marks": [
+     0.25,
+     2.28,
+     5.09
+    ]
+   },
+   {
+    "path": "mes-livres.html",
+    "selector": "#books article a.btn",
+    "page": "Chercher un livre",
+    "label": "« Présentation du livre »",
+    "action": "click",
+    "say": "Les livres apparaissent juste en dessous. Sur celui qui t’intéresse, appuie sur Présentation du livre.",
+    "duration": 6.57,
+    "marks": [
+     0.25,
+     2.57
+    ]
+   },
+   {
+    "path": "@previous",
+    "selector": ".book-passport",
+    "page": "Fiche du livre",
+    "label": "La fiche du livre",
+    "action": "point",
+    "say": "Voilà la fiche du livre : sa carte d’identité, son résumé, et le résumé de chaque chapitre. De quoi savoir s’il va te plaire.",
+    "duration": 8.65,
+    "marks": [
+     0.25,
+     6.39
+    ]
+   },
+   {
+    "path": "@previous",
+    "selector": ".book-file-actions",
+    "page": "Fiche du livre",
+    "label": "Lire ou télécharger",
+    "action": "point",
+    "say": "Pour le lire, appuie sur Lire le PDF ici : il s’ouvre en plein écran. Et si tu vois un petit cadenas, c’est que ce livre fait partie d’un abonnement. Bonne lecture !",
+    "duration": 10.96,
+    "marks": [
+     0.25,
+     4.8,
+     9.53
+    ]
+   }
+  ],
+  "cta": {
+   "label": "Chercher un livre",
+   "href": "mes-livres.html"
+  }
+ },
  "genres": {
   "title": "Parcourir les genres et sous-genres",
   "steps": [
@@ -8,8 +86,15 @@
     "page": "Accueil",
     "label": "Le bouton « Genres »",
     "action": "click",
-    "say": "Bonjour ! Je vais vous montrer, tranquillement, comment trouver un livre grâce aux genres. Nous sommes sur la page d’accueil. Regardez tout en haut, dans le menu : voici le bouton Genres. On clique dessus.",
-    "duration": 12.0
+    "say": "Coucou ! Je vais te montrer comment trouver un livre grâce aux genres. On est sur l’accueil. Tout en haut, dans le menu, il y a le bouton Genres. On appuie dessus.",
+    "duration": 11.0,
+    "marks": [
+     0.25,
+     1.44,
+     4.98,
+     6.55,
+     9.52
+    ]
    },
    {
     "path": "genres.html",
@@ -17,8 +102,12 @@
     "page": "Genres",
     "label": "Ici, tous les genres du site",
     "action": "point",
-    "say": "Nous voilà sur la page des genres. Ici, vous avez tous les genres du site, rangés par familles. Chaque grande carte correspond à un genre.",
-    "duration": 8.56
+    "say": "Et voilà la page des genres. Tous les livres du site sont rangés ici, par grandes familles.",
+    "duration": 5.77,
+    "marks": [
+     0.25,
+     2.15
+    ]
    },
    {
     "path": "genres.html",
@@ -26,8 +115,11 @@
     "page": "Genres",
     "label": "Le nombre de livres de ce genre",
     "action": "point",
-    "say": "Regardez bien en haut à gauche de chaque carte. Ce petit compteur vous indique combien de livres possède le genre. Ici, par exemple, pour Romans et fiction.",
-    "duration": 10.42
+    "say": "Regarde en haut à gauche de chaque carte : ce petit compteur te dit combien de livres il y a dans le genre.",
+    "duration": 6.61,
+    "marks": [
+     0.25
+    ]
    },
    {
     "path": "genres.html",
@@ -35,8 +127,12 @@
     "page": "Genres",
     "label": "La carte « Romans et fiction »",
     "action": "click",
-    "say": "Pour découvrir ce genre, il suffit de cliquer sur sa carte. Allons-y : on clique sur Romans et fiction.",
-    "duration": 7.16
+    "say": "Pour entrer dans un genre, il suffit d’appuyer sur sa carte. Allez, on choisit Romans et fiction.",
+    "duration": 6.3,
+    "marks": [
+     0.25,
+     4.1
+    ]
    },
    {
     "path": "fiction.html",
@@ -44,8 +140,12 @@
     "page": "Romans et fiction",
     "label": "Ici, les sous-genres",
     "action": "point",
-    "say": "Parfait. Vous êtes maintenant dans le genre Romans et fiction. Chaque image que vous voyez ici est un sous-genre : roman contemporain, imaginaire, suspense, et bien d’autres.",
-    "duration": 10.76
+    "say": "Super, on est dans Romans et fiction. Chaque image, c’est un sous-genre : un rayon plus précis.",
+    "duration": 5.95,
+    "marks": [
+     0.25,
+     2.69
+    ]
    },
    {
     "path": "fiction.html",
@@ -53,8 +153,11 @@
     "page": "Romans et fiction",
     "label": "Le nombre de livres du sous-genre",
     "action": "point",
-    "say": "C’est le même principe que tout à l’heure. Sur chaque sous-genre, le compteur vous dit combien de livres il contient. Ici, pour Roman contemporain.",
-    "duration": 8.99
+    "say": "Même principe que tout à l’heure : le compteur t’indique combien de livres contient le rayon.",
+    "duration": 5.5,
+    "marks": [
+     0.25
+    ]
    },
    {
     "path": "fiction.html",
@@ -62,8 +165,11 @@
     "page": "Romans et fiction",
     "label": "Le sous-genre « Roman contemporain »",
     "action": "click",
-    "say": "On ouvre ce sous-genre en cliquant sur son image. Cliquons sur Roman contemporain.",
-    "duration": 5.49
+    "say": "On ouvre le rayon Roman contemporain, en appuyant sur son image.",
+    "duration": 4.77,
+    "marks": [
+     0.25
+    ]
    },
    {
     "path": "livres-fiction-0.html",
@@ -71,8 +177,11 @@
     "page": "Roman contemporain",
     "label": "Les livres proposés",
     "action": "point",
-    "say": "Et voilà ! Ici, vous retrouvez tous les livres proposés dans ce sous-genre, avec leur couverture, leur titre et leur auteur.",
-    "duration": 7.82
+    "say": "Et voilà tous les livres du rayon, avec leur couverture, leur titre et leur auteur.",
+    "duration": 5.31,
+    "marks": [
+     0.25
+    ]
    },
    {
     "path": "livres-fiction-0.html",
@@ -80,8 +189,12 @@
     "page": "Roman contemporain",
     "label": "« Présentation du livre »",
     "action": "click",
-    "say": "Un livre vous intéresse ? Sur sa carte, cliquez sur le bouton Présentation du livre.",
-    "duration": 5.9
+    "say": "Un livre te fait de l’œil ? Sur sa carte, appuie sur Présentation du livre.",
+    "duration": 5.49,
+    "marks": [
+     0.25,
+     2.19
+    ]
    },
    {
     "path": "@previous",
@@ -89,10 +202,19 @@
     "page": "Fiche du livre",
     "label": "La fiche complète du livre",
     "action": "point",
-    "say": "La fiche du livre s’ouvre. Vous y trouvez sa carte d’identité, le résumé, les résumés chapitre par chapitre, et le bouton pour lire le livre. Bonne découverte !",
-    "duration": 10.95
+    "say": "La fiche s’ouvre : l’identité du livre, son résumé, et ses chapitres un par un. Voilà, tu sais te promener dans les genres. À toi de jouer !",
+    "duration": 9.18,
+    "marks": [
+     0.25,
+     5.34,
+     7.88
+    ]
    }
-  ]
+  ],
+  "cta": {
+   "label": "Voir les genres",
+   "href": "genres.html"
+  }
  },
  "carnet": {
   "title": "Surligner, créer une fiche et composer un journal",
@@ -103,17 +225,27 @@
     "page": "Fiche du livre",
     "label": "« Lire le PDF ici »",
     "action": "click",
-    "say": "Bonjour ! Voyons ensemble comment surligner un passage, créer une fiche de lecture, puis composer un journal. Nous sommes sur la fiche d’un livre. Pour l’ouvrir, cliquez sur Lire le PDF ici.",
-    "duration": 12.45
+    "say": "Coucou ! On va surligner un passage, écrire une fiche de lecture, puis créer un journal. D’abord, sur la fiche du livre, appuie sur Lire le PDF ici.",
+    "duration": 10.54,
+    "marks": [
+     0.25,
+     1.45,
+     6.45
+    ]
    },
    {
     "path": "lire.html?id=notices-marivaux-jeu-amour-hasard&pdfpage=2",
     "selector": ".reader-pencils",
     "page": "Lecteur PDF",
-    "label": "Vos crayons de couleur",
+    "label": "Tes crayons de couleur",
     "action": "point",
-    "say": "Le lecteur est ouvert. Juste au-dessus de la page, voici vos crayons de couleur. Chaque couleur peut avoir un sens : idée importante, question, ressenti.",
-    "duration": 9.84
+    "say": "Le lecteur est ouvert. Juste au-dessus de la page, il y a tes crayons de couleur. Chaque couleur peut marquer un type de passage.",
+    "duration": 8.08,
+    "marks": [
+     0.25,
+     1.95,
+     5.44
+    ]
    },
    {
     "path": "lire.html?id=notices-marivaux-jeu-amour-hasard&pdfpage=2",
@@ -121,8 +253,12 @@
     "page": "Lecteur PDF",
     "label": "Choisir une couleur",
     "action": "click",
-    "say": "Choisissez une couleur en cliquant sur un crayon. Prenons le premier.",
-    "duration": 4.17
+    "say": "Choisis une couleur en appuyant sur un crayon. On prend le premier.",
+    "duration": 4.54,
+    "marks": [
+     0.25,
+     3.1
+    ]
    },
    {
     "path": "lire.html?id=notices-marivaux-jeu-amour-hasard&pdfpage=2",
@@ -130,8 +266,11 @@
     "page": "Lecteur PDF",
     "label": "Le passage sélectionné",
     "action": "select",
-    "say": "Maintenant, dans la page, faites glisser la souris sur les mots que vous voulez garder. Sur téléphone, laissez votre doigt appuyé sur le texte, puis ajustez la sélection.",
-    "duration": 10.55
+    "say": "Maintenant, fais glisser ton doigt, ou ta souris, sur les mots que tu veux garder.",
+    "duration": 4.58,
+    "marks": [
+     0.25
+    ]
    },
    {
     "path": "lire.html?id=notices-marivaux-jeu-amour-hasard&pdfpage=2",
@@ -139,18 +278,25 @@
     "page": "Lecteur PDF",
     "label": "« Surligner la sélection »",
     "action": "click",
-    "say": "Le texte est sélectionné. Cliquez sur Surligner la sélection. Le passage reste coloré dans la page.",
-    "duration": 6.92
+    "say": "C’est sélectionné ! Appuie sur Surligner la sélection : le passage reste coloré, même quand tu reviens plus tard.",
+    "duration": 7.78,
+    "marks": [
+     0.25,
+     1.83
+    ]
    },
    {
     "path": "lire.html?id=notices-marivaux-jeu-amour-hasard&pdfpage=2",
     "selector": "#reader-annotation",
     "page": "Lecteur PDF · Mon passage choisi",
-    "label": "Votre annotation",
+    "label": "Ton annotation",
     "action": "type",
     "text": "Ce passage ouvre le dialogue entre Silvia et Lisette.",
-    "say": "Un peu plus bas, dans le cadre Mon passage choisi, écrivez ce que ce passage vous inspire.",
-    "duration": 6.03
+    "say": "Un peu plus bas, dans Mon passage choisi, écris ce que ce passage te fait penser.",
+    "duration": 5.33,
+    "marks": [
+     0.25
+    ]
    },
    {
     "path": "lire.html?id=notices-marivaux-jeu-amour-hasard&pdfpage=2",
@@ -158,18 +304,26 @@
     "page": "Lecteur PDF · Mon passage choisi",
     "label": "« Enregistrer le passage »",
     "action": "click",
-    "say": "Puis cliquez sur Enregistrer le passage. Vous le retrouverez plus tard dans vos surlignages.",
-    "duration": 5.79
+    "say": "Puis appuie sur Enregistrer le passage. Tu le retrouveras dans tes surlignages.",
+    "duration": 5.22,
+    "marks": [
+     0.25,
+     2.85
+    ]
    },
    {
     "path": "lire.html?id=notices-marivaux-jeu-amour-hasard&pdfpage=2",
     "selector": "#reader-sheet-text",
     "page": "Lecteur PDF · Ma fiche de lecture",
-    "label": "Votre fiche de lecture",
+    "label": "Ta fiche de lecture",
     "action": "type",
     "text": "Observer comment l’auteur installe le récit.",
-    "say": "Descendons jusqu’à Ma fiche de lecture. Indiquez la page, ajoutez un passage, et écrivez vos notes dans ce grand cadre.",
-    "duration": 7.97
+    "say": "On descend jusqu’à Ma fiche de lecture. Note la page, et écris ton avis avec tes propres mots.",
+    "duration": 6.1,
+    "marks": [
+     0.25,
+     2.71
+    ]
    },
    {
     "path": "lire.html?id=notices-marivaux-jeu-amour-hasard&pdfpage=2",
@@ -177,8 +331,11 @@
     "page": "Lecteur PDF · Ma fiche de lecture",
     "label": "« Enregistrer la fiche »",
     "action": "click",
-    "say": "Quand c’est prêt, cliquez sur Enregistrer la fiche.",
-    "duration": 3.12
+    "say": "Quand c’est prêt, appuie sur Enregistrer la fiche.",
+    "duration": 3.05,
+    "marks": [
+     0.25
+    ]
    },
    {
     "path": "mon-espace.html",
@@ -187,8 +344,12 @@
     "label": "« Journaux »",
     "action": "click",
     "demo": true,
-    "say": "Passons au journal. Ouvrez Mon espace, puis cliquez sur Journaux.",
-    "duration": 4.19
+    "say": "Maintenant, le journal. Dans Mon espace, appuie sur Journaux.",
+    "duration": 4.4,
+    "marks": [
+     0.25,
+     1.99
+    ]
    },
    {
     "path": "journaux.html",
@@ -198,8 +359,11 @@
     "action": "type",
     "text": "Mes passages préférés",
     "demo": true,
-    "say": "Donnez d’abord un titre à votre journal.",
-    "duration": 2.89
+    "say": "Donne d’abord un titre à ton journal.",
+    "duration": 2.68,
+    "marks": [
+     0.25
+    ]
    },
    {
     "path": "journaux.html",
@@ -208,8 +372,11 @@
     "label": "Les livres à réunir",
     "action": "point",
     "demo": true,
-    "say": "Cochez ensuite le ou les livres que vous voulez réunir dans ce journal.",
-    "duration": 4.64
+    "say": "Coche ensuite les livres que tu veux réunir dedans.",
+    "duration": 3.38,
+    "marks": [
+     0.25
+    ]
    },
    {
     "path": "journaux.html",
@@ -218,10 +385,19 @@
     "label": "Créer le journal",
     "action": "click",
     "demo": true,
-    "say": "Enfin, cliquez sur le bouton de création. Votre journal est prêt, avec tous vos passages et vos notes. C’est à vous !",
-    "duration": 7.33
+    "say": "Et pour finir, appuie sur le bouton de création. Ton journal est prêt, avec tes passages et tes fiches. Bravo !",
+    "duration": 7.77,
+    "marks": [
+     0.25,
+     3.41,
+     6.68
+    ]
    }
-  ]
+  ],
+  "cta": {
+   "label": "Ouvrir le lecteur",
+   "href": "lire.html?id=demo-carnet"
+  }
  },
  "proposer": {
   "title": "Proposer un livre et suivre sa demande",
@@ -233,8 +409,14 @@
     "label": "« Proposer un livre »",
     "action": "click",
     "demo": true,
-    "say": "Bonjour ! Un livre vous manque sur le site ? Je vous montre comment le proposer. Depuis l’accueil, regardez le menu du haut et cliquez sur Proposer un livre.",
-    "duration": 9.93
+    "say": "Coucou ! Un livre te manque sur le site ? Je te montre comment le proposer. Dans le menu du haut, appuie sur Proposer un livre.",
+    "duration": 9.04,
+    "marks": [
+     0.25,
+     1.38,
+     3.46,
+     5.7
+    ]
    },
    {
     "path": "demander-un-livre.html",
@@ -243,8 +425,12 @@
     "label": "« Remplir ma proposition »",
     "action": "click",
     "demo": true,
-    "say": "Sur cette page, cliquez sur le bouton Remplir ma proposition. Si le site vous le demande, connectez-vous d’abord à votre compte.",
-    "duration": 8.09
+    "say": "Sur cette page, appuie sur Remplir ma proposition. Si on te le demande, connecte-toi d’abord à ton compte.",
+    "duration": 7.32,
+    "marks": [
+     0.25,
+     3.87
+    ]
    },
    {
     "path": "demander-un-livre.html",
@@ -254,8 +440,12 @@
     "action": "type",
     "text": "La Ferme des animaux",
     "demo": true,
-    "say": "Le formulaire s’affiche. Dans la première case, écrivez le titre exact du livre.",
-    "duration": 5.77
+    "say": "Le formulaire s’ouvre. Dans la première case, écris le titre exact du livre.",
+    "duration": 5.78,
+    "marks": [
+     0.25,
+     2.08
+    ]
    },
    {
     "path": "demander-un-livre.html",
@@ -265,8 +455,12 @@
     "action": "type",
     "text": "George Orwell",
     "demo": true,
-    "say": "Juste en dessous, indiquez le nom de l’auteur ou de l’autrice. Cela nous aide à trouver la bonne édition.",
-    "duration": 6.64
+    "say": "Juste en dessous, le nom de l’auteur ou de l’autrice. Ça nous aide à trouver la bonne édition.",
+    "duration": 5.95,
+    "marks": [
+     0.25,
+     3.47
+    ]
    },
    {
     "path": "demander-un-livre.html",
@@ -275,8 +469,12 @@
     "label": "Le genre (facultatif)",
     "action": "point",
     "demo": true,
-    "say": "Vous pouvez aussi choisir un genre et un sous-genre. Ce n’est pas obligatoire, mais cela facilite le classement.",
-    "duration": 7.31
+    "say": "Tu peux aussi choisir un genre et un sous-genre. Ce n’est pas obligatoire, mais ça aide à bien le ranger.",
+    "duration": 6.59,
+    "marks": [
+     0.25,
+     3.14
+    ]
    },
    {
     "path": "demander-un-livre.html",
@@ -285,8 +483,12 @@
     "label": "Joindre un PDF (facultatif)",
     "action": "point",
     "demo": true,
-    "say": "Plus bas, vous pouvez joindre un PDF, seulement si vous avez le droit de le partager. Vous pouvez aussi proposer le livre sans fichier.",
-    "duration": 8.39
+    "say": "Plus bas, tu peux joindre un PDF, seulement si tu as le droit de le partager. Tu peux aussi proposer le livre sans fichier.",
+    "duration": 7.6,
+    "marks": [
+     0.25,
+     4.87
+    ]
    },
    {
     "path": "demander-un-livre.html",
@@ -295,20 +497,32 @@
     "label": "« Envoyer ma proposition »",
     "action": "click",
     "demo": true,
-    "say": "Relisez vos informations, puis cliquez sur Envoyer ma proposition.",
-    "duration": 4.77
+    "say": "Relis tout, puis appuie sur Envoyer ma proposition.",
+    "duration": 3.66,
+    "marks": [
+     0.25
+    ]
    },
    {
     "path": "demander-un-livre.html",
     "selector": ".request-history-card h2",
     "page": "Proposer un livre · Mes propositions",
-    "label": "Le suivi de vos demandes",
+    "label": "Le suivi de tes demandes",
     "action": "point",
     "demo": true,
-    "say": "Pour suivre votre demande, revenez sur cette page. Dans Mes propositions, vous voyez son statut et la réponse de l’équipe. Et voilà, c’est tout simple !",
-    "duration": 9.69
+    "say": "Pour suivre ta demande, reviens sur cette page. Dans Mes propositions, tu vois son statut et la réponse de l’équipe. Et voilà, c’est tout simple !",
+    "duration": 9.35,
+    "marks": [
+     0.25,
+     3.37,
+     7.6
+    ]
    }
-  ]
+  ],
+  "cta": {
+   "label": "Proposer un livre",
+   "href": "demander-un-livre.html"
+  }
  },
  "abonnements": {
   "title": "Découvrir et comparer les abonnements",
@@ -320,8 +534,13 @@
     "label": "« Voir les 3 formules »",
     "action": "click",
     "demo": true,
-    "say": "Bonjour ! Je vous présente les formules d’abonnement du Cercle. Sur la page d’accueil, descendez jusqu’à l’encadré du Cercle et cliquez sur Voir les trois formules.",
-    "duration": 10.08
+    "say": "Coucou ! Je te présente les formules du Cercle. Sur l’accueil, dans l’encadré du Cercle, appuie sur Voir les trois formules.",
+    "duration": 8.61,
+    "marks": [
+     0.25,
+     1.45,
+     4.05
+    ]
    },
    {
     "path": "le-cercle.html",
@@ -330,8 +549,12 @@
     "label": "« Explorer les formules »",
     "action": "click",
     "demo": true,
-    "say": "Vous voici sur la page du Cercle. Cliquez sur Explorer les formules pour descendre jusqu’aux cartes.",
-    "duration": 6.32
+    "say": "Bienvenue sur la page du Cercle. Appuie sur Explorer les formules pour descendre jusqu’aux cartes.",
+    "duration": 6.3,
+    "marks": [
+     0.25,
+     2.52
+    ]
    },
    {
     "path": "le-cercle.html",
@@ -340,8 +563,12 @@
     "label": "La formule Découverte",
     "action": "point",
     "demo": true,
-    "say": "Voici la première formule, Découverte. Sur la carte, vous trouvez son nom, son prix par mois, et la liste de ses avantages.",
-    "duration": 8.29
+    "say": "Voici la première formule : Découverte. Sur la carte, tu trouves son nom, son prix par mois, et la liste de ses avantages.",
+    "duration": 7.97,
+    "marks": [
+     0.25,
+     3.05
+    ]
    },
    {
     "path": "le-cercle.html",
@@ -350,8 +577,12 @@
     "label": "La formule Passion",
     "action": "point",
     "demo": true,
-    "say": "Au milieu, la formule Passion, le coup de cœur. Prenez le temps de lire ses avantages.",
-    "duration": 5.66
+    "say": "Au milieu, la formule Passion, notre coup de cœur. Prends le temps de lire ses avantages.",
+    "duration": 5.68,
+    "marks": [
+     0.25,
+     3.42
+    ]
    },
    {
     "path": "le-cercle.html",
@@ -360,8 +591,11 @@
     "label": "La formule Illimité",
     "action": "point",
     "demo": true,
-    "say": "À droite, la formule Illimité, pour avoir toute la bibliothèque sans limites.",
-    "duration": 4.98
+    "say": "Et à droite, la formule Illimité, pour avoir toute la bibliothèque, sans limites.",
+    "duration": 5.09,
+    "marks": [
+     0.25
+    ]
    },
    {
     "path": "le-cercle.html",
@@ -370,8 +604,11 @@
     "label": "« Comparer les avantages »",
     "action": "click",
     "demo": true,
-    "say": "Pour voir les différences côte à côte, cliquez sur Comparer les avantages.",
-    "duration": 4.89
+    "say": "Pour voir les différences côte à côte, appuie sur Comparer les avantages.",
+    "duration": 4.73,
+    "marks": [
+     0.25
+    ]
    },
    {
     "path": "le-cercle.html",
@@ -380,8 +617,12 @@
     "label": "Le tableau comparatif",
     "action": "point",
     "demo": true,
-    "say": "Le tableau compare toutes les formules, ligne par ligne. Sur téléphone, faites-le glisser vers la gauche pour voir les autres colonnes.",
-    "duration": 8.07
+    "say": "Le tableau compare les formules ligne par ligne. Sur téléphone, fais-le glisser vers la gauche pour voir les autres colonnes.",
+    "duration": 7.43,
+    "marks": [
+     0.25,
+     3.06
+    ]
    },
    {
     "path": "le-cercle.html",
@@ -390,9 +631,18 @@
     "label": "Le bouton « Souscrire »",
     "action": "point",
     "demo": true,
-    "say": "Quand vous avez choisi, utilisez le bouton Souscrire de la formule. Le montant est toujours affiché avant la validation. Bonne lecture !",
-    "duration": 8.67
+    "say": "Quand tu as choisi, utilise le bouton Souscrire de la formule. Le montant est toujours affiché avant la validation. Bonne lecture !",
+    "duration": 9.04,
+    "marks": [
+     0.25,
+     4.19,
+     7.61
+    ]
    }
-  ]
+  ],
+  "cta": {
+   "label": "Voir les formules",
+   "href": "le-cercle.html#formules"
+  }
  }
 }

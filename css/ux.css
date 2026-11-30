@@ -107,3 +107,35 @@ body.ux-immersive .ux-help{display:none}
 .book-locked-explain a{color:#8b2f62;font-weight:800}
 .card-locked{border-style:dashed!important}
 @media (min-width:701px){.ux-welcome-steps img{aspect-ratio:16/10}.ux-welcome-steps{max-width:960px;margin-left:auto;margin-right:auto}}
+
+/* ---- Accueil v3 : promesse, 3 étapes aérées, fin de page ---- */
+.cover-promise{margin:.5rem 0 .2rem;max-width:30ch;font-size:clamp(1rem,2.4vw,1.2rem);line-height:1.4;font-weight:600;color:#5a3550}
+.home-steps{box-sizing:border-box;max-width:min(1000px,100%);margin:2.2rem auto 1.4rem;padding:0 .2rem}
+.home-steps-head{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;margin-bottom:1rem}
+.home-steps h2{margin:0;font-family:Caveat,"Segoe Print",cursive;font-size:clamp(1.9rem,5vw,2.6rem);line-height:1;color:#5f2c4b}
+.home-steps-head a{color:#7b2d5a;font-weight:800;text-decoration:none;white-space:nowrap}
+.home-steps ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1rem,3vw,2rem);margin:0;padding:0;list-style:none}
+.home-steps li a{display:flex;flex-direction:column;align-items:center;gap:.7rem;text-align:center;color:#3e2433;text-decoration:none}
+.home-steps img{width:clamp(96px,14vw,150px);height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;border:5px solid #fff;box-shadow:0 6px 16px #5f2c4b26;transition:transform .25s}
+.home-steps li:nth-child(2) img{transform:rotate(3deg)}
+.home-steps li a:hover img,.home-steps li a:focus-visible img{transform:scale(1.05) rotate(-2deg)}
+.home-steps li a>span{display:grid;justify-items:center;gap:.15rem}
+.home-steps b{display:grid;place-items:center;width:1.7rem;height:1.7rem;border-radius:50%;background:#5f2c4b;color:#fff;font-family:Caveat,cursive;font-size:1.2rem;line-height:1}
+.home-steps strong{font-family:Caveat,"Segoe Print",cursive;font-size:clamp(1.45rem,3vw,1.75rem);line-height:1.05;color:#5f2c4b}
+.home-steps small{color:#6d5262;font-size:.92rem}
+@media (max-width:700px){
+ .home-steps{margin:1.6rem 0 .8rem}
+ .home-steps ol{grid-template-columns:none;gap:.55rem}
+ .home-steps li a{flex-direction:row;text-align:left;gap:.9rem;padding:.25rem 0}
+ .home-steps img{width:64px;border-width:3px;flex:none}
+ .home-steps li a>span{grid-template-columns:auto 1fr;justify-items:start;align-items:center;column-gap:.5rem;row-gap:0}
+ .home-steps b{width:1.45rem;height:1.45rem;font-size:1rem}
+ .home-steps small{grid-column:2}
+}
+.page-accueil .home-tuto{width:100%;max-width:900px;margin:0 auto;box-sizing:border-box}
+.page-accueil .artist-cinema:has(.home-tuto){grid-template-columns:minmax(0,1fr)}
+.home-about{box-sizing:border-box;max-width:760px;margin:2rem auto 1rem;padding:0 .4rem;text-align:center;color:#6d5262;font-size:.92rem;line-height:1.55}
+.home-about a{color:#7b2d5a}
+.ux-share{border:0;background:none;padding:.3rem .2rem;color:#7b2d5a;font:inherit;font-weight:800;text-decoration:underline;cursor:pointer}
+[data-home-fallback][hidden]{display:none!important}
+@media (max-width:700px){.page-accueil .cover-affiche .edition-text-link{display:none}}

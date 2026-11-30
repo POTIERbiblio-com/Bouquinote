@@ -10,7 +10,7 @@
 
 <link rel="icon" type="image/png" sizes="192x192" href="images/raccourci-192.png?v=livre-20261120"><link rel="apple-touch-icon" sizes="180x180" href="images/raccourci-apple.png?v=livre-20261120">
 <meta property="og:site_name" content="Entre les lignes Biblio">
-<link rel="stylesheet" href="css/ux.css?v=5">
+<link rel="stylesheet" href="css/ux.css?v=6"><link rel="stylesheet" href="css/tutoriels-guides.css?v=v3-20261130">
 </head>
 <body class="page-accueil atelier-page">
 <a class="skip-link" href="#contenu">Aller au contenu</a>
@@ -41,23 +41,23 @@
   <div class="cover-lettering">
     <p class="cover-byline">Bibliothèque numérique &amp; carnet de lecture</p>
     <h1 id="cover-title">Entre<br><span>les lignes</span></h1>
+    <p class="cover-promise">Trouve un livre, lis-le ici, surligne et garde tes notes.</p>
     <div class="edition-cover-actions">
       <a class="edition-button" href="mes-livres.html">Chercher un livre <span aria-hidden="true">↗</span></a>
       <a class="edition-text-link" href="genres.html">Parcourir les genres <span aria-hidden="true">↗</span></a>
-      <button type="button" class="btn secondary" id="share-library">Partager la bibliothèque</button>
-      <span id="share-library-status" role="status"></span>
     </div>
   </div>
 </section>
-<aside class="ell-cercle-mini" aria-label="Découvrir les abonnements"><div class="copy"><img src="images/carnet-illustre/lecture-rose.jpg" alt="" loading="lazy" decoding="async"><div><span class="ell-cercle-sticker">✦ Le Cercle</span> <span class="bubble">Tes lectures, ton univers ♡</span></div></div><a class="ell-cercle-action" href="le-cercle.html">Voir les 3 formules ↗</a></aside>
-<nav class="cover-strip" aria-label="Parcours du site"><ul>
-  <li><a href="genres.html"><img src="images/collage/etagere-romance.jpg" alt="" loading="lazy"><span>Les rayons</span></a></li>
-  <li><a href="lecture.html"><img src="images/carnet-illustre/lecture-rose.jpg" alt="" loading="lazy"><span>Lecture</span></a></li>
-  <li><a href="critiques.html"><img src="images/atelier/revue-ouverte.jpg" alt="" loading="lazy"><span>Critiques</span></a></li>
-  <li><a href="mon-espace.html"><img src="images/atelier/carnets-sous-les-pieds.jpg" alt="" loading="lazy"><span>Mon espace</span></a></li>
-</ul></nav>
-<div class="site-section featured-library" aria-labelledby="featured-title">
-<p>Entre les lignes Biblio est une bibliothèque numérique pour découvrir des livres, explorer les genres littéraires et organiser ses lectures dans un carnet personnel. Retrouvez le <a href="mes-livres.html">catalogue de livres numériques</a> et les <a href="aide.html">guides du lecteur PDF</a>.</p>
+<section class="home-steps" aria-labelledby="home-steps-title">
+  <div class="home-steps-head"><h2 id="home-steps-title">Comment ça marche&nbsp;?</h2><a href="#cinema">▶ Tutoriel</a></div>
+  <ol>
+    <li><a href="genres.html"><img src="images/carnet-illustre/loupe.jpg" alt="" width="160" height="160" decoding="async"><span><b>1</b><strong>Trouve un livre</strong><small>Par genre ou par titre</small></span></a></li>
+    <li><a href="mes-livres.html"><img src="images/carnet-illustre/lecture-rose.jpg" alt="" width="160" height="160" decoding="async"><span><b>2</b><strong>Lis-le ici</strong><small>En plein écran, surligne</small></span></a></li>
+    <li><a href="mon-espace.html"><img src="images/atelier/carnets-et-monde.jpg" alt="" width="160" height="160" decoding="async"><span><b>3</b><strong>Garde tout</strong><small>Tes notes dans Mon espace</small></span></a></li>
+  </ol>
+</section>
+<div class="site-section featured-library" data-home-fallback aria-labelledby="featured-title">
+
 <div class="shelf-heading"><h2 id="featured-title">L’étagère du moment</h2><a class="editorial-link" href="mes-livres.html">Voir le catalogue ↗</a></div>
 <div class="featured-grid">
 <div class="site-article featured-item">
@@ -123,27 +123,25 @@
 </div>
 </div>
 <section class="artist-cinema" id="cinema" aria-labelledby="cinema-title">
- <div class="artist-cinema-heading"><h2 id="cinema-title">Chercher un livre et lire son PDF</h2></div>
- <div class="tele-scene">
-   <div class="tele-cadre">
-    <img class="tele-boitier" src="images/carnet-video/tele-rose.png" alt="" loading="lazy">
-    <video class="tele-ecran" controls preload="metadata" playsinline poster="images/carnet-video/loupe-rose.png" aria-label="Chercher un livre et lire son PDF">
-      <source src="videos/chercher-livre-et-lire.mp4?v=voix-3" type="video/mp4"><track kind="captions" srclang="fr" label="Français" src="videos/chercher-livre-et-lire.vtt?v=voix-3">
-      <a href="videos/chercher-livre-et-lire.mp4?v=voix-3">Ouvrir le tutoriel de recherche</a>
-    </video>
-   </div>
- </div>
+ <div class="artist-cinema-heading"><h2 id="cinema-title">Regarde comment ça marche</h2></div>
+ <div class="tuto-tv tuto-tv-rose home-tuto"><div class="tuto-tv-screen"><div class="tutorial-guide" data-tutorial="chercher"></div></div></div>
  <div class="artist-programme">
-  <p class="artist-kicker">Tutoriel · 33 secondes</p>
+  <p class="artist-kicker">Tutoriel guidé · moins d’une minute</p>
   <div class="cinema-step-links"><a href="mes-livres.html">Chercher un livre ↗</a><a href="lire.html?id=demo-carnet">Essayer le lecteur ↗</a><a href="ressources.html#tutoriels-du-site">Autres tutoriels ↗</a></div>
-  <details><summary>Lire les étapes de la vidéo</summary><ol>
+  <details><summary>Lire les étapes</summary><ol>
     <li>Ouvre Chercher un livre. Saisis un titre ou un auteur, ou utilise le genre, le sous-genre, la langue et l’accès au PDF.</li>
     <li>Choisis Présentation du livre et ouvre ses résumés ou ses liens vers les critiques.</li>
     <li>Ouvre le lecteur ou clique sur Télécharger le PDF si ton compte te donne accès au fichier.</li>
   </ol></details>
  </div>
- </section></div>
-<script type="text/javascript" src="js/app.js?v=cadenas-20261130">
+ </section>
+<aside class="ell-cercle-mini" aria-label="Découvrir les abonnements"><div class="copy"><img src="images/carnet-illustre/lecture-rose.jpg" alt="" loading="lazy" decoding="async"><div><span class="ell-cercle-sticker">✦ Le Cercle</span> <span class="bubble">Tes lectures, ton univers ♡</span></div></div><a class="ell-cercle-action" href="le-cercle.html">Voir les 3 formules ↗</a></aside>
+<section class="home-about" aria-label="À propos">
+<p>Entre les lignes Biblio est une bibliothèque numérique pour découvrir des livres, explorer les genres littéraires et organiser ses lectures dans un carnet personnel. Retrouvez le <a href="mes-livres.html">catalogue de livres numériques</a> et les <a href="aide.html">guides du lecteur PDF</a>.</p>
+<p><button type="button" class="ux-share" id="share-library">Partager le site ↗</button> <span id="share-library-status" role="status"></span></p>
+</section>
+</div>
+<script type="text/javascript" src="js/app.js?v=accueil-20261130">
 </script>
 <script>if("serviceWorker" in navigator)window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));</script><script>
 const shareLibrary=document.getElementById('share-library');
@@ -157,6 +155,6 @@ shareLibrary?.addEventListener('click',async()=>{
 });
 </script>
 <script src="js/quentin-nav.js?v=1" type="module"></script>
-<script src="js/ux.js?v=4" defer></script>
+<script src="js/ux.js?v=5" defer></script><script type="module" src="js/tutoriels-guides.js?v=v3-20261130"></script>
 </body>
 </html>

@@ -82,29 +82,8 @@
   help.className='ux-help';help.href='ressources.html#tutoriels-du-site';
   help.innerHTML='<span aria-hidden="true">?</span><small>Aide</small>';
   help.setAttribute('aria-label','Besoin d’aide ? Voir les tutoriels');help.title='Besoin d’aide ? Voir les tutoriels';
-  if(!/ressources\.html$/.test(location.pathname))document.body.append(help);
+  if(!/ressources\.html$/.test(location.pathname)&&window.self===window.top)document.body.append(help);
   const page=location.pathname.split('/').pop()||'index.html';
-  let seen=false;try{seen=localStorage.getItem('ell_bienvenue_vue')==='1';}catch{}
-  if(page==='index.html'&&!seen){
-   const hero=document.querySelector('.cover-affiche')||document.querySelector('main section, .site-main section');
-   if(hero){
-    const card=document.createElement('section');
-    card.className='ux-welcome';card.setAttribute('aria-labelledby','ux-welcome-title');
-    card.innerHTML='<button type="button" class="ux-welcome-close" aria-label="Fermer ce guide">✕</button>'
-     +'<div class="ux-welcome-head"><span class="ux-welcome-sticker">✦ Première visite</span><h2 id="ux-welcome-title">Ton carnet de route</h2><p>Trois gestes pour commencer à lire entre les lignes.</p></div>'
-     +'<ol class="ux-welcome-steps">'
-     +'<li><a href="genres.html"><span class="ux-tape"></span><img src="images/carnet-illustre/loupe.jpg" alt="" loading="lazy" decoding="async"><b>1</b><strong>Trouve un livre</strong><span>Parcours les genres ou cherche un titre.</span></a></li>'
-     +'<li><a href="mes-livres.html"><span class="ux-tape"></span><img src="images/carnet-illustre/lecture-rose.jpg" alt="" loading="lazy" decoding="async"><b>2</b><strong>Lis-le ici</strong><span>En plein écran : surligne et annote.</span></a></li>'
-     +'<li><a href="mon-espace.html"><span class="ux-tape"></span><img src="images/atelier/carnets-et-monde.jpg" alt="" loading="lazy" decoding="async"><b>3</b><strong>Garde tout</strong><span>Tes notes t’attendent dans Mon espace.</span></a></li>'
-     +'</ol>'
-     +'<div class="ux-welcome-actions"><a class="btn" href="genres.html">Commencer par les genres</a><a class="ux-welcome-link" href="ressources.html#tutoriels-du-site">▶ Voir un tutoriel de 30 s</a></div>'
-     +'<img class="ux-welcome-deco ux-deco-1" src="images/carnet-illustre/sticker-etoile.svg" alt=""><img class="ux-welcome-deco ux-deco-2" src="images/carnet-illustre/sticker-coeur.svg" alt="">';
-    card.querySelector('.ux-welcome-close').onclick=()=>{try{localStorage.setItem('ell_bienvenue_vue','1');}catch{}card.remove();};
-    card.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{try{localStorage.setItem('ell_bienvenue_vue','1');}catch{}}));
-    hero.after(card);
-   }
-  }
-
   const scan=()=>{
    document.querySelectorAll('.genre-book-count').forEach(markEmpty);
    quicknav();external(document);
