@@ -220,6 +220,14 @@ watchAdministration({status:message,onClosed(){
   message.textContent='Compte administrateur vérifié. Tu peux publier le livre.';
 }});
 
+// Make native validation failures visible even inside collapsed optional sections.
+form.addEventListener('invalid',event=>{
+  const field=event.target;
+  const panel=field.closest('details');
+  if(panel)panel.open=true;
+  message.textContent='Publication impossible : '+(field.labels?.[0]?.textContent.trim()||field.name)+' — '+field.validationMessage;
+  message.scrollIntoView({block:'center',behavior:'smooth'});
+},true);
 form.onsubmit=async event=>{
   event.preventDefault();
   const account=auth.currentUser;
@@ -241,10 +249,12 @@ form.onsubmit=async event=>{
     return;
   }
   if((!editId||pdf?.size||cover?.size)&&!values.get('rights')){message.textContent='Confirme les droits pour les fichiers ajoutés.';return;}
-  if(!account||auth.currentUser?.uid!==account.uid)return;
+  if(!account||auth.currentUser?.uid!==account.uid){message.textContent='Session expirée. Reconnecte-toi avant de publier.';message.scrollIntoView({block:'center'});return;}
   if(!draft||draft.privateSelection!==privateSelection)draft={id:editId||'edition-'+crypto.randomUUID(),pdf:null,cover:null,privateSelection};
   const publication=draft;
   submit.disabled=true;
+  message.textContent='Publication en cours…';
+  message.scrollIntoView({block:'center',behavior:'smooth'});
   const payload=Object.fromEntries([...values].filter(([name,value])=>typeof value==='string'&&!/^(chapter-|edition-)/.test(name)));
   payload.removeCover=values.has('removeCover');
   payload.edition=Object.fromEntries([...values].filter(([name])=>name.startsWith('edition-')).map(([name,value])=>[name.slice(8),value]));
@@ -301,6 +311,6 @@ form.onsubmit=async event=>{
       }
     }
     location.assign(destination);
-  }catch(error){if(auth.currentUser?.uid===account.uid)message.textContent=error.message;}
+  }catch(error){if(auth.currentUser?.uid===account.uid){message.textContent='Publication impossible : '+(error.message||String(error));message.scrollIntoView({block:'center',behavior:'smooth'});}}
   finally{submit.disabled=false;}
 };
