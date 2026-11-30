@@ -1139,7 +1139,7 @@ function isHorror(book) {
 }
 function horrorMark(book) {
   if (!isHorror(book)) return '';
-  return '<span class="horror-book-mark"><img class="horror-book-sticker" src="images/carnet-illustre/frisson-rose.jpg" alt="">Rayon Horreur</span>';
+  return '<span class="horror-book-mark"><img loading="lazy" decoding="async" class="horror-book-sticker" src="images/carnet-illustre/frisson-rose.jpg" alt="">Rayon Horreur</span>';
 }
 const accessLabels=['','Jaune · Découverte','Orange · Passion','Rouge · Illimité'];
 const accessColors=['','#fbec9a','#ffcc9f','#f4a7b0'];
@@ -1160,7 +1160,7 @@ function bookSubscriptionOffer(book){
  if(!document.querySelector('link[href*="livres-cercle.css"]')){
   const sheet=document.createElement('link');sheet.rel='stylesheet';sheet.href=siteHref('css/livres-cercle.css');document.head.append(sheet);
  }
- return '<aside class="cercle-book-offer cercle-book-offer-'+level+'"><img src="'+esc(assetHref('images/atelier/revue-ouverte.jpg'))+'" alt=""><div>'+planLock(level)+'<h2>Ce livre fait partie du Cercle</h2><p>Retrouve cette lecture dans la formule <strong>'+plans[level]+'</strong>'+(level<3?' et les formules supérieures':'')+'.</p><a class="btn" href="'+siteHref('le-cercle.html#comparatif')+'">Découvrir les formules ↗</a></div></aside>';
+ return '<aside class="cercle-book-offer cercle-book-offer-'+level+'"><img loading="lazy" decoding="async" src="'+esc(assetHref('images/atelier/revue-ouverte.jpg'))+'" alt=""><div>'+planLock(level)+'<h2>Ce livre fait partie du Cercle</h2><p>Retrouve cette lecture dans la formule <strong>'+plans[level]+'</strong>'+(level<3?' et les formules supérieures':'')+'.</p><a class="btn" href="'+siteHref('le-cercle.html#comparatif')+'">Découvrir les formules ↗</a></div></aside>';
 }
 function editorialControl(book){return siteHref('admin-catalogue.html?livre='+encodeURIComponent(book.accessBookId||book.id)+'#catalogue-access-admin');}
 function catalogueControls(book){
@@ -1232,7 +1232,7 @@ function bindPrivateBookControls(){
   finally{button.disabled=false;}
  });
 }
-function card(b,admin=false,dest='livre'){return '<article data-ell-book-id="'+esc(b.id)+'" class="panel book'+(isHorror(b)?' horror-book':'')+'">'+(b.cover?'<img src="'+esc(b.cover)+'" alt="Couverture de '+esc(b.title)+'">':'<div class="cover">'+esc(b.title)+'</div>')+'<div><h2>'+esc(b.title)+'</h2>'+lockBadge(b)+''+horrorMark(b)+'<p>'+esc(b.author)+'</p>'+(bookYear(b)?'<p class="book-meta-line">'+esc(bookYear(b))+' · '+esc(b.edition?.publisher ?? b.publisher ?? '')+'</p>':'')+(b.privatePdf?'<p class="book-pdf-label">PDF disponible</p>':b.pdfPath?'<p class="book-pdf-label">PDF inclus · '+b.pdfPages+' pages</p>':'')+'<a class="btn" href="'+bookLink(b,dest)+'">'+(dest==='avis'?'Ma critique':'Présentation du livre')+'</a>'+(b.catalogueSource==='notices'&&!b.pdfPath&&!b.pdf&&!b.privatePdf&&!canOpenEncrypted(b)?'':'<a class="btn secondary" href="'+bookLink(b,'lire')+'">Lire</a>')+(b.quentinOnly?privateBookControls(b):catalogueControls(b))+(admin?'<a class="btn secondary" href="'+bookLink(b,'ajouter-livre')+'">Modifier</a><button class="danger" data-delete-book="'+esc(b.id)+'">Supprimer</button>':'')+'</div></article>';}
+function card(b,admin=false,dest='livre'){return '<article data-ell-book-id="'+esc(b.id)+'" class="panel book'+(isHorror(b)?' horror-book':'')+'">'+(b.cover?'<img loading="lazy" decoding="async" src="'+esc(b.cover)+'" alt="Couverture de '+esc(b.title)+'">':'<div class="cover">'+esc(b.title)+'</div>')+'<div><h2>'+esc(b.title)+'</h2>'+lockBadge(b)+''+horrorMark(b)+'<p>'+esc(b.author)+'</p>'+(bookYear(b)?'<p class="book-meta-line">'+esc(bookYear(b))+' · '+esc(b.edition?.publisher ?? b.publisher ?? '')+'</p>':'')+(b.privatePdf?'<p class="book-pdf-label">PDF disponible</p>':b.pdfPath?'<p class="book-pdf-label">PDF inclus · '+b.pdfPages+' pages</p>':'')+'<a class="btn" href="'+bookLink(b,dest)+'">'+(dest==='avis'?'Ma critique':'Présentation du livre')+'</a>'+(b.catalogueSource==='notices'&&!b.pdfPath&&!b.pdf&&!b.privatePdf&&!canOpenEncrypted(b)?'':'<a class="btn secondary" href="'+bookLink(b,'lire')+'">Lire</a>')+(b.quentinOnly?privateBookControls(b):catalogueControls(b))+(admin?'<a class="btn secondary" href="'+bookLink(b,'ajouter-livre')+'">Modifier</a><button class="danger" data-delete-book="'+esc(b.id)+'">Supprimer</button>':'')+'</div></article>';}
 function searchTerms(value) {
   return value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
     .replace(/œ/g, 'oe').replace(/æ/g, 'ae').match(/[\p{L}\p{N}]+/gu) || [];
@@ -1438,7 +1438,7 @@ let service=null,remoteVersion=null,pendingWrites=0,adminEnabled=false,readerCon
 const LEGEND_DEFAULT={'#f4df9c':'Idée importante','#eed0de':'Ressenti','#dbe8cf':'À approfondir','#dfd4f0':'Question','#bcdfee':'À retenir','#f6cdb0':'Citation'};
 const BOOK_ART={liv0003:['jardin-secret.jpg','Un passage secret'],liv0006:['train-fleuri.jpg','L’envie de se lancer'],liv0007:['telephone-rose.jpg','Parlons argent'],liv0008:['chuchotement.jpg','Trouver sa voix'],liv0009:['regard-curieux.jpg','Entre les lignes'],liv0010:['ampoule-etoiles.jpg','Faire un premier pas'],liv0011:['lecteur-journal.jpg','À plusieurs, plus loin'],liv0012:['carnets-et-monde.jpg','Un équilibre à inventer'],liv0013:['soucoupes-pastel.jpg','D’où vient notre monde ?'],liv0014:['tiroir-imaginaire.jpg','Ce que l’on fait grandir']};
 function assetHref(path){return typeof previewAsset==='function'?previewAsset(path):path;}
-function smallCover(b){return b?.cover?'<img class="trace-cover" src="'+esc(assetHref(b.cover))+'" alt="Couverture de '+esc(b.title)+'">':'<img class="trace-cover trace-cover-drawing" src="'+esc(assetHref('images/objets/livre-ouvert.svg'))+'" alt="">';}
+function smallCover(b){return b?.cover?'<img loading="lazy" decoding="async" class="trace-cover" src="'+esc(assetHref(b.cover))+'" alt="Couverture de '+esc(b.title)+'">':'<img loading="lazy" decoding="async" class="trace-cover trace-cover-drawing" src="'+esc(assetHref('images/objets/livre-ouvert.svg'))+'" alt="">';}
 function wordsInPaper(text){return String(text).split(/\s+/).map((w,i)=>'<span class="cut-word cut-word-'+i%3+'">'+esc(w)+'</span>').join(' ');}
 function localReception(book){
  return '<section id="critiques-du-livre" class="reader-reception scrapbook-rating" data-reader-reviews><h2>'+wordsInPaper(book.quentinOnly?'Ma critique privée':'Critiques des lecteurs')+'</h2><p data-reader-reviews-content role="status">Chargement des critiques…</p><a class="editorial-link" href="'+bookLink(book,'avis')+'">Écrire ou modifier ma critique ↗</a></section>';
@@ -1488,7 +1488,7 @@ async function refreshReaderReviews(book){
 }
 
 function externalReception(b){const e=b.external;if(!e||!Number.isFinite(e.rating)||!Number.isFinite(e.count)||e.count<=0)return '';const scope={liv0006:'Édition 2020 · PDF 2019',liv0007:'Œuvre · plusieurs éditions',liv0009:'Œuvre · plusieurs éditions',liv0012:'Une fiche de ce titre',liv0013:'Édition 2022 · PDF 2015',liv0019:'Œuvre originale · PDF extrait',liv0021:'Œuvre · plusieurs éditions'}[b.id]||'';
-return '<section class="external-reception scrapbook-rating"><img class="rating-drawing" src="'+esc(assetHref('images/objets/medaillon.svg'))+'" alt=""><p class="artist-kicker">Les étoiles venues d’ailleurs</p><h2>'+esc(e.site)+'</h2><p class="rating-value">'+formatNumber(e.rating)+' <small>/ 5</small></p>'+starLine(e.rating)+'<div class="rating-tallies"><span><b>'+formatNumber(e.count)+'</b> '+(e.count===1?'note':'notes')+'</span>'+(e.comments!==null?'<span><b>'+formatNumber(e.comments)+'</b> '+(e.comments===1?'critique':'critiques')+'</span>':'')+'</div>'+'<a class="editorial-link" href="'+esc(e.url)+'" target="_blank" rel="noopener">Lire les avis sur '+esc(e.site.replace(' — avis clients',''))+' ↗</a></section>';}
+return '<section class="external-reception scrapbook-rating"><img loading="lazy" decoding="async" class="rating-drawing" src="'+esc(assetHref('images/objets/medaillon.svg'))+'" alt=""><p class="artist-kicker">Les étoiles venues d’ailleurs</p><h2>'+esc(e.site)+'</h2><p class="rating-value">'+formatNumber(e.rating)+' <small>/ 5</small></p>'+starLine(e.rating)+'<div class="rating-tallies"><span><b>'+formatNumber(e.count)+'</b> '+(e.count===1?'note':'notes')+'</span>'+(e.comments!==null?'<span><b>'+formatNumber(e.comments)+'</b> '+(e.comments===1?'critique':'critiques')+'</span>':'')+'</div>'+'<a class="editorial-link" href="'+esc(e.url)+'" target="_blank" rel="noopener">Lire les avis sur '+esc(e.site.replace(' — avis clients',''))+' ↗</a></section>';}
 
 // PDF chiffrés réservés au compte de Quentin : illisibles pour les autres visiteurs.
 function quentinClient(){return String(ellUser?.email||'').trim().toLowerCase()==='quentinmorel1912@gmail.com';}
@@ -1533,7 +1533,7 @@ function bookFileActions(book, meta) {
   const download = pdf ? `<a class="book-file-action file-download" data-count-download="${esc(book.id)}" href="${esc(pdf)}" ${meta.pdfPath&&!meta.pdf?`data-pdf-link="${esc(meta.pdfPath)}"`:''} download="${esc(fileName)}">
     <span class="file-glyph download-glyph" aria-hidden="true"></span><span><strong>Télécharger le PDF</strong><small>${esc(downloadHint)}</small></span></a>` : '';
   const reader = pdf || book.text ? `<a class="book-file-action file-open" href="${esc(siteHref('lire.html?id='+encodeURIComponent(book.id)+'#reader-content'))}">
-    <img src="${esc(assetHref('images/objets/livre-ouvert.svg'))}" alt=""><span><strong>${readLabel}</strong><small>${readHint}</small></span></a>` : '';
+    <img loading="lazy" decoding="async" src="${esc(assetHref('images/objets/livre-ouvert.svg'))}" alt=""><span><strong>${readLabel}</strong><small>${readHint}</small></span></a>` : '';
   return `<div class="book-file-actions">${reader}${download}</div>`;
 }
 
@@ -3508,7 +3508,7 @@ function bookPassport(book, meta, guide) {
   const notes = [edition.note ?? (typeof meta.edition === 'string' ? meta.edition : ''), edition.contributors ?? meta.contributors].filter(Boolean);
   return `<section class="book-passport book-passport-lilas" aria-labelledby="book-passport-title">
     <div class="passport-heading">
-      <img src="${esc(assetHref('images/objets/medaillon.svg'))}" alt="">
+      <img loading="lazy" decoding="async" src="${esc(assetHref('images/objets/medaillon.svg'))}" alt="">
       <h2 id="book-passport-title">Carte d’identité</h2>
     </div>
     <dl class="passport-facts">${facts.filter(([,value]) => value).map(([label,value,kind]) => `
@@ -3534,7 +3534,7 @@ function bookGuideMarkup(book, guide) {
   return `<section class="book-guides" aria-label="Résumés du livre">
     <details class="book-guide book-guide-overview">
       <summary class="book-guide-tab">
-        <img src="${esc(assetHref('images/objets/livre-ouvert.svg'))}" alt="">
+        <img loading="lazy" decoding="async" src="${esc(assetHref('images/objets/livre-ouvert.svg'))}" alt="">
         <span><strong>Résumé du livre</strong><small>L’essentiel en quelques lignes</small></span>
         <span class="book-guide-arrow" aria-hidden="true">↓</span>
       </summary>
@@ -3542,7 +3542,7 @@ function bookGuideMarkup(book, guide) {
     </details>
     <details class="book-guide book-guide-chapters">
       <summary class="book-guide-tab">
-        <img src="${esc(assetHref('images/objets/fiches.svg'))}" alt="">
+        <img loading="lazy" decoding="async" src="${esc(assetHref('images/objets/fiches.svg'))}" alt="">
         <span><strong>${esc(chapterTitle)}</strong><small>${chapters.length ? chapters.length + ' ' + (chapters.length === 1 ? 'entrée' : 'entrées') : 'Chapitres de l’ouvrage'}</small></span>
         <span class="book-guide-arrow" aria-hidden="true">↓</span>
       </summary>
@@ -3564,13 +3564,34 @@ function bookReviewLinks(links){
  if(!reviews.length)return '';
  return '<section class="book-guides"><h2>Critiques et avis externes</h2><ul>'+reviews.map(review=>'<li><a href="'+esc(review.url)+'" target="_blank" rel="noopener noreferrer">Lire sur '+esc(review.name)+' ↗</a></li>').join('')+'</ul></section>';
 }
+
+// Référencement de la fiche : titre, description, aperçu de partage et données structurées.
+function updateBookMeta(b){
+ const text=String(b.presentation||b.summary||'').replace(/\s+/g,' ').trim();
+ const desc=(b.title+' de '+(b.author||'')+' : '+text).slice(0,190).replace(/\s+\S*$/,'')+'…';
+ const cover=b.cover?new URL(siteHref(b.cover),location.href).href:new URL('images/atelier/livre-paysage.jpg',location.href).href;
+ const url=location.href.split('#')[0];
+ document.title=b.title+' — '+(b.author||'')+' · Entre les lignes';
+ const set=(selector,attr,name,value)=>{let node=document.head.querySelector(selector);if(!node){node=document.createElement(selector.startsWith('link')?'link':'meta');node.setAttribute(attr,name);document.head.append(node);}node.setAttribute(selector.startsWith('link')?'href':'content',value);};
+ set('meta[name="description"]','name','description',desc);
+ set('meta[property="og:title"]','property','og:title',b.title+' — '+(b.author||''));
+ set('meta[property="og:description"]','property','og:description',desc);
+ set('meta[property="og:image"]','property','og:image',cover);
+ set('meta[property="og:url"]','property','og:url',url);
+ set('meta[property="og:type"]','property','og:type','book');
+ set('link[rel="canonical"]','rel','canonical',url);
+ let ld=document.getElementById('book-jsonld');
+ if(!ld){ld=document.createElement('script');ld.type='application/ld+json';ld.id='book-jsonld';document.head.append(ld);}
+ const edition=b.edition||{};
+ ld.textContent=JSON.stringify({'@context':'https://schema.org','@type':'Book',name:b.title,author:{'@type':'Person',name:b.author},image:cover,url,description:text.slice(0,500),inLanguage:b.pdfLanguage||edition.language||'fr',publisher:edition.publisher||undefined,isbn:(edition.isbn||'').replace(/[^0-9Xx]/g,'')||undefined,genre:GENRES[b.genre]?.[1]?.[b.sub]||undefined});
+}
 function detailMarkup(b){const meta={...b};const guide=Object.hasOwn(READING_GUIDES,b.id)?READING_GUIDES[b.id]:null;const art=BOOK_ART[b.id]||({liv0015:['train-fleuri.jpg','Quel chemin prendre ?'],liv0016:['telephone-rose.jpg','Le premier appel'],liv0017:['lecteur-journal.jpg','Diriger une équipe'],liv0018:['chuchotement.jpg','Nos influences'],liv0019:['portrait-bulle.jpg','Prendre la parole'],liv0020:['telephone-pastel.jpg','Le téléphone côté atelier'],liv0021:['conversation-sur-canape.jpg','Le temps d’écouter'],liv0022:['televiseurs-roses.jpg','Derrière l’écran'],liv0023:['regard-curieux.jpg','De l’action à la pensée'],liv0024:['ampoule-etoiles.jpg','Ce que l’on croit possible']})[b.id]||['livre-paysage.jpg','Un monde entre les pages'];const tags=meta.themes||[];
-return '<div class="book-dossier album-book"><header class="album-opening"><div class="album-heading"><p class="album-rayon"><a href="'+siteHref(b.quentinOnly?'bibliotheque-privee.html?genre='+encodeURIComponent(b.genre)+'&amp;sub='+encodeURIComponent(b.sub):b.genre==='a-classer'?'mes-livres.html?genre=a-classer':'livres-'+b.genre+'-'+b.sub+'.html')+'">'+esc(GENRES[b.genre]?.[1][b.sub])+' ↗</a></p><h1>'+esc(b.title)+'</h1>'+(b.editorialBadge?lockBadge(b):'')+'<p class="album-author">'+esc(b.author)+'</p></div><figure class="album-montage"><img class="album-landscape" src="'+esc(assetHref('images/atelier/'+art[0]))+'" alt=""><img class="album-endpaper" src="'+esc(assetHref('images/collage/papier-fleuri.jpg'))+'" alt=""><div class="album-cover-polaroid">'+smallCover({...b,cover:b.cover||meta.cover})+'<img class="album-cover-flower" src="'+esc(assetHref('images/carnet-illustre/sticker-fleur.svg'))+'" alt=""></div></figure>'+bookFileActions(b,meta)+'</header>'+
+return '<div class="book-dossier album-book"><header class="album-opening"><div class="album-heading"><p class="album-rayon"><a href="'+siteHref(b.quentinOnly?'bibliotheque-privee.html?genre='+encodeURIComponent(b.genre)+'&amp;sub='+encodeURIComponent(b.sub):b.genre==='a-classer'?'mes-livres.html?genre=a-classer':'livres-'+b.genre+'-'+b.sub+'.html')+'">'+esc(GENRES[b.genre]?.[1][b.sub])+' ↗</a></p><h1>'+esc(b.title)+'</h1>'+(b.editorialBadge?lockBadge(b):'')+'<p class="album-author">'+esc(b.author)+'</p></div><figure class="album-montage"><img loading="lazy" decoding="async" class="album-landscape" src="'+esc(assetHref('images/atelier/'+art[0]))+'" alt=""><img loading="lazy" decoding="async" class="album-endpaper" src="'+esc(assetHref('images/collage/papier-fleuri.jpg'))+'" alt=""><div class="album-cover-polaroid">'+smallCover({...b,cover:b.cover||meta.cover})+'<img loading="lazy" decoding="async" class="album-cover-flower" src="'+esc(assetHref('images/carnet-illustre/sticker-fleur.svg'))+'" alt=""></div></figure>'+bookFileActions(b,meta)+'</header>'+
 bookPassport(b,meta,guide)+bookGuideMarkup(b,guide)+
 bookReviewLinks(meta.reviewLinks)+
 (b.quentinOnly?privateBookControls(b):catalogueControls(b))+(adminEnabled&&!b.quentinOnly?'<p><a class="btn secondary" href="'+esc(siteHref('ajouter-livre.html?id='+encodeURIComponent(b.id)))+'">Modifier cette fiche</a></p>':'')+
-(tags.length?'<section class="album-threads"><h2>Les fils du livre</h2><div>'+tags.map(t=>'<span>'+esc(t)+'</span>').join('')+'</div><img src="'+esc(assetHref('images/objets/annotation.svg'))+'" alt=""></section>':'')+
-'<div class="book-reception-pair">'+externalReception(meta)+localReception(b)+'</div>'+'<nav class="book-dossier-bottom" aria-label="Garder une trace"><a href="'+siteHref('fiches.html?livre='+encodeURIComponent(b.id))+'">'+smallCover(b)+'Ma fiche de lecture ↗</a><a href="'+siteHref('journaux.html?livre='+encodeURIComponent(b.id))+'"><img src="'+esc(assetHref('images/objets/journal.svg'))+'" alt="">Mon journal ↗</a>'+(b.quentinOnly?'':'<a class="book-review-link" href="'+bookLink(b,'avis')+'"><img src="'+esc(assetHref('images/objets/avis.svg'))+'" alt="">Ma critique sur ce livre ↗</a>')+(adminEnabled&&!b.quentinOnly?'<a href="'+bookLink(b,'ajouter-livre')+'">Modifier la fiche du catalogue ↗</a>':'')+'</nav></div>';
+(tags.length?'<section class="album-threads"><h2>Les fils du livre</h2><div>'+tags.map(t=>'<span>'+esc(t)+'</span>').join('')+'</div><img loading="lazy" decoding="async" src="'+esc(assetHref('images/objets/annotation.svg'))+'" alt=""></section>':'')+
+'<div class="book-reception-pair">'+externalReception(meta)+localReception(b)+'</div>'+'<nav class="book-dossier-bottom" aria-label="Garder une trace"><a href="'+siteHref('fiches.html?livre='+encodeURIComponent(b.id))+'">'+smallCover(b)+'Ma fiche de lecture ↗</a><a href="'+siteHref('journaux.html?livre='+encodeURIComponent(b.id))+'"><img loading="lazy" decoding="async" src="'+esc(assetHref('images/objets/journal.svg'))+'" alt="">Mon journal ↗</a>'+(b.quentinOnly?'':'<a class="book-review-link" href="'+bookLink(b,'avis')+'"><img loading="lazy" decoding="async" src="'+esc(assetHref('images/objets/avis.svg'))+'" alt="">Ma critique sur ce livre ↗</a>')+(adminEnabled&&!b.quentinOnly?'<a href="'+bookLink(b,'ajouter-livre')+'">Modifier la fiche du catalogue ↗</a>':'')+'</nav></div>';
 }
 function legend(){return {...LEGEND_DEFAULT,...state.legend};}
 function ensureBookSheet(b){let sheet=state.notes.find(n=>n.book===b.id&&n.kind==='fiches'&&n.auto);if(!sheet){sheet={id:uid(),book:b.id,kind:'fiches',title:b.title,body:'',page:'',auto:true,updated:new Date().toISOString()};state.notes.push(sheet);}return sheet;}
@@ -3593,7 +3614,7 @@ function renderHighlights(){
  const pageOf=mark=>Number(mark.pageNumber||1);
  items.sort((a,b)=>order==='page'?pageOf(a)-pageOf(b):key(a).localeCompare(key(b),'fr')||pageOf(a)-pageOf(b));
  el.innerHTML=items.map(traceMarkup).join('')||'<p class="empty">Aucun passage pour ces filtres.</p>';if($('highlight-count'))$('highlight-count').textContent=items.length+' passage'+(items.length>1?'s':'');el.querySelectorAll('[data-remove-highlight]').forEach(btn=>btn.onclick=async()=>{state.highlights=state.highlights.filter(h=>h.id!==btn.dataset.removeHighlight);await save();renderHighlights();});}
-function renderNotes(){const el=$('notes');if(!el)return;const term=searchTerms($('notes-search')?.value||'');const language=$('journal-list-language')?.value;let notes=state.notes.filter(n=>n.kind===el.dataset.kind&&(!language||bookLanguage(state.books.find(b=>b.id===n.book)||{})===language)&&term.every(t=>searchTerms((state.books.find(b=>b.id===n.book)?.title||'')+' '+n.title).join(' ').includes(t)));el.innerHTML=notes.map(n=>{const b=state.books.find(b=>b.id===n.book);if(!b)return '';const traces=n.auto?state.highlights.filter(h=>h.book===b.id):[];return '<article class="reading-sheet"><header>'+smallCover(b)+'<div><p class="artist-kicker">'+(n.auto?'Fiche du livre':'Page du carnet')+'</p><h2>'+esc(n.title)+'</h2><a href="'+bookLink(b)+'">'+esc(b.title)+' ↗</a><p>'+esc(n.page?'Page / chapitre '+n.page:'')+'</p></div><img class="sheet-sticker" src="'+esc(assetHref('images/objets/fiches.svg'))+'" alt=""></header>'+(n.passage?'<blockquote class="sheet-quotation"><strong>Passage marquant</strong><p>'+esc(n.passage)+'</p></blockquote>':'')+(n.body?'<p class="pre-wrap">'+esc(n.body)+'</p>':'')+(traces.length?'<details><summary>'+traces.length+' passage'+(traces.length>1?'s':'')+' de ce livre ↘</summary>'+traces.map(traceMarkup).join('')+'</details>':'')+'<div class="trace-actions"><button type="button" data-edit-note="'+esc(n.id)+'">Continuer ma fiche</button>'+(n.auto?'':'<button type="button" class="text-button" data-delete-note="'+esc(n.id)+'">Retirer</button>')+'</div></article>';}).join('')||'<p class="empty">Les fiches créées pendant ta lecture se rangeront ici, avec la couverture du livre.</p>';el.querySelectorAll('[data-edit-note]').forEach(btn=>btn.onclick=()=>{const n=state.notes.find(n=>n.id===btn.dataset.editNote);chooseBook(n.book,n);$('note-body').focus();});el.querySelectorAll('[data-delete-note]').forEach(btn=>btn.onclick=async()=>{state.notes=state.notes.filter(n=>n.id!==btn.dataset.deleteNote);await save();renderNotes();});el.querySelectorAll('[data-remove-highlight]').forEach(btn=>btn.onclick=async()=>{state.highlights=state.highlights.filter(h=>h.id!==btn.dataset.removeHighlight);await save();renderNotes();});}
+function renderNotes(){const el=$('notes');if(!el)return;const term=searchTerms($('notes-search')?.value||'');const language=$('journal-list-language')?.value;let notes=state.notes.filter(n=>n.kind===el.dataset.kind&&(!language||bookLanguage(state.books.find(b=>b.id===n.book)||{})===language)&&term.every(t=>searchTerms((state.books.find(b=>b.id===n.book)?.title||'')+' '+n.title).join(' ').includes(t)));el.innerHTML=notes.map(n=>{const b=state.books.find(b=>b.id===n.book);if(!b)return '';const traces=n.auto?state.highlights.filter(h=>h.book===b.id):[];return '<article class="reading-sheet"><header>'+smallCover(b)+'<div><p class="artist-kicker">'+(n.auto?'Fiche du livre':'Page du carnet')+'</p><h2>'+esc(n.title)+'</h2><a href="'+bookLink(b)+'">'+esc(b.title)+' ↗</a><p>'+esc(n.page?'Page / chapitre '+n.page:'')+'</p></div><img loading="lazy" decoding="async" class="sheet-sticker" src="'+esc(assetHref('images/objets/fiches.svg'))+'" alt=""></header>'+(n.passage?'<blockquote class="sheet-quotation"><strong>Passage marquant</strong><p>'+esc(n.passage)+'</p></blockquote>':'')+(n.body?'<p class="pre-wrap">'+esc(n.body)+'</p>':'')+(traces.length?'<details><summary>'+traces.length+' passage'+(traces.length>1?'s':'')+' de ce livre ↘</summary>'+traces.map(traceMarkup).join('')+'</details>':'')+'<div class="trace-actions"><button type="button" data-edit-note="'+esc(n.id)+'">Continuer ma fiche</button>'+(n.auto?'':'<button type="button" class="text-button" data-delete-note="'+esc(n.id)+'">Retirer</button>')+'</div></article>';}).join('')||'<p class="empty">Les fiches créées pendant ta lecture se rangeront ici, avec la couverture du livre.</p>';el.querySelectorAll('[data-edit-note]').forEach(btn=>btn.onclick=()=>{const n=state.notes.find(n=>n.id===btn.dataset.editNote);chooseBook(n.book,n);$('note-body').focus();});el.querySelectorAll('[data-delete-note]').forEach(btn=>btn.onclick=async()=>{state.notes=state.notes.filter(n=>n.id!==btn.dataset.deleteNote);await save();renderNotes();});el.querySelectorAll('[data-remove-highlight]').forEach(btn=>btn.onclick=async()=>{state.highlights=state.highlights.filter(h=>h.id!==btn.dataset.removeHighlight);await save();renderNotes();});}
 function selects(){if(!$('book-select'))return;if($('book-title-search')){$('book-title-search').oninput=()=>{const terms=searchTerms($('book-title-search').value);$('book-select').value='';const found=terms.length?state.books.filter(b=>terms.every(t=>searchTerms(b.title+' '+b.author).join(' ').includes(t))):[];$('book-search-results').innerHTML=found.slice(0,8).map(b=>'<button type="button" data-choose-book="'+esc(b.id)+'">'+smallCover(b)+'<span>'+esc(b.title)+'<small>'+esc(b.author)+'</small></span></button>').join('')||(terms.length?'<p>Aucun livre trouvé.</p>':'');$('book-search-results').querySelectorAll('[data-choose-book]').forEach(btn=>btn.onclick=()=>chooseBook(btn.dataset.chooseBook));};const requested=currentParams().get('livre');if(requested)chooseBook(requested);}else{$('book-select').innerHTML=state.books.map(b=>'<option value="'+esc(b.id)+'">'+esc(b.title)+'</option>').join('');}}
 function premiumPreview(title,level){
  return '<details class="premium-preview"><summary>'+esc(title)+' '+planLock(level)+'</summary><a class="btn secondary" href="'+siteHref('le-cercle.html#comparatif')+'">Comparer les formules ↗</a></details>';
@@ -3902,11 +3923,11 @@ async function startBookReader(book) {
   <div class="reader-exports">${readerLevel>=2?'<button class="btn secondary" type="button" data-annotated-export="pdf">Exporter le PDF annoté</button> <button class="btn secondary" type="button" data-annotated-export="docx">Exporter en Word</button>':premiumPreview('Exporter le livre avec tes surlignages',2)}</div>
   <div id="page-traces" class="page-traces"></div>
   <div class="reader-bottom">
-   <section class="reader-sheet" id="reader-sheet"><div class="reader-note-heading"><img src="${esc(assetHref('images/objets/fiches.svg'))}" alt=""><h2>Ma fiche de lecture</h2></div>
+   <section class="reader-sheet" id="reader-sheet"><div class="reader-note-heading"><img loading="lazy" decoding="async" src="${esc(assetHref('images/objets/fiches.svg'))}" alt=""><h2>Ma fiche de lecture</h2></div>
     <div class="sheet-fields"><div><label for="reader-sheet-title">Titre de la fiche</label><input id="reader-sheet-title" value="${esc(sheet.title||'')}" maxlength="160"></div><div><label for="reader-sheet-page">Page</label><input id="reader-sheet-page" value="${esc(sheet.page||'')}" maxlength="100" placeholder="Ex. 12"></div></div>
     <label for="reader-sheet-passage">Passage marquant</label><textarea id="reader-sheet-passage" maxlength="10000" placeholder="Recopie le passage ou ajoute-le depuis un surlignage.">${esc(sheet.passage||'')}</textarea>
     <label for="reader-sheet-text">Mes notes</label><textarea id="reader-sheet-text" placeholder="Pourquoi ce passage compte pour moi…">${esc(sheet.body||'')}</textarea><button class="btn" id="save-reader-sheet" type="button">Enregistrer la fiche</button> <a href="${esc(siteHref('fiches.html?livre='+encodeURIComponent(book.id)))}">Retrouver mes fiches de lecture ↗</a></section>
-   <section class="reader-comment"><div class="reader-note-heading"><img src="${esc(assetHref('images/objets/annotation.svg'))}" alt=""><h2>Mon passage choisi</h2></div><p class="reader-passage-book">${esc(book.title)}</p><p id="chosen-excerpt">Choisis un surlignage pour ajouter une note.</p><label for="reader-annotation">Mon annotation</label><textarea id="reader-annotation" disabled placeholder="Pourquoi ce passage compte pour moi…"></textarea><div class="reader-excerpt-actions"><button class="btn" id="save-reader-passage" type="button" disabled>Enregistrer le passage</button><button id="copy-to-sheet" type="button" hidden>Ajouter à ma fiche</button><button id="remove-current-highlight" class="text-button" type="button" hidden>Enlever le surlignage</button></div>
+   <section class="reader-comment"><div class="reader-note-heading"><img loading="lazy" decoding="async" src="${esc(assetHref('images/objets/annotation.svg'))}" alt=""><h2>Mon passage choisi</h2></div><p class="reader-passage-book">${esc(book.title)}</p><p id="chosen-excerpt">Choisis un surlignage pour ajouter une note.</p><label for="reader-annotation">Mon annotation</label><textarea id="reader-annotation" disabled placeholder="Pourquoi ce passage compte pour moi…"></textarea><div class="reader-excerpt-actions"><button class="btn" id="save-reader-passage" type="button" disabled>Enregistrer le passage</button><button id="copy-to-sheet" type="button" hidden>Ajouter à ma fiche</button><button id="remove-current-highlight" class="text-button" type="button" hidden>Enlever le surlignage</button></div>
     <details id="reader-legends"><summary>Légendes des couleurs ↘</summary>${readerLevel?'':premiumPreview('Modifier les légendes',1)}${Object.entries(legend()).map(([color,label],i)=>`<label class="legend-edit" style="--pencil:${color}" for="legend-${i}"><span class="legend-dot"></span><input id="legend-${i}" data-legend-color="${color}" ${readerLevel?'':'disabled'} value="${esc(label)}" maxlength="60" aria-label="Légende de couleur ${i+1}"></label>`).join('')}</details>
    </section>
   </div>
@@ -4657,6 +4678,23 @@ function renderRecommendations(){
  shelf.hidden=!picks.length;
  shelf.querySelector('.catalogue-results').innerHTML=picks.map(({book})=>card(book)).join('');
 }
+
+// Accueil : des livres visibles tout de suite (nouveautés et très recherchés)
+function renderHomeShelves(){
+ if(document.getElementById('home-shelves'))return;
+ const anchor=document.querySelector('.ux-welcome')||document.querySelector('.cover-affiche');
+ if(!anchor)return;
+ const pool=state.books.filter(book=>!book.quentinOnly&&book.cover&&!String(book.id).startsWith('demo'));
+ const time=book=>Date.parse(book.addedAt||'')||0;
+ const recent=[...pool].sort((a,b)=>time(b)-time(a)||String(b.id).localeCompare(String(a.id))).slice(0,10);
+ const wanted=pool.filter(book=>book.editorialBadge==='orange').slice(0,10);
+ if(!recent.length&&!wanted.length)return;
+ const row=(title,list,more)=>list.length?'<div class="home-row"><div class="home-row-head"><h2>'+title+'</h2><a href="'+more+'">Tout voir ↗</a></div><div class="home-row-track">'+list.map((book,index)=>'<a class="home-book" href="'+bookLink(book,'livre')+'"><img loading="'+(index<5?'eager':'lazy')+'" decoding="async" src="'+esc(book.cover)+'" alt=""><strong>'+esc(book.title)+'</strong><span>'+esc(book.author||'')+'</span>'+(book.editorialBadge==='orange'?'<em>✦ Très recherché</em>':'')+'</a>').join('')+'</div></div>':'';
+ const section=document.createElement('section');
+ section.id='home-shelves';section.className='home-shelves';section.setAttribute('aria-label','Livres à découvrir');
+ section.innerHTML=row('Nouveautés',recent,'mes-livres.html')+row('Très recherchés',wanted,'mes-livres.html');
+ anchor.after(section);
+}
 function addGenreCounts(){
  for(const link of document.querySelectorAll('a.genre-plate, a.rayon-image')){
   const file=new URL(link.href,location.href).pathname.split('/').pop();
@@ -4689,7 +4727,7 @@ const privatePages=new Set(['mon-espace.html','recherche-lectures.html','surlign
 const currentPage=location.pathname.split('/').pop().toLowerCase();
 if(privatePages.has(currentPage)&&!ellUser){
  const main=$('contenu')||document.querySelector('main');
- if(main){main.innerHTML='<section class="account-login-gate" style="max-width:800px;margin:3rem auto;padding:2rem;text-align:center"><img src="images/carnet-illustre/carnet-studieux.jpg" alt="Carnet de lecture illustré" style="width:100%;max-height:250px;object-fit:cover;border-radius:22px"><h1>Bienvenue dans ton carnet ♡</h1><p>Un espace rien qu’à toi pour tes lectures, annotations, fiches et journaux. Connecte-toi pour retrouver tes souvenirs de lecture.</p><div id="account-status" style="text-align:left"></div></section>';showAccount();}
+ if(main){main.innerHTML='<section class="account-login-gate" style="max-width:800px;margin:3rem auto;padding:2rem;text-align:center"><img loading="lazy" decoding="async" src="images/carnet-illustre/carnet-studieux.jpg" alt="Carnet de lecture illustré" style="width:100%;max-height:250px;object-fit:cover;border-radius:22px"><h1>Bienvenue dans ton carnet ♡</h1><p>Un espace rien qu’à toi pour tes lectures, annotations, fiches et journaux. Connecte-toi pour retrouver tes souvenirs de lecture.</p><div id="account-status" style="text-align:left"></div></section>';showAccount();}
  return;
 }
 if($('reading-search')&&readerLevel<2){
@@ -4791,6 +4829,7 @@ if(!document.querySelector('link[href*="plan-locks.css"]')){
 }
 if($('reader-content')||$('highlights')){const css=document.createElement('link');css.rel='stylesheet';css.href=siteHref('css/reader-interactions.css');document.head.append(css);}
 addGenreCounts();
+if(currentPage==='index.html'||currentPage==='')renderHomeShelves();
 if(remoteCarnet&&ellUser)restoreCarnet(remoteCarnet);
 bindReadingSearch();
 if(db&&!isPrivateLibrary)await writeLocalState(null);
@@ -4996,6 +5035,15 @@ $('book-form').onsubmit = async event => {
 
 if($('book-detail')){
  $('book-detail').innerHTML=b?detailMarkup(b):'<p class="empty">Ce livre est indisponible.</p>';
+ if(b)updateBookMeta(b);
+ if(b&&!b.quentinOnly&&GENRES[b.genre]&&$('book-crumb')){
+  // Fil d'Ariane du livre : on voit d'où il vient (genre, sous-genre)
+  const crumb=$('book-crumb'),parts=[['index.html','Accueil'],['genres.html','Genres'],[b.genre+'.html',GENRES[b.genre][0]]];
+  if(GENRES[b.genre][1][b.sub])parts.push(['livres-'+b.genre+'-'+b.sub+'.html',GENRES[b.genre][1][b.sub]]);
+  crumb.replaceChildren();
+  parts.forEach(([href,label])=>{const a=document.createElement('a');a.href=href;a.textContent=label;crumb.append(a,' / ');});
+  const here=document.createElement('span');here.textContent=b.title;here.setAttribute('aria-current','page');crumb.append(here);
+ }
  if(b?.quentinOnly){
   document.title=b.title+' · Bibliothèque privée';
   const link=document.createElement('a');

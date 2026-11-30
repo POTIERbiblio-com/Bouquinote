@@ -198,6 +198,32 @@
   if(event.key==='ArrowLeft')press('pdf-prev');
  });
 
+
+ // Offres d'abonnement du lecteur regroupées dans un seul encadré discret
+ function groupOffers(){
+  const section=reader();if(!section)return;
+  const previews=[...section.querySelectorAll('.premium-preview')].filter(node=>!node.closest('.ux-cercle')&&!node.hidden);
+  if(!previews.length)return;
+  let box=section.querySelector('.ux-cercle');
+  if(!box){
+   box=document.createElement('details');box.className='ux-cercle';
+   box.innerHTML='<summary>✦ Plus d’outils avec le Cercle <span class="ux-cercle-count"></span></summary><ul></ul><a class="btn secondary" href="le-cercle.html#comparatif">Comparer les formules ↗</a>';
+   (section.querySelector('.reader-exports')||section.querySelector('.reader-tools'))?.after(box);
+  }
+  const list=box.querySelector('ul');
+  for(const preview of previews){
+   const summary=preview.querySelector('summary');
+   const lock=summary?.querySelector('.plan-lock, [class*="lock"]');
+   const item=document.createElement('li');
+   item.textContent=(summary?.childNodes[0]?.textContent||summary?.textContent||'').trim();
+   if(lock){const tag=document.createElement('span');tag.className='ux-cercle-plan';tag.textContent=lock.textContent.replace(/🔒|Abonnement\s*/g,'').trim();item.append(' ',tag);}
+   list.append(item);
+   preview.hidden=true;
+  }
+  box.querySelector('.ux-cercle-count').textContent='('+list.children.length+')';
+  section.querySelector('.reader-exports')?.classList.toggle('ux-empty-exports',![...section.querySelectorAll('.reader-exports > :not([hidden])')].length);
+ }
+
  // Le bouton « Plein écran » ouvre désormais le mode immersif
  function wire(){
   const expand=$('reader-expand');
@@ -220,6 +246,8 @@
    event.preventDefault();toggle(true);
   }));
   if(mobile()&&location.hash==='#reader-content')setTimeout(()=>toggle(true),400);
+  groupOffers();
+  new MutationObserver(()=>groupOffers()).observe(reader(),{childList:true,subtree:true});
   return true;
  }
  const wait=new MutationObserver(()=>{if(wire())wait.disconnect();});

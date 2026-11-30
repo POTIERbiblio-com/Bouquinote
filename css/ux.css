@@ -50,3 +50,27 @@ body.ux-immersive .ux-help{display:none}
 .ux-welcome-link{color:#6c2f55;font-weight:700}
 .ux-welcome-close{margin-left:auto;padding:.45rem 1rem;border:1px solid #c79ab2;border-radius:2rem;background:#fff;color:#5f2c4b;font:inherit;font-weight:700;cursor:pointer}
 @media (max-width:700px){.ux-help{left:.75rem;bottom:.75rem;width:2.75rem;height:2.75rem}.ux-welcome{margin:1rem 0;padding:1rem}.ux-welcome-close{margin-left:0}}
+
+/* Accueil : rangées de livres */
+.home-shelves{box-sizing:border-box;width:100%;max-width:min(1180px,100%);min-width:0;margin:1.6rem auto;display:grid;grid-template-columns:minmax(0,1fr);gap:1.4rem}
+.home-row{min-width:0;max-width:100%}
+.home-row-head{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;margin:0 0 .6rem}
+.home-row-head h2{margin:0;color:#4b2240}
+.home-row-head a{color:#6c2f55;font-weight:700;white-space:nowrap}
+.home-row-track{display:grid;grid-auto-flow:column;grid-auto-columns:clamp(124px,15vw,168px);gap:1rem;overflow-x:auto;padding:.3rem .2rem 1rem;scroll-snap-type:x mandatory;overscroll-behavior-x:contain}
+.home-book{display:flex;flex-direction:column;gap:.25rem;scroll-snap-align:start;color:#3e2433;text-decoration:none}
+.home-book img{width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:10px;background:#f3e2ec;box-shadow:0 4px 12px #5f2c4b33;transition:transform .2s}
+.home-book:hover img,.home-book:focus-visible img{transform:translateY(-3px) rotate(-1deg)}
+.home-book strong{font-size:.95rem;line-height:1.2;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.home-book span{color:#7d6573;font-size:.85rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.home-book em{align-self:flex-start;padding:.08rem .5rem;border-radius:1rem;background:#ffcc9f;color:#6b3410;font-size:.72rem;font-style:normal;font-weight:800}
+@media (max-width:700px){.home-shelves{margin:1rem 0}.home-row-track{grid-auto-columns:42%}}
+
+/* Encadré du Cercle lisible sur téléphone */
+@media (max-width:700px){
+ .ell-cercle-mini{flex-direction:column;align-items:stretch;text-align:left}
+ .ell-cercle-mini .copy{width:100%;flex:none}
+ .ell-cercle-mini .copy>div{display:flex;flex-direction:column;align-items:flex-start;gap:.35rem}
+ .ell-cercle-mini .ell-cercle-sticker{writing-mode:horizontal-tb!important;transform:none!important;width:auto!important;height:auto!important}
+ .ell-cercle-mini .ell-cercle-action{align-self:stretch;text-align:center;justify-content:center}
+}

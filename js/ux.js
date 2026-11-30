@@ -35,9 +35,12 @@
   // 5. Rayons sans livre : badge « Bientôt »
   const markEmpty=badge=>{
    if(!badge.classList.contains('genre-book-count'))return;
-   const empty=/^0 livre/.test(badge.textContent.trim());
+   const label=badge.textContent.trim();
+   const empty=/^0 livre/.test(label)||label==='Bientôt';
    badge.classList.toggle('ux-empty',empty);
    badge.closest('a')?.classList.toggle('ux-empty-shelf',empty);
+   const item=badge.closest('li')||badge.closest('a');
+   if(item&&item.style.order!==(empty?'99':''))item.style.order=empty?'99':'';
    if(empty&&badge.textContent!=='Bientôt')badge.textContent='Bientôt';
   };
 

@@ -61,3 +61,12 @@ body.ux-immersive .ux-top,body.ux-immersive .site-header,body.ux-immersive .site
 .ux-sheetclose{background:#5f2c4b;color:#fff;border-color:#5f2c4b}
 @media (min-width:821px){.ux-rrow .ux-rb{min-width:52px}.ux-rrow .ux-rb small{font-size:.66rem}}
 @media (prefers-reduced-motion:reduce){.ux-rbar,.ux-rtop,.reader-bottom,.pdf-scroll{transition:none!important}}
+
+/* Offres d'abonnement regroupées */
+.ux-cercle{margin:.6rem 0;padding:.5rem .8rem;border:1px dashed #d9b3c8;border-radius:14px;background:#fff8fb;font-size:.92rem}
+.ux-cercle summary{cursor:pointer;color:#6c2f55;font-weight:700}
+.ux-cercle ul{margin:.5rem 0;padding-left:1.1rem}
+.ux-cercle li{margin:.2rem 0}
+.ux-cercle-plan{padding:.05rem .45rem;border-radius:1rem;background:#f6e3ee;color:#6c2f55;font-size:.78rem;font-weight:700}
+.reader-exports.ux-empty-exports{display:none}
+.ux-immersive .ux-cercle{display:none}

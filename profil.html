@@ -2,7 +2,8 @@
 <html lang="fr">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Mon profil · Entre les lignes</title><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/carnet-pastel.css"><link rel="stylesheet" href="css/collage.css"><link rel="stylesheet" href="css/reliure.css"><link rel="stylesheet" href="css/carnet-illustre.css">
 <link rel="stylesheet" href="css/atelier.css"><link rel="stylesheet" href="css/objets.css"><link rel="stylesheet" href="css/lecture-atelier.css"><link rel="stylesheet" href="css/roses-carnet.css"><link rel="stylesheet" href="css/edition.css"><link rel="stylesheet" href="css/outils-lecture.css"><link rel="stylesheet" href="css/graphisme.css"><link rel="stylesheet" href="css/comptes.css"><link rel="manifest" href="manifest.webmanifest?v=livre-20261120"><meta name="theme-color" content="#ba7897"><link rel="stylesheet" href="css/profile-account-settings.css"><link rel="icon" type="image/png" sizes="192x192" href="images/raccourci-192.png?v=livre-20261120"><link rel="apple-touch-icon" sizes="180x180" href="images/raccourci-apple.png?v=livre-20261120">
-<link rel="stylesheet" href="css/ux.css?v=2">
+<link rel="stylesheet" href="css/ux.css?v=4">
+<meta name="robots" content="noindex">
 </head>
 <body class="atelier-page">
 <a class="skip-link" href="#contenu">Aller au contenu</a>
@@ -25,19 +26,19 @@
  <div class="artist-chapter-copy"><p class="artist-kicker">Une page pour soi</p>
  <h1 class="artist-title"><span class="artist-word">Mon</span> <span class="artist-word">profil</span></h1><p>Personnalise ton nom et les quelques mots de présentation de ton espace.</p><div class="banner-actions"><a href="#profile-form">Modifier mon profil <span aria-hidden="true">↓</span></a></div></div>
  <figure class="artist-chapter-picture"><img class="artist-main-photo" src="images/atelier/regard-curieux.jpg" alt="">
- <img class="artist-tiny-photo" src="images/atelier/telephone-pastel.jpg" alt=""><img class="banner-sticker" src="images/objets/medaillon.svg" alt=""><figcaption>C’est bien mon carnet.</figcaption></figure>
- </header><div id="account-status" class="carnet-compte" role="region" aria-label="Mon compte"></div><nav class="profile-trace-path" aria-label="Mes traces de lecture"><a href="fiches.html"><img src="images/objets/fiches.svg" alt=""><span>Mes fiches de lecture ↗</span></a><a href="surlignages.html"><img src="images/objets/surligneur.svg" alt=""><span>Mes surlignages ↗</span></a><a href="journaux.html"><img src="images/objets/journal.svg" alt=""><span>Mes journaux ↗</span></a></nav><form id="profile-form"><label for="name">Prénom ou pseudonyme</label><input id="name" maxlength="100"><label for="bio">Ce que j’aime lire</label><textarea id="bio"></textarea><button>Enregistrer</button>
+ <img class="artist-tiny-photo" src="images/atelier/telephone-pastel.jpg" alt=""><img class="banner-sticker" src="images/objets/medaillon.svg" alt="" loading="lazy" decoding="async"><figcaption>C’est bien mon carnet.</figcaption></figure>
+ </header><div id="account-status" class="carnet-compte" role="region" aria-label="Mon compte"></div><nav class="profile-trace-path" aria-label="Mes traces de lecture"><a href="fiches.html"><img src="images/objets/fiches.svg" alt="" loading="lazy" decoding="async"><span>Mes fiches de lecture ↗</span></a><a href="surlignages.html"><img src="images/objets/surligneur.svg" alt="" loading="lazy" decoding="async"><span>Mes surlignages ↗</span></a><a href="journaux.html"><img src="images/objets/journal.svg" alt="" loading="lazy" decoding="async"><span>Mes journaux ↗</span></a></nav><form id="profile-form"><label for="name">Prénom ou pseudonyme</label><input id="name" maxlength="100"><label for="bio">Ce que j’aime lire</label><textarea id="bio"></textarea><button>Enregistrer</button>
 <p id="status" role="status" class="status">
 </p>
 </form>
 <section id="parametres-compte" class="profile-account-settings" hidden>
-<details class="profile-setting-card"><summary><img src="images/objets/medaillon.svg" alt=""><span><strong>Paramètres du compte</strong><small>Choisis comment recevoir les nouveautés.</small></span></summary>
+<details class="profile-setting-card"><summary><img src="images/objets/medaillon.svg" alt="" loading="lazy" decoding="async"><span><strong>Paramètres du compte</strong><small>Choisis comment recevoir les nouveautés.</small></span></summary>
 <form id="notification-settings"><fieldset><legend>Quand un livre rejoint le catalogue</legend>
 <p><label><input type="checkbox" name="app"> Une notification dans ma cloche</label></p>
 <p><label><input type="checkbox" name="email"> Un e-mail avec le nouveau livre</label></p>
 <button type="submit" class="btn">Enregistrer mes préférences</button><p id="notification-settings-status" role="status"></p></fieldset></form>
 </details>
-<details class="profile-setting-card" id="abonnement-compte"><summary><img src="images/objets/fiches.svg" alt=""><span><strong id="account-subscription-heading">Mon abonnement et mes accès</strong><small>Ta formule et les dates utiles.</small></span></summary><p id="account-subscription-status" role="status"></p><dl id="account-subscription-dates"></dl><a id="account-subscription-link" class="btn secondary" href="le-cercle.html">Voir les formules ↗</a></details>
+<details class="profile-setting-card" id="abonnement-compte"><summary><img src="images/objets/fiches.svg" alt="" loading="lazy" decoding="async"><span><strong id="account-subscription-heading">Mon abonnement et mes accès</strong><small>Ta formule et les dates utiles.</small></span></summary><p id="account-subscription-status" role="status"></p><dl id="account-subscription-dates"></dl><a id="account-subscription-link" class="btn secondary" href="le-cercle.html">Voir les formules ↗</a></details>
 </section>
 <script src="js/account-preferences.js?v=profil-20261119" type="module"></script>
 <aside class="artist-colophon" aria-label="Continuer dans le carnet">
@@ -45,9 +46,9 @@
 <div class="site-footer" role="contentinfo"><a href="aide.html">Mode d’emploi</a>
 <a href="plan.html">Plan du site</a>
 <a href="admin.html">Atelier admin</a></div>
-<script type="text/javascript" src="js/app.js?v=ux-20261130">
+<script type="text/javascript" src="js/app.js?v=ux-20261130b">
 </script>
 <script>if("serviceWorker" in navigator)window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));</script><script src="js/quentin-nav.js?v=1" type="module"></script>
-<script src="js/ux.js?v=2" defer></script>
+<script src="js/ux.js?v=3" defer></script>
 </body>
 </html>

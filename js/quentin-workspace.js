@@ -59,7 +59,7 @@ async function renderWorkspace(account){
     if(!document.querySelector('script[data-quentin-catalogue]')){
       const catalogue=document.createElement('script');
       catalogue.dataset.quentinCatalogue='';
-      catalogue.src='js/app.js?v=ux-20261130';
+      catalogue.src='js/app.js?v=ux-20261130b';
       catalogue.onerror=()=>{
         catalogue.remove();
         if(request!==generation)return;
