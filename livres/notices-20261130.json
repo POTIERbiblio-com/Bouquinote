@@ -749,7 +749,8 @@
    "https://www.goodreads.com/search?q=Aravind+Adiga+Amnesty",
    "https://www.babelio.com/resrecherche.php?Recherche=Aravind+Adiga",
    "https://www.theguardian.com/books/aravind-adiga"
-  ]
+  ],
+  "encrypted_pdf": "pdf/prive/adiga-amnesty.enc"
  },
  {
   "id": "bardeche-stendhal-romancier",
@@ -842,7 +843,8 @@
     "sub": "3"
    }
   ],
-  "editorialBadge": "orange"
+  "editorialBadge": "orange",
+  "encrypted_pdf": "pdf/prive/bardeche-stendhal-romancier.enc"
  },
  {
   "id": "bolano-trois",
@@ -884,7 +886,8 @@
    "https://www.christianbourgois-editeur.com/?s=Bola%C3%B1o",
    "https://www.goodreads.com/search?q=Bola%C3%B1o+Tres"
   ],
-  "editorialBadge": "orange"
+  "editorialBadge": "orange",
+  "encrypted_pdf": "pdf/prive/bolano-trois.enc"
  },
  {
   "id": "de-waal-singe-en-nous",
@@ -953,7 +956,8 @@
     "sub": "1"
    }
   ],
-  "editorialBadge": "jaune"
+  "editorialBadge": "jaune",
+  "encrypted_pdf": "pdf/prive/de-waal-singe-en-nous.enc"
  },
  {
   "id": "axel-kahn-jean",
@@ -1026,7 +1030,8 @@
     "genre": "savoirs",
     "sub": "2"
    }
-  ]
+  ],
+  "encrypted_pdf": "pdf/prive/axel-kahn-jean.enc"
  },
  {
   "id": "marivaux-fausses-confidences",
@@ -1092,7 +1097,8 @@
    "https://fr.wikipedia.org/wiki/Les_Fausses_Confidences",
    "https://www.babelio.com/resrecherche.php?Recherche=Marivaux+Les+Fausses+Confidences",
    "https://www.goodreads.com/search?q=Marivaux+Les+Fausses+Confidences"
-  ]
+  ],
+  "encrypted_pdf": "pdf/prive/marivaux-fausses-confidences.enc"
  },
  {
   "id": "castellanos-moya-reve-du-retour",
@@ -1174,7 +1180,8 @@
    "https://www.babelio.com/resrecherche.php?Recherche=Castellanos+Moya+Le+reve+du+retour",
    "https://www.editions-metailie.com/?s=Castellanos+Moya",
    "https://www.goodreads.com/search?q=Castellanos+Moya+El+sue%C3%B1o+del+retorno"
-  ]
+  ],
+  "encrypted_pdf": "pdf/prive/castellanos-moya-reve-du-retour.enc"
  },
  {
   "id": "castellanos-moya-revulsion",
@@ -1242,7 +1249,8 @@
    "https://www.babelio.com/resrecherche.php?Recherche=Castellanos+Moya+Le+d%C3%A9go%C3%BBt",
    "https://www.ndbooks.com/?s=Revulsion"
   ],
-  "editorialBadge": "orange"
+  "editorialBadge": "orange",
+  "encrypted_pdf": "pdf/prive/castellanos-moya-revulsion.enc"
  },
  {
   "id": "moukheiber-neuromania",
@@ -1309,7 +1317,8 @@
     "sub": "1"
    }
   ],
-  "editorialBadge": "jaune"
+  "editorialBadge": "jaune",
+  "encrypted_pdf": "pdf/prive/moukheiber-neuromania.enc"
  },
  {
   "id": "rich-arts-of-the-possible",
@@ -1406,7 +1415,8 @@
     "genre": "vie-et-societe",
     "sub": "3"
    }
-  ]
+  ],
+  "encrypted_pdf": "pdf/prive/rich-arts-of-the-possible.enc"
  },
  {
   "id": "sontag-a-propos-des-femmes",
@@ -1480,6 +1490,7 @@
     "sub": "4"
    }
   ],
-  "editorialBadge": "orange"
+  "editorialBadge": "orange",
+  "encrypted_pdf": "pdf/prive/sontag-a-propos-des-femmes.enc"
  }
 ]

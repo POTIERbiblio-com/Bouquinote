@@ -1232,7 +1232,7 @@ function bindPrivateBookControls(){
   finally{button.disabled=false;}
  });
 }
-function card(b,admin=false,dest='livre'){return '<article data-ell-book-id="'+esc(b.id)+'" class="panel book'+(isHorror(b)?' horror-book':'')+'">'+(b.cover?'<img src="'+esc(b.cover)+'" alt="Couverture de '+esc(b.title)+'">':'<div class="cover">'+esc(b.title)+'</div>')+'<div><h2>'+esc(b.title)+'</h2>'+lockBadge(b)+''+horrorMark(b)+'<p>'+esc(b.author)+'</p>'+(bookYear(b)?'<p class="book-meta-line">'+esc(bookYear(b))+' · '+esc(b.edition?.publisher ?? b.publisher ?? '')+'</p>':'')+(b.privatePdf?'<p class="book-pdf-label">PDF disponible</p>':b.pdfPath?'<p class="book-pdf-label">PDF inclus · '+b.pdfPages+' pages</p>':'')+'<a class="btn" href="'+bookLink(b,dest)+'">'+(dest==='avis'?'Ma critique':'Présentation du livre')+'</a>'+(b.catalogueSource==='notices'&&!b.pdfPath&&!b.pdf&&!b.privatePdf?'':'<a class="btn secondary" href="'+bookLink(b,'lire')+'">Lire</a>')+(b.quentinOnly?privateBookControls(b):catalogueControls(b))+(admin?'<a class="btn secondary" href="'+bookLink(b,'ajouter-livre')+'">Modifier</a><button class="danger" data-delete-book="'+esc(b.id)+'">Supprimer</button>':'')+'</div></article>';}
+function card(b,admin=false,dest='livre'){return '<article data-ell-book-id="'+esc(b.id)+'" class="panel book'+(isHorror(b)?' horror-book':'')+'">'+(b.cover?'<img src="'+esc(b.cover)+'" alt="Couverture de '+esc(b.title)+'">':'<div class="cover">'+esc(b.title)+'</div>')+'<div><h2>'+esc(b.title)+'</h2>'+lockBadge(b)+''+horrorMark(b)+'<p>'+esc(b.author)+'</p>'+(bookYear(b)?'<p class="book-meta-line">'+esc(bookYear(b))+' · '+esc(b.edition?.publisher ?? b.publisher ?? '')+'</p>':'')+(b.privatePdf?'<p class="book-pdf-label">PDF disponible</p>':b.pdfPath?'<p class="book-pdf-label">PDF inclus · '+b.pdfPages+' pages</p>':'')+'<a class="btn" href="'+bookLink(b,dest)+'">'+(dest==='avis'?'Ma critique':'Présentation du livre')+'</a>'+(b.catalogueSource==='notices'&&!b.pdfPath&&!b.pdf&&!b.privatePdf&&!canOpenEncrypted(b)?'':'<a class="btn secondary" href="'+bookLink(b,'lire')+'">Lire</a>')+(b.quentinOnly?privateBookControls(b):catalogueControls(b))+(admin?'<a class="btn secondary" href="'+bookLink(b,'ajouter-livre')+'">Modifier</a><button class="danger" data-delete-book="'+esc(b.id)+'">Supprimer</button>':'')+'</div></article>';}
 function searchTerms(value) {
   return value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
     .replace(/œ/g, 'oe').replace(/æ/g, 'ae').match(/[\p{L}\p{N}]+/gu) || [];
@@ -1489,11 +1489,38 @@ async function refreshReaderReviews(book){
 
 function externalReception(b){const e=b.external;if(!e||!Number.isFinite(e.rating)||!Number.isFinite(e.count)||e.count<=0)return '';const scope={liv0006:'Édition 2020 · PDF 2019',liv0007:'Œuvre · plusieurs éditions',liv0009:'Œuvre · plusieurs éditions',liv0012:'Une fiche de ce titre',liv0013:'Édition 2022 · PDF 2015',liv0019:'Œuvre originale · PDF extrait',liv0021:'Œuvre · plusieurs éditions'}[b.id]||'';
 return '<section class="external-reception scrapbook-rating"><img class="rating-drawing" src="'+esc(assetHref('images/objets/medaillon.svg'))+'" alt=""><p class="artist-kicker">Les étoiles venues d’ailleurs</p><h2>'+esc(e.site)+'</h2><p class="rating-value">'+formatNumber(e.rating)+' <small>/ 5</small></p>'+starLine(e.rating)+'<div class="rating-tallies"><span><b>'+formatNumber(e.count)+'</b> '+(e.count===1?'note':'notes')+'</span>'+(e.comments!==null?'<span><b>'+formatNumber(e.comments)+'</b> '+(e.comments===1?'critique':'critiques')+'</span>':'')+'</div>'+'<a class="editorial-link" href="'+esc(e.url)+'" target="_blank" rel="noopener">Lire les avis sur '+esc(e.site.replace(' — avis clients',''))+' ↗</a></section>';}
+
+// PDF chiffrés réservés au compte de Quentin : illisibles pour les autres visiteurs.
+function quentinClient(){return String(ellUser?.email||'').trim().toLowerCase()==='quentinmorel1912@gmail.com';}
+function canOpenEncrypted(book){return Boolean(book?.encryptedPdf)&&quentinClient();}
+const decryptedPdfs=new Map();
+async function decryptedPdf(book){
+ if(decryptedPdfs.has(book.id))return decryptedPdfs.get(book.id);
+ let pass='';
+ try{pass=localStorage.getItem('ell_cle_privee')||'';}catch{}
+ if(!pass)pass=window.prompt('Mot de passe de ta bibliothèque privée :')||'';
+ if(!pass)throw Error('Mot de passe nécessaire pour ouvrir ce livre.');
+ const response=await fetch(siteHref(book.encryptedPdf));
+ if(!response.ok)throw Error('Fichier du livre introuvable.');
+ const data=new Uint8Array(await response.arrayBuffer());
+ const base=await crypto.subtle.importKey('raw',new TextEncoder().encode(pass),'PBKDF2',false,['deriveKey']);
+ const key=await crypto.subtle.deriveKey({name:'PBKDF2',salt:data.slice(0,16),iterations:200000,hash:'SHA-256'},base,{name:'AES-GCM',length:256},false,['decrypt']);
+ let plain;
+ try{plain=await crypto.subtle.decrypt({name:'AES-GCM',iv:data.slice(16,28)},key,data.slice(28));}
+ catch{try{localStorage.removeItem('ell_cle_privee');}catch{}throw Error('Mot de passe incorrect. Recharge la page pour réessayer.');}
+ try{localStorage.setItem('ell_cle_privee',pass);}catch{}
+ const url=URL.createObjectURL(new Blob([plain],{type:'application/pdf'}));
+ decryptedPdfs.set(book.id,url);
+ return url;
+}
 function bookFileActions(book, meta) {
   if(book.accessLevel>readerLevel)return bookSubscriptionOffer(book);
   if(book.accessLevel||book.privatePdf){
     const read='lire.html?id='+encodeURIComponent(book.id)+'#reader-content';
     return '<div class="book-file-actions">'+lockBadge(book)+' <a class="btn" href="'+read+'">Ouvrir le lecteur</a> <button class="btn" type="button" data-private-download="'+esc(book.accessBookId||book.id)+'" data-public-download="'+String(!book.accessLevel && !book.quentinOnly && book.guestDownloads===true)+'">Télécharger le PDF</button></div>';
+  }
+  if(canOpenEncrypted(book)){
+    return '<div class="book-file-actions">'+lockBadge(book)+' <a class="btn" href="lire.html?id='+encodeURIComponent(book.id)+'#reader-content">Ouvrir le lecteur</a> <button class="btn" type="button" data-encrypted-download="'+esc(book.id)+'">Télécharger le PDF</button></div>';
   }
   const pdf = meta.pdf || meta.pdfPath;
   if(book.catalogueSource==='notices'&&!pdf){
@@ -3501,7 +3528,7 @@ function bookGuideMarkup(book, guide) {
         <summary><span class="book-chapter-index">${String(index + 1).padStart(2,'0')}</span>
           <strong>${esc(title)}</strong>${page ? `<span class="book-chapter-page">PDF p. ${page}</span>` : ''}</summary>
         <div class="book-chapter-text"><p>${esc(summary)}</p>
-        ${page && (book.pdfPath||book.privatePdf) ? `<a href="${esc(siteHref('lire.html?id=' + encodeURIComponent(book.id) + '&pdfpage=' + page + '#reader-content'))}">Lire à cette page ↗</a>` : ''}</div>
+        ${page && (book.pdfPath||book.privatePdf||canOpenEncrypted(book)) ? `<a href="${esc(siteHref('lire.html?id=' + encodeURIComponent(book.id) + '&pdfpage=' + page + '#reader-content'))}">Lire à cette page ↗</a>` : ''}</div>
       </details>
     </li>`).join('');
   return `<section class="book-guides" aria-label="Résumés du livre">
@@ -4566,7 +4593,7 @@ async function loadPublicCatalogue(){
    cover:safeCover,pdfPath:safePath,presentation:entry.description||entry.presentation||'',summary:entry.summary||entry.description||'',
    publisher:entry.publisher||'',pdfLanguage:entry.pdfLanguage||entry.language||entry.edition?.language||'',year:entry.publication_year||entry.year||'',isbn:entry.isbn||'',
    edition:entry.edition,pdfPages:entry.pdfPages,editorialBadge:entry.editorialBadge,chapterUnit:entry.chapterUnit,
-   shelves:entry.shelves,reviewLinks:Array.isArray(entry.review_links)?entry.review_links:[],chapters:Array.isArray(entry.chapters)?entry.chapters:[],
+   encryptedPdf:/^pdf\/prive\/[a-z0-9-]+\.enc$/.test(entry.encrypted_pdf||'')?entry.encrypted_pdf:'',shelves:entry.shelves,reviewLinks:Array.isArray(entry.review_links)?entry.review_links:[],chapters:Array.isArray(entry.chapters)?entry.chapters:[],
    addedAt:entry.published_at||entry.publishedAt||entry.created_at||entry.createdAt,catalogueSource:source};
  };
  state.books=state.books.filter(b=>!b.catalogueSource);
@@ -4827,6 +4854,10 @@ if ($('catalogue-search')) {
   $('catalogue-search').onreset = () => requestAnimationFrame(renderBooks);
 }
 let b=state.books.find(b=>b.id===id);
+if(canOpenEncrypted(b)&&$('reader-content')){
+  try{b={...b,pdf:await decryptedPdf(b)};}
+  catch(error){$('reader-content').textContent=error.message;return;}
+}
 if(b?.catalogueSource==='notices'&&!b.pdfPath&&!b.pdf&&!b.privatePdf&&$('reader-content')){
   $('reader-content').innerHTML=bookFileActions(b,b);
   return;
@@ -4985,6 +5016,17 @@ document.querySelectorAll('[data-count-download]').forEach(link=>link.addEventLi
  }catch(error){alert(error.message);}
  finally{delete link.dataset.pending;}
 }));
+document.querySelectorAll('[data-encrypted-download]').forEach(button=>button.onclick=async()=>{
+  button.disabled=true;
+  try{
+    const book=state.books.find(item=>item.id===button.dataset.encryptedDownload);
+    const link=document.createElement('a');
+    link.href=await decryptedPdf(book);
+    link.download=(book.title||'livre').replace(/[\\/:*?"<>|]+/g,' ').trim()+'.pdf';
+    document.body.append(link);link.click();link.remove();
+  }catch(error){alert(error.message);}
+  finally{button.disabled=false;}
+});
 document.querySelectorAll('[data-private-download]').forEach(button=>button.onclick=async()=>{
   button.disabled=true;
   try{
