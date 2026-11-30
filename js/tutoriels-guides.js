@@ -48,8 +48,8 @@ const voiceReady=new Promise(resolve=>{
  setTimeout(()=>resolve(pickVoice()),1500);
 });
 function voiceMode(){
- let mode='auto';try{mode=localStorage.getItem('ell_tuto_voix')||'auto';}catch{}
- if(mode==='studio'||!deviceVoice)return 'studio';
+ let mode='studio';try{mode=localStorage.getItem('ell_tuto_voix')||'studio';}catch{}
+ if(mode!=='appareil'||!deviceVoice)return 'studio';
  return 'appareil';
 }
 

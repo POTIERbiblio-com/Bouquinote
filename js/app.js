@@ -4688,7 +4688,7 @@ function renderRecommendations(){
 // Accueil : des livres visibles tout de suite (nouveautés et très recherchés)
 function renderHomeShelves(){
  if(document.getElementById('home-shelves'))return;
- const anchor=document.querySelector('.home-steps')||document.querySelector('.cover-affiche');
+ const anchor=document.querySelector('.home-how')||document.querySelector('.cover-affiche');
  if(!anchor)return;
  const pool=state.books.filter(book=>!book.quentinOnly&&book.cover&&!String(book.id).startsWith('demo'));
  const time=book=>Date.parse(book.addedAt||'')||0;
