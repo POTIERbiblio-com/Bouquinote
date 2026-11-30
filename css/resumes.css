@@ -1,0 +1,23 @@
+.page-resume .site-main{max-width:980px;margin:0 auto;padding:clamp(1rem,3vw,2rem) clamp(1rem,4vw,2rem) 3rem}
+.page-resume h1{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:clamp(2.1rem,6vw,3.4rem);line-height:1.05;color:#5f2c4b;margin:.3rem 0 .4rem;text-wrap:balance}
+.page-resume h2{font-family:Caveat,"Segoe Print",cursive;font-size:clamp(1.8rem,4.5vw,2.4rem);color:#5f2c4b;margin:2rem 0 .6rem;line-height:1}
+.page-resume h3{font-size:1.05rem;margin:0 0 .3rem;color:#4a2140}
+.page-resume p,.page-resume li{line-height:1.65;max-width:70ch}
+.resume-head{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(1rem,4vw,2.2rem);align-items:center;padding:1.2rem;border-radius:22px;background:#fffaf6;box-shadow:0 10px 30px #5f2c4b1a}
+.resume-cover{width:clamp(120px,22vw,220px);height:auto;border-radius:6px;box-shadow:0 10px 24px #5f2c4b40;transform:rotate(-2deg);background:#f3e2ec}
+.resume-kicker{margin:0;font-weight:800;color:#a24b78;font-size:.9rem}
+.resume-author{margin:0 0 1rem;font-size:1.1rem}.resume-author a{color:#7b2d5a}
+.resume-actions{display:flex;flex-wrap:wrap;gap:.6rem}
+.resume-chapitres{padding-left:1.2rem}.resume-chapitres li{margin:0 0 1rem}
+.resume-ident{border-collapse:collapse;width:100%;max-width:560px;background:#fffaf6;border-radius:14px;overflow:hidden}
+.resume-ident th,.resume-ident td{padding:.55rem .8rem;border-bottom:1px solid #f0dbe7;text-align:left;vertical-align:top}.resume-ident th{width:40%;color:#7a5a6d;font-weight:700}
+.resume-faq details{margin:.5rem 0;padding:.7rem 1rem;border-radius:14px;background:#fffaf6}.resume-faq summary{cursor:pointer;font-weight:800;color:#5f2c4b}
+.resume-related,.resume-books{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:1rem;padding:0;list-style:none}
+.resume-related a{display:grid;gap:.3rem;text-decoration:none;color:#3e2433}.resume-related img{width:100%;height:auto;aspect-ratio:11/16;object-fit:cover;border-radius:6px;box-shadow:0 6px 14px #5f2c4b2e}.resume-related small{color:#7a5a6d}
+.resume-books{grid-template-columns:minmax(0,1fr)}.resume-books a{display:grid;grid-template-columns:90px minmax(0,1fr);gap:1rem;align-items:start;padding:.8rem;border-radius:16px;background:#fffaf6;text-decoration:none;color:#3e2433}.resume-books img{width:90px;height:auto;border-radius:5px}.resume-books span{display:grid;gap:.25rem}.resume-books small{color:#6d5262}
+.resume-cta{margin-top:2.4rem;padding:1.3rem;border-radius:22px;background:linear-gradient(120deg,#fbd5e6,#fbe6a2);display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between}.resume-cta p{margin:0}
+.resume-lead{font-size:1.1rem;color:#5a4452}
+.resume-az{display:flex;flex-wrap:wrap;gap:.3rem .7rem;font-weight:800}.resume-az a{color:#7b2d5a}
+.resume-list{padding-left:1.1rem}.resume-list small{color:#7a5a6d}
+.guide-steps{counter-reset:s;list-style:none;padding:0;display:grid;gap:.8rem}.guide-steps li{counter-increment:s;padding:.9rem 1rem .9rem 3.3rem;position:relative;border-radius:16px;background:#fffaf6}.guide-steps li::before{content:counter(s);position:absolute;left:.9rem;top:.85rem;width:1.8rem;height:1.8rem;border-radius:50%;background:#5f2c4b;color:#fff;display:grid;place-items:center;font-weight:800}
+@media (max-width:560px){.resume-head{grid-template-columns:minmax(0,1fr);text-align:center}.resume-cover{margin:0 auto}.resume-actions{justify-content:center}}
