@@ -4495,8 +4495,7 @@ function mergeCatalogueDuplicates(rules){
    for(const field of ['cover','presentation','summary','external','edition'])if(!book[field]&&other[field])book[field]=other[field];
    for(const field of ['chapters','reviewLinks','sources'])if(!book[field]?.length&&other[field]?.length)book[field]=other[field];
   }
-  // Tous les livres du catalogue sont en accès libre : aucun cadenas.
- book.accessLevel=0;
+  book.accessLevel=Number(rule?.access_level||0);
   book.accessBookId=rule?.book_id||book.id;
   if(book.accessLevel){delete book.pdf;delete book.pdfPath;}
   // Only the inventory, rather than the presence of a catalogue entry, confirms a PDF.
@@ -4578,7 +4577,6 @@ function applyEditorialCorrections(){
   const badge=EDITORIAL_BADGES[key]||Object.entries(EDITORIAL_BADGES).find(([name])=>name.split('|')[0]===key.split('|')[0]&&key.split('|')[1]?.startsWith(name.split('|')[1].split(' ')[0]))?.[1];
   if(badge)book.editorialBadge=badge;
   if(EDITORIAL_REVIEW_LINKS[key])book.reviewLinks=[...new Set([...(Array.isArray(book.reviewLinks)?book.reviewLinks:[]),...EDITORIAL_REVIEW_LINKS[key]])];
-  book.accessLevel=0;
  }
 }
 async function applyCatalogueAccess(){
