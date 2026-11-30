@@ -145,7 +145,7 @@ export function bindRecentReviews({books,genres,aliases}) {
   form.addEventListener('reset',()=>requestAnimationFrame(()=>{limit=24;render();}));
   more.onclick=()=>{limit+=24;render();};
   function show() {
-    section.hidden=location.hash!=='#critiques-recentes';
+    section.hidden=section.dataset.always!=='1'&&location.hash!=='#critiques-recentes';
     if(!section.hidden) {
       if(stale)void refresh();
       requestAnimationFrame(()=>section.scrollIntoView({block:'start'}));

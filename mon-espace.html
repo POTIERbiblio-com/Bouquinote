@@ -78,5 +78,6 @@ onAuthStateChanged(auth,async user=>{const link=$f('firebase-admin-link'),premiu
 $f('firebase-logout').onclick=async()=>{try{await signOut(auth);location.assign('connexion-firebase.html');}catch(e){$f('firebase-status').textContent='Déconnexion impossible : '+(e.code||'erreur inconnue');}};
 </script>
 
-<script>if("serviceWorker" in navigator)window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));</script><script type="module" src="js/propositions-compte.js?v=decisions-20261119"></script></body>
+<script>if("serviceWorker" in navigator)window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));</script><script type="module" src="js/propositions-compte.js?v=decisions-20261119"></script><script src="js/quentin-nav.js?v=1" type="module"></script>
+</body>
 </html>

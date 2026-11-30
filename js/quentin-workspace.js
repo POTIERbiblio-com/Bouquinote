@@ -38,7 +38,7 @@ async function renderWorkspace(account){
     library.textContent='Ma bibliothèque privée';
     const reviews=document.createElement('a');
     reviews.className='btn secondary';
-    reviews.href='#critiques-recentes';
+    reviews.href='critiques-recentes.html';
     reviews.textContent='Critiques récentes';
     const count=document.createElement('span');
     count.dataset.unread='';
@@ -48,14 +48,18 @@ async function renderWorkspace(account){
     addBook.className='btn secondary';
     addBook.href='publier-livre.html?selection=privee';
     addBook.textContent='Ajouter un livre privé';
-    navigation.append(library,addBook,reviews);
+    const ready=document.createElement('a');
+    ready.className='btn secondary';
+    ready.href='import-prive.html';
+    ready.textContent='Livres prêts à ajouter (11)';
+    navigation.append(library,ready,addBook,reviews);
     workspace.append(heading,navigation);
     workspace.hidden=false;
     inbox.hidden=false;
     if(!document.querySelector('script[data-quentin-catalogue]')){
       const catalogue=document.createElement('script');
       catalogue.dataset.quentinCatalogue='';
-      catalogue.src='js/app.js?v=editions-20261130';
+      catalogue.src='js/app.js?v=maj-20261130b';
       catalogue.onerror=()=>{
         catalogue.remove();
         if(request!==generation)return;

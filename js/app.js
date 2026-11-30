@@ -320,7 +320,7 @@ const LIVRES_INITIAUX=[
     "genre": "vie-et-societe",
     "sub": "5",
     "cover": "images/niveau-4-livres/vie-et-societe/vie-pratique/liv0004-couverture.jpg",
-    "presentation": "Un guide de développement personnel consacré à la pensée positive. La notice des médiathèques de La Rochelle identifie Averil Leimon et Gladeana McMahon et mentionne Béatrice Millêtre.",
+    "presentation": "Un guide de développement personnel consacré à la pensée positive.",
     "summary": "",
     "text": "",
     "publisher": "First",
@@ -346,7 +346,7 @@ const LIVRES_INITIAUX=[
   {
     "id": "liv0006",
     "title": "10 bonnes raisons de devenir entrepreneur",
-    "author": "Philippe Simo (attribution de la notice Goodreads)",
+    "author": "Philippe Simo",
     "genre": "savoirs",
     "sub": "5",
     "year": 2019,
@@ -354,7 +354,7 @@ const LIVRES_INITIAUX=[
     "isbn": "",
     "edition": "Livret PDF daté 2019. Une édition commerciale homonyme de Philippe Simo est référencée en 2020 ; son ISBN n’est pas attribué au fichier fourni.",
     "contributors": "",
-    "presentation": "Ce livret s’adresse à des étudiants, des salariés et des personnes qui envisagent de créer une activité. Il défend l’entrepreneuriat comme un choix de vie, en partant des raisons qui peuvent donner envie de se lancer plutôt que des formalités administratives. Chaque motivation est présentée dans une courte séquence : sortir de la routine, donner du sens à son travail, rechercher de l’autonomie, relever un défi ou contribuer à la vie des autres.\n\nLe texte emploie un ton direct, des comparaisons et des exemples destinés à provoquer une décision. Il insiste notamment sur l’apprentissage, la responsabilité et la possibilité de construire un métier qui corresponde à ses aspirations. La liberté y est associée à une prise de risque : l’auteur oppose la prévisibilité du salariat à l’incertitude de l’activité indépendante. Le document se termine par une invitation à poursuivre la démarche auprès d’Investir au Pays.\n\nIl s’agit donc d’un support de motivation et de découverte, à lire pour clarifier ses envies et ses raisons d’entreprendre. Son organisation ne correspond pas à celle d’un manuel de création d’entreprise : on n’y trouve pas une étude complète du marché, un prévisionnel financier ou un examen des statuts juridiques. La date 2019 appartient au PDF ; la notice extérieure porte sur une édition Kindle publiée le 5 avril 2020.",
+    "presentation": "Ce livret s’adresse à des étudiants, des salariés et des personnes qui envisagent de créer une activité. Il défend l’entrepreneuriat comme un choix de vie, en partant des raisons qui peuvent donner envie de se lancer plutôt que des formalités administratives. Chaque motivation est présentée dans une courte séquence : sortir de la routine, donner du sens à son travail, rechercher de l’autonomie, relever un défi ou contribuer à la vie des autres.\n\nLe texte emploie un ton direct, des comparaisons et des exemples destinés à provoquer une décision. Il insiste notamment sur l’apprentissage, la responsabilité et la possibilité de construire un métier qui corresponde à ses aspirations. La liberté y est associée à une prise de risque : l’auteur oppose la prévisibilité du salariat à l’incertitude de l’activité indépendante. Le document se termine par une invitation à poursuivre la démarche auprès d’Investir au Pays.\n\nIl s’agit donc d’un support de motivation et de découverte, à lire pour clarifier ses envies et ses raisons d’entreprendre. Son organisation ne correspond pas à celle d’un manuel de création d’entreprise : on n’y trouve pas une étude complète du marché, un prévisionnel financier ou un examen des statuts juridiques.",
     "themes": [
       "entrepreneuriat",
       "motivation",
@@ -944,7 +944,7 @@ const LIVRES_INITIAUX=[
   {
     "id": "liv0020",
     "title": "Astuces & Déblocage · V.1",
-    "author": "Traumato (signature du document)",
+    "author": "Traumato",
     "genre": "savoirs",
     "sub": "6",
     "publisher": "",
@@ -1107,7 +1107,7 @@ const REFERENCES_CATALOGUE={
     "url": "https://www.exvibris.com/MBN/2-Stockage/0_GENERALITES_PROLEGOMENES/01_Bibliographie%20m%C3%A9thodique%20de%20la%20science%20occulte%20-%20Papus%201892.pdf"
   },
   "liv0004": {
-    "presentation": "Un guide de développement personnel consacré à la pensée positive. La notice des médiathèques de La Rochelle identifie Averil Leimon et Gladeana McMahon et mentionne Béatrice Millêtre.",
+    "presentation": "Un guide de développement personnel consacré à la pensée positive.",
     "question": "Je choisis une proposition du livre et je note dans quelle situation elle serait applicable.",
     "label": "Notice des médiathèques de La Rochelle",
     "url": "https://mediatheques.agglo-larochelle.fr/doc/SYRACUSE/1893300/la-pensee-positive-pour-les-nuls-averil-leimon-gladeana-mcmahon"
@@ -1149,8 +1149,8 @@ function planLock(level){
 }
 function lockBadge(book){
  if(book.accessLevel)return planLock(book.accessLevel);
- if(book.editorialBadge==='orange')return '<span class="book-editorial-pick book-editorial-pick-orange">✦ Sélection du site</span>';
- if(book.editorialBadge==='jaune')return '<span class="book-editorial-pick book-editorial-pick-jaune">✦ À lire</span>';
+ if(book.editorialBadge==='orange')return '<span class="book-editorial-pick book-editorial-pick-orange">✦ Très recherché · rare</span>';
+ if(book.editorialBadge==='jaune')return '<span class="book-editorial-pick book-editorial-pick-jaune">✦ Coup de cœur</span>';
  return '';
 }
 function bookSubscriptionOffer(book){
@@ -1422,7 +1422,7 @@ function renderHighlights(){let el=$('highlights');if(!el)return;let items=state
 function renderNotes(){let el=$('notes');if(!el)return;el.innerHTML=state.notes.filter(n=>n.kind===el.dataset.kind).map(n=>{let b=state.books.find(b=>b.id===n.book);return '<article class="panel"><h2>'+esc(n.title)+'</h2><a href="'+bookLink(b||{id:n.book})+'">'+esc(b?.title||'Livre')+'</a> · '+esc(n.page)+'<p style="white-space:pre-wrap">'+esc(n.body)+'</p><button data-edit-note="'+esc(n.id)+'">Modifier</button><button data-delete-note="'+esc(n.id)+'">Supprimer</button></article>';}).join('')||'<p class="empty">Ton carnet est prêt pour ta première note.</p>';el.querySelectorAll('[data-edit-note]').forEach(btn=>btn.onclick=()=>{let n=state.notes.find(n=>n.id===btn.dataset.editNote);$('note-form').dataset.edit=n.id;$('book-select').value=n.book;$('note-title').value=n.title;$('note-page').value=n.page;$('note-body').value=n.body;$('note-title').focus();});el.querySelectorAll('[data-delete-note]').forEach(btn=>btn.onclick=async()=>{if(!confirm('Supprimer cette note ?'))return;state.notes=state.notes.filter(n=>n.id!==btn.dataset.deleteNote);await save();renderNotes();});}
 function renderQuestions(){if(!$('questions'))return;$('questions').innerHTML=state.questions.map(q=>'<article class="panel"><p>'+esc(state.books.find(b=>b.id===q.book)?.title)+'</p><h2>'+esc(q.question)+'</h2><label>Ma réponse</label><textarea aria-label="Ma réponse à la question"></textarea><details><summary>Comparer avec ma réponse attendue</summary><p>'+esc(q.answer)+'</p></details><button data-remove-question="'+esc(q.id)+'">Supprimer la question</button></article>').join('');$('questions').querySelectorAll('[data-remove-question]').forEach(btn=>btn.onclick=async()=>{if(!confirm('Supprimer cette question ?'))return;state.questions=state.questions.filter(q=>q.id!==btn.dataset.removeQuestion);await save();renderQuestions();});}
 function applyDesign(){if(state.design.bg)document.body.style.backgroundColor=state.design.bg;let st=$('user-design');if(!st){st=document.createElement('style');st.id='user-design';document.head.appendChild(st);}st.textContent=state.design.accent?'.btn,button{background:'+state.design.accent+'}':'';}
-const ORIGINAL_CATALOGUE={"liv0001": {"id": "liv0001", "title": "L’Art d’avoir toujours raison", "author": "Arthur Schopenhauer", "genre": "savoirs", "sub": "2", "cover": "images/niveau-4-livres/savoirs/philosophie/liv0001-couverture.jpg", "presentation": "Un essai sur les procédés employés dans une controverse. Schopenhauer examine la façon dont on peut prendre l’avantage dans un débat, y compris lorsque la solidité des arguments est en question.", "summary": "", "text": ""}, "liv0002": {"id": "liv0002", "title": "Cerveau et odorat", "author": "Moustafa Bensafi et Catherine Rouby", "genre": "savoirs", "sub": "0", "cover": "images/niveau-4-livres/savoirs/sciences/liv0002-couverture.jpg", "presentation": "Moustafa Bensafi et Catherine Rouby explorent l’odorat et ses liens avec les émotions, la mémoire et la vie sociale.", "summary": "", "text": ""}, "liv0003": {"id": "liv0003", "title": "La Science secrète", "author": "Dr Ferran, Papus, Eugène Nus, Julien Lejay et S. de Guaita", "genre": "spiritualites", "sub": "3", "cover": "images/niveau-4-livres/spiritualites/esoterisme/liv0003-couverture.jpg", "presentation": "Ce recueil réunit plusieurs textes d’ésotérisme, dont des contributions sur la théosophie et la kabbale.", "summary": "", "text": ""}, "liv0004": {"id": "liv0004", "title": "La Pensée positive pour les nuls", "author": "Averil Leimon, Gladeana McMahon et Béatrice Millêtre", "genre": "vie-et-societe", "sub": "2", "cover": "images/niveau-4-livres/vie-et-societe/vie-pratique/liv0004-couverture.jpg", "presentation": "Un guide de développement personnel consacré à la pensée positive. La notice des médiathèques de La Rochelle identifie Averil Leimon et Gladeana McMahon et mentionne Béatrice Millêtre.", "summary": "", "text": ""}, "liv0005": {"id": "liv0005", "title": "Créer et gérer une entreprise", "author": "Jacques-Daniel Rochat", "genre": "savoirs", "sub": "4", "cover": "images/niveau-4-livres/savoirs/economie-et-politique/liv0005-couverture.jpg", "presentation": "Ce guide aborde la conception et la gestion d’une entreprise avec des exemples portant notamment sur le budget, le financement et la comptabilité.", "summary": "", "text": ""}, "liv0006": {"id": "liv0006", "title": "10 bonnes raisons de devenir entrepreneur", "author": "Auteur non identifié sur la couverture", "genre": "savoirs", "sub": "4", "cover": "images/niveau-4-livres/savoirs/economie-et-politique/liv0006-couverture.jpg", "presentation": "Un document qui présente dix motivations pour entreprendre. La référence ci-dessous le rattache à l’initiative Construire l’Afrique de Demain.", "summary": "", "text": ""}, "demo-carnet": {"id": "demo-carnet", "title": "Le carnet ouvert", "author": "Exercice de lecture · texte original du site", "genre": "fiction", "sub": "7", "cover": "", "presentation": "Un texte original court pour essayer le lecteur et les annotations du carnet.", "summary": "Une lectrice relit un passage et découvre ce qui l’a marquée.", "text": "J’avais posé le livre sur le bord de la table, à côté du carnet que j’ouvrais rarement. Ce soir-là, j’ai relu la même phrase trois fois. La première fois, j’ai suivi l’histoire. La deuxième, j’ai reconnu quelque chose de familier. À la troisième, j’ai compris que je cherchais les mots pour le dire.\n\nDans le carnet, j’ai écrit une seule ligne : « Revenir ici demain. » Le lendemain, la phrase était toujours la même. Ma question, elle, avait changé."}};
+const ORIGINAL_CATALOGUE={"liv0001": {"id": "liv0001", "title": "L’Art d’avoir toujours raison", "author": "Arthur Schopenhauer", "genre": "savoirs", "sub": "2", "cover": "images/niveau-4-livres/savoirs/philosophie/liv0001-couverture.jpg", "presentation": "Un essai sur les procédés employés dans une controverse. Schopenhauer examine la façon dont on peut prendre l’avantage dans un débat, y compris lorsque la solidité des arguments est en question.", "summary": "", "text": ""}, "liv0002": {"id": "liv0002", "title": "Cerveau et odorat", "author": "Moustafa Bensafi et Catherine Rouby", "genre": "savoirs", "sub": "0", "cover": "images/niveau-4-livres/savoirs/sciences/liv0002-couverture.jpg", "presentation": "Moustafa Bensafi et Catherine Rouby explorent l’odorat et ses liens avec les émotions, la mémoire et la vie sociale.", "summary": "", "text": ""}, "liv0003": {"id": "liv0003", "title": "La Science secrète", "author": "Dr Ferran, Papus, Eugène Nus, Julien Lejay et S. de Guaita", "genre": "spiritualites", "sub": "3", "cover": "images/niveau-4-livres/spiritualites/esoterisme/liv0003-couverture.jpg", "presentation": "Ce recueil réunit plusieurs textes d’ésotérisme, dont des contributions sur la théosophie et la kabbale.", "summary": "", "text": ""}, "liv0004": {"id": "liv0004", "title": "La Pensée positive pour les nuls", "author": "Averil Leimon, Gladeana McMahon et Béatrice Millêtre", "genre": "vie-et-societe", "sub": "2", "cover": "images/niveau-4-livres/vie-et-societe/vie-pratique/liv0004-couverture.jpg", "presentation": "Un guide de développement personnel consacré à la pensée positive.", "summary": "", "text": ""}, "liv0005": {"id": "liv0005", "title": "Créer et gérer une entreprise", "author": "Jacques-Daniel Rochat", "genre": "savoirs", "sub": "4", "cover": "images/niveau-4-livres/savoirs/economie-et-politique/liv0005-couverture.jpg", "presentation": "Ce guide aborde la conception et la gestion d’une entreprise avec des exemples portant notamment sur le budget, le financement et la comptabilité.", "summary": "", "text": ""}, "liv0006": {"id": "liv0006", "title": "10 bonnes raisons de devenir entrepreneur", "author": "Auteur non identifié sur la couverture", "genre": "savoirs", "sub": "4", "cover": "images/niveau-4-livres/savoirs/economie-et-politique/liv0006-couverture.jpg", "presentation": "Un document qui présente dix motivations pour entreprendre. La référence ci-dessous le rattache à l’initiative Construire l’Afrique de Demain.", "summary": "", "text": ""}, "demo-carnet": {"id": "demo-carnet", "title": "Le carnet ouvert", "author": "Exercice de lecture · texte original du site", "genre": "fiction", "sub": "7", "cover": "", "presentation": "Un texte original court pour essayer le lecteur et les annotations du carnet.", "summary": "Une lectrice relit un passage et découvre ce qui l’a marquée.", "text": "J’avais posé le livre sur le bord de la table, à côté du carnet que j’ouvrais rarement. Ce soir-là, j’ai relu la même phrase trois fois. La première fois, j’ai suivi l’histoire. La deuxième, j’ai reconnu quelque chose de familier. À la troisième, j’ai compris que je cherchais les mots pour le dire.\n\nDans le carnet, j’ai écrit une seule ligne : « Revenir ici demain. » Le lendemain, la phrase était toujours la même. Ma question, elle, avait changé."}};
 function catalogueBook(b){return LIVRES_INITIAUX.find(x=>x.id===b.id&&x.pdfPath)||null;}
 function pdfAddress(b){const file=b.pdf||b.pdfPath;if(!file)return '';if(b.pdfPath&&!b.pdf&&typeof previewPDF==='function')return previewPDF(b.pdfPath);return file;}
 function starLine(value){return '<p class="rating-stars" aria-hidden="true"><span class="star-track">★★★★★<span style="width:'+Math.min(100,Math.max(0,Number(value)*20))+'%">★★★★★</span></span></p>';}
@@ -1488,7 +1488,7 @@ async function refreshReaderReviews(book){
 }
 
 function externalReception(b){const e=b.external;if(!e||!Number.isFinite(e.rating)||!Number.isFinite(e.count)||e.count<=0)return '';const scope={liv0006:'Édition 2020 · PDF 2019',liv0007:'Œuvre · plusieurs éditions',liv0009:'Œuvre · plusieurs éditions',liv0012:'Une fiche de ce titre',liv0013:'Édition 2022 · PDF 2015',liv0019:'Œuvre originale · PDF extrait',liv0021:'Œuvre · plusieurs éditions'}[b.id]||'';
-return '<section class="external-reception scrapbook-rating"><img class="rating-drawing" src="'+esc(assetHref('images/objets/medaillon.svg'))+'" alt=""><p class="artist-kicker">Les étoiles venues d’ailleurs</p><h2>'+esc(e.site)+'</h2><p class="rating-value">'+formatNumber(e.rating)+' <small>/ 5</small></p>'+starLine(e.rating)+'<div class="rating-tallies"><span><b>'+formatNumber(e.count)+'</b> '+(e.count===1?'note':'notes')+'</span>'+(e.comments!==null?'<span><b>'+formatNumber(e.comments)+'</b> '+(e.comments===1?'critique':'critiques')+'</span>':'')+'</div>'+(scope?'<small class="rating-scope">'+esc(scope)+'</small>':'')+'<a class="editorial-link" href="'+esc(e.url)+'" target="_blank" rel="noopener">Lire les avis sur '+esc(e.site.replace(' — avis clients',''))+' ↗</a><small class="rating-date">Relevé du '+esc(e.checked)+'</small></section>';}
+return '<section class="external-reception scrapbook-rating"><img class="rating-drawing" src="'+esc(assetHref('images/objets/medaillon.svg'))+'" alt=""><p class="artist-kicker">Les étoiles venues d’ailleurs</p><h2>'+esc(e.site)+'</h2><p class="rating-value">'+formatNumber(e.rating)+' <small>/ 5</small></p>'+starLine(e.rating)+'<div class="rating-tallies"><span><b>'+formatNumber(e.count)+'</b> '+(e.count===1?'note':'notes')+'</span>'+(e.comments!==null?'<span><b>'+formatNumber(e.comments)+'</b> '+(e.comments===1?'critique':'critiques')+'</span>':'')+'</div>'+'<a class="editorial-link" href="'+esc(e.url)+'" target="_blank" rel="noopener">Lire les avis sur '+esc(e.site.replace(' — avis clients',''))+' ↗</a></section>';}
 function bookFileActions(book, meta) {
   if(book.accessLevel>readerLevel)return bookSubscriptionOffer(book);
   if(book.accessLevel||book.privatePdf){
@@ -3486,7 +3486,7 @@ function bookPassport(book, meta, guide) {
     </div>
     <dl class="passport-facts">${facts.filter(([,value]) => value).map(([label,value,kind]) => `
       <div class="passport-fact passport-${kind}"><dt>${esc(label)}</dt><dd>${esc(value)}</dd></div>`).join('')}</dl>
-    ${notes.length ? `<div class="passport-notes">${notes.map(note=>`<p>${esc(note)}</p>`).join('')}</div>` : ''}
+
   </section>`;
 }
 
@@ -3520,7 +3520,7 @@ function bookGuideMarkup(book, guide) {
         <span class="book-guide-arrow" aria-hidden="true">↓</span>
       </summary>
       <div class="book-guide-content">
-${unit === 'Repères d’après le sommaire' ? '<p class="book-chapter-context">Repères rédigés d’après le sommaire et la présentation de l’éditeur.</p>' : ''}
+
         ${entries ? '<ol class="book-chapter-list">' + entries + '</ol>' : '<p>Les chapitres de cette fiche restent à documenter.</p>'}
       </div>
     </details>
@@ -3538,7 +3538,7 @@ function bookReviewLinks(links){
  return '<section class="book-guides"><h2>Critiques et avis externes</h2><ul>'+reviews.map(review=>'<li><a href="'+esc(review.url)+'" target="_blank" rel="noopener noreferrer">Lire sur '+esc(review.name)+' ↗</a></li>').join('')+'</ul></section>';
 }
 function detailMarkup(b){const meta={...b};const guide=Object.hasOwn(READING_GUIDES,b.id)?READING_GUIDES[b.id]:null;const art=BOOK_ART[b.id]||({liv0015:['train-fleuri.jpg','Quel chemin prendre ?'],liv0016:['telephone-rose.jpg','Le premier appel'],liv0017:['lecteur-journal.jpg','Diriger une équipe'],liv0018:['chuchotement.jpg','Nos influences'],liv0019:['portrait-bulle.jpg','Prendre la parole'],liv0020:['telephone-pastel.jpg','Le téléphone côté atelier'],liv0021:['conversation-sur-canape.jpg','Le temps d’écouter'],liv0022:['televiseurs-roses.jpg','Derrière l’écran'],liv0023:['regard-curieux.jpg','De l’action à la pensée'],liv0024:['ampoule-etoiles.jpg','Ce que l’on croit possible']})[b.id]||['livre-paysage.jpg','Un monde entre les pages'];const tags=meta.themes||[];
-return '<div class="book-dossier album-book"><header class="album-opening"><div class="album-heading"><p class="album-rayon"><a href="'+siteHref(b.quentinOnly?'bibliotheque-privee.html?genre='+encodeURIComponent(b.genre)+'&amp;sub='+encodeURIComponent(b.sub):b.genre==='a-classer'?'mes-livres.html?genre=a-classer':'livres-'+b.genre+'-'+b.sub+'.html')+'">'+esc(GENRES[b.genre]?.[1][b.sub])+' ↗</a></p><h1>'+esc(b.title)+'</h1><p class="album-author">'+esc(b.author)+'</p></div><figure class="album-montage"><img class="album-landscape" src="'+esc(assetHref('images/atelier/'+art[0]))+'" alt=""><img class="album-endpaper" src="'+esc(assetHref('images/collage/papier-fleuri.jpg'))+'" alt=""><div class="album-cover-polaroid">'+smallCover({...b,cover:b.cover||meta.cover})+'<img class="album-cover-flower" src="'+esc(assetHref('images/carnet-illustre/sticker-fleur.svg'))+'" alt=""></div></figure>'+bookFileActions(b,meta)+'</header>'+
+return '<div class="book-dossier album-book"><header class="album-opening"><div class="album-heading"><p class="album-rayon"><a href="'+siteHref(b.quentinOnly?'bibliotheque-privee.html?genre='+encodeURIComponent(b.genre)+'&amp;sub='+encodeURIComponent(b.sub):b.genre==='a-classer'?'mes-livres.html?genre=a-classer':'livres-'+b.genre+'-'+b.sub+'.html')+'">'+esc(GENRES[b.genre]?.[1][b.sub])+' ↗</a></p><h1>'+esc(b.title)+'</h1>'+(b.editorialBadge?lockBadge(b):'')+'<p class="album-author">'+esc(b.author)+'</p></div><figure class="album-montage"><img class="album-landscape" src="'+esc(assetHref('images/atelier/'+art[0]))+'" alt=""><img class="album-endpaper" src="'+esc(assetHref('images/collage/papier-fleuri.jpg'))+'" alt=""><div class="album-cover-polaroid">'+smallCover({...b,cover:b.cover||meta.cover})+'<img class="album-cover-flower" src="'+esc(assetHref('images/carnet-illustre/sticker-fleur.svg'))+'" alt=""></div></figure>'+bookFileActions(b,meta)+'</header>'+
 bookPassport(b,meta,guide)+bookGuideMarkup(b,guide)+
 bookReviewLinks(meta.reviewLinks)+
 (b.quentinOnly?privateBookControls(b):catalogueControls(b))+(adminEnabled&&!b.quentinOnly?'<p><a class="btn secondary" href="'+esc(siteHref('ajouter-livre.html?id='+encodeURIComponent(b.id)))+'">Modifier cette fiche</a></p>':'')+
@@ -4439,7 +4439,8 @@ function mergeCatalogueDuplicates(rules){
    for(const field of ['cover','presentation','summary','external','edition'])if(!book[field]&&other[field])book[field]=other[field];
    for(const field of ['chapters','reviewLinks','sources'])if(!book[field]?.length&&other[field]?.length)book[field]=other[field];
   }
-  book.accessLevel=Number(rule?.access_level||0);
+  // Tous les livres du catalogue sont en accès libre : aucun cadenas.
+ book.accessLevel=0;
   book.accessBookId=rule?.book_id||book.id;
   if(book.accessLevel){delete book.pdf;delete book.pdfPath;}
   // Only the inventory, rather than the presence of a catalogue entry, confirms a PDF.
@@ -4449,12 +4450,87 @@ function mergeCatalogueDuplicates(rules){
  state.books=selected;
  id=catalogueAliases.get(id)||id;
 }
+
+// Corrections éditoriales : genres, sous-genres, rayons secondaires et pastilles.
+// Appliquées à tous les livres, y compris ceux chargés depuis les catalogues en ligne.
+const EDITORIAL_CORRECTIONS={
+ '10 points cles pour reussir|jean philippe tixier':{genre:'savoirs',sub:'5',shelves:[]},
+ '10 bonnes raisons de devenir entrepreneur|philippe simo attribution':{genre:'savoirs',sub:'5',shelves:[]},
+ 'creer et gerer une entreprise|jacques daniel rochat':{genre:'savoirs',sub:'5',shelves:[]},
+ 'la chevre de ma mere|ricardo kaniama':{genre:'vie-et-societe',sub:'4',shelves:[{genre:'savoirs',sub:'5'}]},
+ 'doublez vos contacts|michael j durkin':{genre:'savoirs',sub:'8',shelves:[{genre:'savoirs',sub:'5'}]},
+ 'la puissance de votre subconscient|joseph murphy':{genre:'spiritualites',sub:'1',shelves:[{genre:'vie-et-societe',sub:'5'}]},
+ 'les secrets de la loi de l attraction|xavier cornette de saint cyr':{genre:'spiritualites',sub:'1',shelves:[{genre:'vie-et-societe',sub:'5'}]},
+ 'les secrets de la loi d attraction|sie issa':{genre:'spiritualites',sub:'1',shelves:[{genre:'vie-et-societe',sub:'5'}]},
+ 'strategie|robert greene':{genre:'savoirs',sub:'5',shelves:[{genre:'savoirs',sub:'3'}]},
+ 'les lois de la nature humaine|robert greene':{genre:'savoirs',sub:'1',shelves:[{genre:'vie-et-societe',sub:'6'}]},
+ 'optimiser son temps facilement|aurelien vezzani':{genre:'vie-et-societe',sub:'5',shelves:[{genre:'vie-et-societe',sub:'2'}]},
+ 'le grand livre des metiers|la redaction de l etudiant':{genre:'vie-et-societe',sub:'2',shelves:[{genre:'jeunesse',sub:'3'}]},
+ 'astuces deblocage v 1|traumato signature du document':{genre:'savoirs',sub:'6',shelves:[]},
+ 'les virus informatiques|meye protect lab':{genre:'savoirs',sub:'6',shelves:[]},
+ // Livres ajoutés au carnet privé
+ 'amnesty|aravind adiga':{"genre": "fiction", "sub": "0", "shelves": []},
+ 'stendhal romancier|maurice bardeche':{"genre": "arts", "sub": "4", "shelves": [{"genre": "savoirs", "sub": "3"}]},
+ 'trois|roberto bolano':{"genre": "fiction", "sub": "6", "shelves": []},
+ 'le singe en nous|frans de waal':{"genre": "savoirs", "sub": "0", "shelves": [{"genre": "savoirs", "sub": "1"}]},
+ 'jean un homme hors du temps|axel kahn':{"genre": "vie-et-societe", "sub": "0", "shelves": [{"genre": "savoirs", "sub": "2"}]},
+ 'les fausses confidences|marivaux':{"genre": "fiction", "sub": "6", "shelves": []},
+ 'le reve du retour|horacio castellanos moya':{"genre": "fiction", "sub": "0", "shelves": []},
+ 'revulsion|horacio castellanos moya':{"genre": "fiction", "sub": "0", "shelves": []},
+ 'neuromania|albert moukheiber':{"genre": "savoirs", "sub": "0", "shelves": [{"genre": "savoirs", "sub": "1"}]},
+ 'arts of the possible|adrienne rich':{"genre": "arts", "sub": "4", "shelves": [{"genre": "vie-et-societe", "sub": "3"}]},
+ 'a propos des femmes|susan sontag':{"genre": "vie-et-societe", "sub": "3", "shelves": [{"genre": "arts", "sub": "4"}]}
+};
+// Les livres les plus recherchés et les plus rares en orange, quelques coups de cœur en jaune.
+const EDITORIAL_BADGES={
+ 'stendhal romancier|maurice bardeche':'orange',
+ 'trois|roberto bolano':'orange',
+ 'revulsion|horacio castellanos moya':'orange',
+ 'a propos des femmes|susan sontag':'orange',
+ 'sapiens une breve histoire de l humanite|yuval noah harari':'orange',
+ 'la chute|albert camus':'orange',
+ 'comment se faire des amis|dale carnegie':'orange',
+ 'les lois de la nature humaine|robert greene':'orange',
+ 'la science secrete|ferran papus eugene':'orange',
+ 'le singe en nous|frans de waal':'jaune',
+ 'neuromania|albert moukheiber':'jaune'
+};
+// Liens vers des critiques et avis extérieurs pour les livres ajoutés.
+const EDITORIAL_REVIEW_LINKS={
+ 'amnesty|aravind adiga':["https://www.goodreads.com/search?q=Aravind+Adiga+Amnesty", "https://www.babelio.com/resrecherche.php?Recherche=Aravind+Adiga", "https://www.theguardian.com/books/aravind-adiga"],
+ 'stendhal romancier|maurice bardeche':["https://www.babelio.com/resrecherche.php?Recherche=Bard%C3%A8che+Stendhal+romancier", "https://www.persee.fr/search?q=Bard%C3%A8che+Stendhal+romancier", "https://www.goodreads.com/search?q=Bard%C3%A8che+Stendhal+romancier"],
+ 'trois|roberto bolano':["https://www.babelio.com/resrecherche.php?Recherche=Bola%C3%B1o+Trois", "https://www.christianbourgois-editeur.com/?s=Bola%C3%B1o", "https://www.goodreads.com/search?q=Bola%C3%B1o+Tres"],
+ 'le singe en nous|frans de waal':["https://www.babelio.com/resrecherche.php?Recherche=Frans+de+Waal+Le+singe+en+nous", "https://www.goodreads.com/search?q=Frans+de+Waal+Our+Inner+Ape", "https://www.fayard.fr/recherche?s=Frans+de+Waal"],
+ 'jean un homme hors du temps|axel kahn':["https://www.babelio.com/resrecherche.php?Recherche=Axel+Kahn+Jean+un+homme+hors+du+temps", "https://www.lalibrairie.com/livres/recherche.html?q=Jean+un+homme+hors+du+temps+Kahn", "https://www.goodreads.com/search?q=Axel+Kahn+Jean+un+homme+hors+du+temps"],
+ 'les fausses confidences|marivaux':["https://fr.wikipedia.org/wiki/Les_Fausses_Confidences", "https://www.babelio.com/resrecherche.php?Recherche=Marivaux+Les+Fausses+Confidences", "https://www.goodreads.com/search?q=Marivaux+Les+Fausses+Confidences"],
+ 'le reve du retour|horacio castellanos moya':["https://www.babelio.com/resrecherche.php?Recherche=Castellanos+Moya+Le+reve+du+retour", "https://www.editions-metailie.com/?s=Castellanos+Moya", "https://www.goodreads.com/search?q=Castellanos+Moya+El+sue%C3%B1o+del+retorno"],
+ 'revulsion|horacio castellanos moya':["https://www.goodreads.com/search?q=Castellanos+Moya+Revulsion", "https://www.babelio.com/resrecherche.php?Recherche=Castellanos+Moya+Le+d%C3%A9go%C3%BBt", "https://www.ndbooks.com/?s=Revulsion"],
+ 'neuromania|albert moukheiber':["https://www.babelio.com/resrecherche.php?Recherche=Neuromania+Moukheiber", "https://www.goodreads.com/search?q=Neuromania+Moukheiber", "https://www.franceculture.fr/recherche?q=Albert+Moukheiber"],
+ 'arts of the possible|adrienne rich':["https://www.goodreads.com/search?q=Adrienne+Rich+Arts+of+the+Possible", "https://www.babelio.com/resrecherche.php?Recherche=Adrienne+Rich", "https://www.poetryfoundation.org/poets/adrienne-rich"],
+ 'a propos des femmes|susan sontag':["https://www.babelio.com/resrecherche.php?Recherche=Sontag+A+propos+des+femmes", "https://www.goodreads.com/search?q=Susan+Sontag+On+Women", "https://www.christianbourgois-editeur.com/?s=Sontag"]
+};
+const SCIENCE_SHELF_KEYWORDS=/entrepr|reussi|succes|vend|vente|manag|leader|riche|argent|attraction|subconscient|motivation/;
+function applyEditorialCorrections(){
+ for(const book of state.books){
+  const key=catalogueIdentity(book);
+  const fix=EDITORIAL_CORRECTIONS[key]||Object.entries(EDITORIAL_CORRECTIONS).find(([name])=>name.split('|')[0]===key.split('|')[0]&&key.split('|')[1]?.startsWith(name.split('|')[1].split(' ')[0]))?.[1];
+  if(fix){book.genre=fix.genre;book.sub=fix.sub;book.shelves=fix.shelves.map(shelf=>({...shelf}));}
+  // Un livre de réussite ou d'entreprise ne doit jamais apparaître dans le rayon Sciences.
+  const words=searchTerms(String(book.title||'')+' '+String(book.summary||book.presentation||'').slice(0,300)).join(' ');
+  if(book.genre==='savoirs'&&String(book.sub)==='0'&&!fix&&SCIENCE_SHELF_KEYWORDS.test(words)){book.sub='5';}
+  if(Array.isArray(book.shelves)&&!(fix&&fix.genre==='savoirs'&&fix.sub==='0')&&SCIENCE_SHELF_KEYWORDS.test(words))book.shelves=book.shelves.filter(shelf=>!(shelf.genre==='savoirs'&&String(shelf.sub)==='0'));
+  const badge=EDITORIAL_BADGES[key]||Object.entries(EDITORIAL_BADGES).find(([name])=>name.split('|')[0]===key.split('|')[0]&&key.split('|')[1]?.startsWith(name.split('|')[1].split(' ')[0]))?.[1];
+  if(badge)book.editorialBadge=badge;
+  if(EDITORIAL_REVIEW_LINKS[key])book.reviewLinks=[...new Set([...(Array.isArray(book.reviewLinks)?book.reviewLinks:[]),...EDITORIAL_REVIEW_LINKS[key]])];
+  book.accessLevel=0;
+ }
+}
 async function applyCatalogueAccess(){
- if(location.protocol==='file:')return;
+ if(location.protocol==='file:'){mergeCatalogueDuplicates(new Map());return;}
  try{
   const {catalogueRules}=await import('./catalogue-access.js');
   mergeCatalogueDuplicates(await catalogueRules());
- }catch(error){console.warn(error);}
+ }catch(error){console.warn(error);mergeCatalogueDuplicates(new Map());}
 }
 async function applyCatalogueSuppressions(){
  if(location.protocol==='file:')return;
@@ -4632,12 +4708,7 @@ for(const book of state.books){
 }
 await applyCatalogueSuppressions();
 await applyCatalogueAccess();
-for(const book of state.books){
- if(catalogueIdentity(book)!=='10 points cles pour reussir|jean philippe tixier')continue;
- book.genre='savoirs';
- book.sub='5';
- book.shelves=bookShelves(book).slice(1).filter(shelf=>shelf.genre!=='savoirs'||String(shelf.sub)!=='0');
-}
+applyEditorialCorrections();
 const isPrivateLibrary=currentPage==='bibliotheque-privee.html';
 const privateStatus=$('private-library-status');
 if(isPrivateLibrary&&!catalogueManager){
@@ -4666,14 +4737,20 @@ if(catalogueManager&&(isPrivateLibrary||privateCarnetPages.has(currentPage)||pri
   console.warn('Bibliothèque privée indisponible',error);
  }
 }
+applyEditorialCorrections();
 if(catalogueManager)bindPrivateBookControls();
 if(isPrivateLibrary){
  document.title='Bibliothèque privée · Entre les lignes';
  $('private-library').hidden=false;
  privateStatus.hidden=true;
 }
+if(currentPage==='critiques-recentes.html'){
+ const reviewsStatus=$('quentin-reviews-status');
+ if(reviewsStatus)reviewsStatus.textContent=catalogueManager?'':(ellUser?'Cette page est réservée au compte de Quentin.':'Connecte-toi avec le compte de Quentin pour voir les critiques.');
+ if(reviewsStatus&&catalogueManager)reviewsStatus.hidden=true;
+}
 if(catalogueManager&&$('quentin-workspace')){
- const {bindRecentReviews}=await import('./critiques-recentes.js?v=compte-20261130');
+ const {bindRecentReviews}=await import('./critiques-recentes.js?v=quentin-20261130');
  bindRecentReviews({books:state.books.filter(book=>!book.quentinOnly),genres:GENRES,aliases:catalogueAliases});
 }
 if(currentPage==='mes-livres.html')await loadCatalogueSortData();

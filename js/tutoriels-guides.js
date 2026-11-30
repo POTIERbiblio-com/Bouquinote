@@ -1,337 +1,339 @@
-import {narrationCues,narrationText} from './tutoriels-audio.js?v=voix-4';
+// Tutoriels guidés : le vrai site s'affiche dans un cadre de navigateur,
+// une voix explique chaque étape, un encadré et une flèche montrent l'élément,
+// et le curseur se déplace puis clique. Chaque étape a son propre fichier audio :
+// l'image attend la voix et la voix attend l'image, elles restent synchronisées.
 
-const readingBook='notices-marivaux-jeu-amour-hasard';
-const reader='lire.html?id='+readingBook+'&pdfpage=2';
-const proposal='demander-un-livre.html';
-const paths={
- genres:[
-  ['index.html','.site-nav a[href="genres.html"]','Accueil',true],
-  ['genres.html','a.genre-plate[href="fiction.html"] .genre-book-count','L’index des genres'],
-  ['genres.html','a.genre-plate[href="fiction.html"]','L’index des genres',true],
-  ['fiction.html','a.rayon-image[href="livres-fiction-7.html"] .genre-book-count','Romans et fiction'],
-  ['fiction.html','a.rayon-image[href="livres-fiction-7.html"]','Romans et fiction',true],
-  ['livres-fiction-7.html','#books article a.btn','Contes et nouvelles']
- ],
- carnet:[
-  ['livre.html?id='+readingBook,'.book-file-actions a[href^="lire.html"]','Présentation du livre',true],
-  [reader,'.reader-pencils .pencil','Le lecteur PDF',true],
-  [reader,'#pdf-text-layer span[role="presentation"]','Le lecteur PDF'],
-  [reader,'#save-selection','Le lecteur PDF',true],
-  [reader,'#save-reader-passage','Mon passage choisi',true],
-  [reader,'#save-reader-sheet','Ma fiche de lecture',true],
-  ['mon-espace.html','a.object-link[href="journaux.html"]','Mon espace',true,'demo'],
-  ['journaux.html','#journal-collection-form button[type="submit"]','Mes journaux de livres',true,'demo']
- ],
- proposer:[
-  ['index.html','.site-nav a[href="demander-un-livre.html"]','Accueil',true,'demo'],
-  [proposal,'.request-banner-link','Proposer un livre',true,'demo'],
-  [proposal,'#request-form input[name="title"]','Ma proposition',true,'demo'],
-  [proposal,'#request-form select[name="genre"]','Ma proposition',true,'demo'],
-  [proposal,'#request-pdf','Ma proposition',true,'demo'],
-  [proposal,'#send-request','Ma proposition',true,'demo'],
-  [proposal,'.request-history-card h2','Mes propositions',false,'demo']
- ],
- abonnements:[
-  ['index.html','.ell-cercle-action','Accueil',true,'demo'],
-  ['le-cercle.html','.premium-link[href="#formules"]','Le Cercle',true,'demo'],
-  ['le-cercle.html','.tier-one','Découverte',false,'demo'],
-  ['le-cercle.html','.tier-two','Passion',false,'demo'],
-  ['le-cercle.html','.tier-three','Illimité',false,'demo'],
-  ['le-cercle.html','.tier-three a[href="#comparatif"]','Comparer les avantages',true,'demo'],
-  ['le-cercle.html','.circle-table thead','Le tableau comparatif',false,'demo'],
-  ['le-cercle.html','[data-subscribe-plan="passion"]','Souscrire',true,'demo']
- ]
-};
+const VERSION='v2-20261130';
+const DESKTOP={width:1280,height:800};
+const MOBILE={width:420,height:760};
 
-
-function element(parent,tag,cls,text){
+function el(parent,tag,cls,text){
  const node=document.createElement(tag);
  if(cls)node.className=cls;
- if(text)node.textContent=text;
- parent.append(node);
+ if(text!==undefined)node.textContent=text;
+ if(parent)parent.append(node);
  return node;
 }
-function waitForTarget(doc,selector){
+const wait=ms=>new Promise(resolve=>setTimeout(resolve,ms));
+
+function waitForTarget(doc,selector,timeout=9000){
  return new Promise(resolve=>{
-  const visible=()=>{
-   const target=doc.querySelector(selector);
-   return target?.getClientRects().length?target:null;
-  };
+  const visible=()=>{const t=doc.querySelector(selector);return t&&t.getClientRects().length?t:null;};
   const found=visible();
   if(found){resolve(found);return;}
-  const update=new MutationObserver(()=>{
-   const found=visible();
-   if(found){clearTimeout(deadline);update.disconnect();resolve(found);}
-  });
-  const deadline=setTimeout(()=>{update.disconnect();resolve(null);},11000);
-  update.observe(doc.body,{childList:true,subtree:true,attributes:true,attributeFilter:['hidden','class']});
+  const observer=new MutationObserver(()=>{const t=visible();if(t){clearTimeout(deadline);observer.disconnect();resolve(t);}});
+  const deadline=setTimeout(()=>{observer.disconnect();resolve(doc.querySelector(selector));},timeout);
+  observer.observe(doc.body,{childList:true,subtree:true,attributes:true,attributeFilter:['hidden','class','style']});
  });
 }
+
 function showDemo(doc,path){
- if(path===proposal){
-  doc.getElementById('request-member').hidden=false;
-  doc.querySelector('#request-form [name="title"]').value='La Ferme des animaux';
-  doc.querySelector('#request-form [name="author"]').value='George Orwell';
+ if(path.startsWith('demander-un-livre.html')){
+  const member=doc.getElementById('request-member');
+  if(member)member.hidden=false;
+  for(const id of ['request-form']){const node=doc.getElementById(id);if(node)node.hidden=false;}
+  const history=doc.querySelector('.request-history-card');
+  if(history){history.hidden=false;history.closest('[hidden]')?.removeAttribute('hidden');}
  }
- if(path==='journaux.html'){
-  doc.getElementById('journal-builder').hidden=false;
-  doc.getElementById('journal-collection-form').hidden=false;
-  doc.querySelector('#journal-collection-form [name="title"]').value='Mes passages préférés';
+ if(path.startsWith('journaux.html')){
+  for(const id of ['journal-builder','journal-collection-form']){const node=doc.getElementById(id);if(node)node.hidden=false;}
   const candidates=doc.getElementById('journal-candidates');
-  if(!candidates.children.length){
-   const label=element(candidates,'label','','La Ferme des animaux (exemple) ');
-   element(label,'input','').type='checkbox';
-   label.lastChild.checked=true;
+  if(candidates&&!candidates.children.length){
+   for(const title of ['La Ferme des animaux (exemple)','Le Jeu de l’amour et du hasard (exemple)']){
+    const label=el(candidates,'label','',' '+title);
+    const box=document.createElement('input');box.type='checkbox';box.checked=true;label.prepend(box);
+   }
   }
  }
 }
-let pauseActiveGuide=()=>{};
 
-function makeGuide(host,steps){
- const cues=narrationCues[host.dataset.tutorial];
- const audio=element(host,'audio','');
- audio.hidden=true;
- audio.src='videos/narration/'+host.dataset.tutorial+'.mp3?v=4';
- audio.preload='metadata';
- const duration=cues.at(-1)[1];
- const context=element(host,'p','tutorial-page');
- const frameSize=()=>view.clientWidth<560?{width:410,height:610}:{width:920,height:620};
- const view=element(host,'div','tutorial-view');
- const overlay=element(view,'div','tutorial-overlay');
- overlay.setAttribute('aria-hidden','true');
- overlay.hidden=true;
- const rect=element(overlay,'div','tutorial-focus');
- const pointer=element(overlay,'span','tutorial-pointer','➤');
- const bar=element(host,'div','tutorial-controls');
- const play=element(bar,'button','','▶');
- const previous=element(bar,'button','','‹');
- previous.setAttribute('aria-label','Étape précédente');
- const next=element(bar,'button','','›');
- next.setAttribute('aria-label','Étape suivante');
- const progress=element(bar,'input','tutorial-progress');
- progress.type='range';
- progress.min='0';
- progress.max=String(duration);
- progress.step='any';
- progress.value='0';
- progress.setAttribute('aria-label','Position dans le tutoriel');
- const clock=element(bar,'span','tutorial-clock');
- const expand=element(bar,'button','','⛶');
- expand.setAttribute('aria-label','Réduire');
- expand.setAttribute('aria-pressed','true');
- for(const control of bar.querySelectorAll('button'))control.type='button';
- const status=element(host,'p','tutorial-status');
- status.setAttribute('role','status');
- const captions=element(host,'p','tutorial-caption');
- let stage=0, generation=0, playing=false, readyStage=false, position=0;
- let iframe, lastPath, ready, target, observer, comparison;
- let gestureShown=false;
- function formatTime(time){
-  const seconds=Math.floor(time);
-  return Math.floor(seconds/60)+':'+String(seconds%60).padStart(2,'0');
+let pauseOthers=()=>{};
+
+function makeGuide(host,guide,name){
+ host.replaceChildren();
+ host.classList.add('tg');
+ const steps=guide.steps;
+ const audio=el(host,'audio','');audio.hidden=true;audio.preload='auto';
+
+ // Barre de navigateur : on voit toujours sur quelle page on se trouve.
+ const browser=el(host,'div','tg-browser');
+ const dots=el(browser,'span','tg-dots');dots.innerHTML='<i></i><i></i><i></i>';
+ const address=el(browser,'span','tg-address');
+ const where=el(browser,'span','tg-where');
+ const counter=el(browser,'span','tg-counter');
+
+ const stage=el(host,'div','tg-stage');
+ const zoom=el(stage,'div','tg-zoom');
+ const overlay=el(zoom,'div','tg-overlay');overlay.setAttribute('aria-hidden','true');
+ const box=el(overlay,'div','tg-box');
+ const pointerLayer=el(stage,'div','tg-overlay tg-pointer-layer');pointerLayer.setAttribute('aria-hidden','true');
+ const callout=el(pointerLayer,'div','tg-callout');
+ const calloutText=el(callout,'span','tg-callout-text');
+ const cursor=el(pointerLayer,'div','tg-cursor');
+ cursor.innerHTML='<svg viewBox="0 0 24 24" width="30" height="30"><path d="M4 2l15 11-6.5 1.2L16 21l-3 1.4-3.4-6.8L4 20z" fill="#fff" stroke="#3b1430" stroke-width="1.6" stroke-linejoin="round"/></svg><span class="tg-ripple"></span>';
+ const start=el(stage,'button','tg-start');start.type='button';
+ start.innerHTML='<span>▶</span> Lancer le tutoriel';
+
+ const caption=el(host,'p','tg-caption');caption.setAttribute('aria-live','polite');
+ const bar=el(host,'div','tg-controls');
+ const play=el(bar,'button','tg-play','▶');
+ const previous=el(bar,'button','','‹');previous.setAttribute('aria-label','Étape précédente');
+ const next=el(bar,'button','','›');next.setAttribute('aria-label','Étape suivante');
+ const track=el(bar,'div','tg-track');
+ const stepDots=steps.map((step,index)=>{
+  const dot=el(track,'button','tg-step');dot.type='button';
+  dot.setAttribute('aria-label','Étape '+(index+1)+' : '+step.label);
+  dot.onclick=()=>goTo(index,playing);
+  return dot;
+ });
+ const full=el(bar,'button','','⛶');full.setAttribute('aria-label','Plein écran');
+ for(const button of bar.querySelectorAll('button'))button.type='button';
+ const status=el(host,'p','tg-status');status.setAttribute('role','status');
+
+ let zoomLevel=1,zoomX=0,zoomY=0;
+ const mapped=b=>b&&({left:zoomX+(b.left-zoomX)*zoomLevel,top:zoomY+(b.top-zoomY)*zoomLevel,width:b.width*zoomLevel,height:b.height*zoomLevel});
+ let stage_=0,generation=0,playing=false,iframe=null,iframePath='',target=null,lastHref='',frame=DESKTOP,words=[];
+ const frameSize=()=>stage.clientWidth&&stage.clientWidth<600?MOBILE:DESKTOP;
+
+ function scale(){return stage.clientWidth/frame.width;}
+ function layoutFrame(){
+  frame=frameSize();
+  stage.style.aspectRatio=frame.width+'/'+frame.height;
+  if(iframe){
+   iframe.style.width=frame.width+'px';
+   iframe.style.height=frame.height+'px';
+   iframe.style.transform='scale('+scale()+')';
+  }
+  place();
  }
- function updatePosition(time){
-  position=time;
-  progress.value=String(time);
-  clock.textContent=formatTime(time)+' / '+formatTime(duration);
-  progress.setAttribute('aria-valuetext',formatTime(time)+' sur '+formatTime(duration));
+ function targetBox(){
+  if(!target)return null;
+  const r=target.getBoundingClientRect();
+  const left=Math.max(0,r.left),top=Math.max(0,r.top);
+  const right=Math.min(frame.width,r.right),bottom=Math.min(frame.height,r.bottom);
+  if(right<=left||bottom<=top)return null;
+  const s=scale();
+  return {left:left*s,top:top*s,width:(right-left)*s,height:(bottom-top)*s};
  }
- function updatePlay(){
+ function place(){
+  const raw=targetBox();
+  overlay.classList.toggle('tg-hidden',!raw);
+  pointerLayer.classList.toggle('tg-hidden',!raw);
+  if(!raw)return;
+  const pad=6;
+  Object.assign(box.style,{left:(raw.left-pad)+'px',top:(raw.top-pad)+'px',width:(raw.width+pad*2)+'px',height:(raw.height+pad*2)+'px'});
+  const b=mapped(raw);
+  // La bulle se place sous l'encadré, ou au-dessus s'il n'y a pas la place.
+  const below=b.top+b.height+70<stage.clientHeight;
+  callout.classList.toggle('tg-above',!below);
+  const cw=callout.offsetWidth||220;
+  const x=Math.min(Math.max(8,b.left+b.width/2-cw/2),stage.clientWidth-cw-8);
+  callout.style.left=x+'px';
+  const ch=callout.offsetHeight||40;
+  let top=below?b.top+b.height+pad+14:b.top-pad-14-ch;
+  if(top<8||top+ch>stage.clientHeight-8){top=Math.min(Math.max(8,b.top+12),stage.clientHeight-ch-8);callout.classList.add('tg-inside');}
+  else callout.classList.remove('tg-inside');
+  callout.style.top=top+'px';
+  callout.style.setProperty('--arrow',Math.min(Math.max(18,b.left+b.width/2-x),cw-18)+'px');
+ }
+ function cursorTo(x,y){cursor.style.left=x+'px';cursor.style.top=y+'px';}
+ function cursorToTarget(){
+  const b=mapped(targetBox());
+  if(b)cursorTo(b.left+Math.min(b.width*.5,b.width-6),b.top+Math.min(b.height*.6,b.height-4));
+ }
+ function setZoom(z,x,y){
+  zoomLevel=z;zoomX=x;zoomY=y;
+  zoom.style.transformOrigin=x+'px '+y+'px';
+  zoom.style.transform=z===1?'':'scale('+z+')';
+  place();cursorToTarget();
+ }
+ function zoomOnTarget(){
+  const b=targetBox();
+  if(!b||frame===MOBILE){setZoom(1,0,0);return;}
+  const ratio=Math.max(b.width/stage.clientWidth,b.height/stage.clientHeight);
+  const z=ratio<.12?1.5:ratio<.3?1.28:ratio<.55?1.12:1;
+  setZoom(z,b.left+b.width/2,b.top+b.height/2);
+ }
+ function setCaption(text){
+  caption.replaceChildren();
+  words=text.split(/(\s+)/).map(part=>el(caption,'span',/\s+/.test(part)?'':'tg-word',part));
+ }
+ function karaoke(){
+  if(!audio.duration)return;
+  const spoken=words.filter(w=>w.className.includes('tg-word'));
+  const progress=Math.min(1,(audio.currentTime-.2)/Math.max(.5,audio.duration-.5));
+  const count=Math.round(progress*spoken.length);
+  spoken.forEach((word,index)=>word.classList.toggle('tg-said',index<count));
+ }
+ audio.addEventListener('timeupdate',karaoke);
+
+ function updateChrome(step){
+  address.textContent='entre-les-lignes › '+step.page;
+  where.textContent='Vous êtes ici : '+step.page;
+  counter.textContent='Étape '+(stage_+1)+' / '+steps.length;
+  stepDots.forEach((dot,index)=>{dot.classList.toggle('tg-done',index<stage_);dot.classList.toggle('tg-current',index===stage_);});
+  previous.disabled=stage_===0;
+  next.disabled=stage_===steps.length-1;
   play.textContent=playing?'Ⅱ':'▶';
-  play.setAttribute('aria-label',playing?'Mettre en pause':position>=duration?'Revoir le tutoriel':'Lire le tutoriel');
+  play.setAttribute('aria-label',playing?'Mettre en pause':'Lire le tutoriel');
+ }
+ function resolvePath(step){
+  if(step.path!=='@previous')return step.path;
+  try{
+   const url=new URL(lastHref,location.href);
+   if(url.origin===location.origin)return url.pathname.split('/').pop()+url.search;
+  }catch{}
+  return 'livre.html?id=notices-marivaux-jeu-amour-hasard';
+ }
+ function loadPage(path,demo){
+  if(iframe&&iframePath===path+(demo?'#demo':''))return Promise.resolve(iframe.contentDocument);
+  iframe?.remove();
+  iframe=document.createElement('iframe');
+  iframe.title='Aperçu du site pour la démonstration';
+  iframe.setAttribute('tabindex','-1');
+  iframe.setAttribute('sandbox',demo?'allow-same-origin':'allow-same-origin allow-scripts');
+  iframePath=path+(demo?'#demo':'');
+  const loaded=new Promise(resolve=>iframe.addEventListener('load',()=>resolve(iframe.contentDocument),{once:true}));
+  iframe.src=path;
+  zoom.prepend(iframe);
+  layoutFrame();
+  return loaded;
+ }
+ async function typeInto(input,text,token){
+  if(!input||!('value' in input))return;
+  input.value='';
+  for(const char of text){
+   if(token!==generation)return;
+   input.value+=char;
+   await wait(55);
+  }
+ }
+ function selectSample(doc){
+  const spans=[...doc.querySelectorAll('#pdf-text-layer span[role="presentation"]')];
+  const sample=spans.reduce((best,span)=>span.textContent.trim().length>(best?.textContent.trim().length||0)?span:best,null);
+  if(!sample)return null;
+  const selection=doc.defaultView.getSelection();
+  selection?.removeAllRanges();
+  const range=doc.createRange();range.selectNodeContents(sample);selection?.addRange(range);
+  const save=doc.getElementById('save-selection');if(save)save.disabled=false;
+  return sample;
+ }
+
+ async function render(token){
+  const step=steps[stage_];
+  updateChrome(step);
+  setCaption(step.say);
+  status.textContent='';
+  overlay.classList.add('tg-hidden');
+  pointerLayer.classList.add('tg-hidden');
+  stage.classList.remove('tg-clicking');
+  setZoom(1,0,0);
+  calloutText.textContent=step.label;
+  const path=resolvePath(step);
+  const doc=await loadPage(path,step.demo);
+  if(token!==generation||!doc?.body)return false;
+  if(step.demo)showDemo(doc,path);
+  let found=await waitForTarget(doc,step.selector);
+  if(token!==generation)return false;
+  if(step.action==='select'&&found)found=selectSample(doc)||found;
+  target=found;
+  if(!target){status.textContent='Cet élément de la page n’a pas pu s’afficher. Passe à l’étape suivante.';return true;}
+  const tall=target.getBoundingClientRect().height>frame.height*.8;
+  target.scrollIntoView({block:tall?'start':'center',inline:'nearest',behavior:'instant'});
+  if(tall)doc.defaultView.scrollBy(0,-40);
+  await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));
+  if(token!==generation)return false;
+  doc.defaultView.onscroll=place;
+  if('disabled' in target)target.disabled=false;
+  place();
+  overlay.classList.remove('tg-hidden');
+  pointerLayer.classList.remove('tg-hidden');
+  // On montre d'abord la page entière, puis on zoome doucement sur l'élément.
+  await wait(350);
+  cursorToTarget();
+  setTimeout(()=>{if(token===generation){zoomOnTarget();}},1100);
+  return true;
+ }
+
+ async function runStep(token){
+  const ok=await render(token);
+  if(!ok||token!==generation)return;
+  const step=steps[stage_];
+  if(!playing)return;
+  audio.src='videos/narration/v2/'+name+'-'+(stage_+1)+'.mp3?v='+VERSION;
+  const typing=step.action==='type'?wait(1300).then(()=>typeInto(target,step.text||'',token)):null;
+  try{await audio.play();}
+  catch{
+   if(token!==generation)return;
+   pause();
+   status.textContent='Appuie sur ▶ pour lancer la voix.';
+   return;
+  }
+  await new Promise(resolve=>{audio.onended=resolve;});
+  if(typing)await typing;
+  if(token!==generation||!playing)return;
+  // Le geste arrive à la fin de la phrase : la voix et l'image restent ensemble.
+  if(step.action==='click'&&target){
+   lastHref=target.closest('a')?.getAttribute('href')||lastHref;
+   stage.classList.add('tg-clicking');
+   await wait(900);
+  }else await wait(700);
+  if(token!==generation||!playing)return;
+  if(stage_<steps.length-1){stage_++;runStep(++generation);}
+  else{pause();status.textContent='Tutoriel terminé. Appuie sur ▶ pour le revoir.';stage_=0;}
  }
  function pause(){
   playing=false;
   audio.pause();
-  updatePlay();
+  updateChrome(steps[stage_]);
  }
- function playCue(token){
-  if(!playing||token!==generation)return;
-  audio.muted=false;
-  audio.play().catch(()=>{
-   if(token!==generation||!playing||!readyStage)return;
-   pause();
-   status.textContent='Appuie sur Lecture pour relancer le son.';
-  });
- }
- updatePosition(0);
- function resetGesture(){
-  gestureShown=false;
-  overlay.classList.remove('tutorial-click');
- }
- function animateGesture(){
-  if(gestureShown||(!steps[stage][3]&&!comparison))return;
-  const at=comparison?cues[stage][0]+1.7:cues[stage][1]-1.45;
-  if(audio.currentTime<at)return;
-  gestureShown=true;
-  if(comparison)comparison.scrollTo({left:comparison.scrollWidth,behavior:'smooth'});
-  else overlay.classList.add('tutorial-click');
- }
- updatePlay();
- function resize(){
-  if(!iframe||!view.clientWidth)return;
-  const {width:frameWidth,height:frameHeight}=frameSize();
-  const scale=view.clientWidth/frameWidth;
-  iframe.style.width=frameWidth+'px';
-  iframe.style.height=frameHeight+'px';
-  view.style.aspectRatio=frameWidth+'/'+frameHeight;
-  iframe.style.transform='scale('+scale+')';
-  if(!target){overlay.hidden=true;return;}
-  const box=target.getBoundingClientRect();
-  const left=Math.max(0,box.left);
-  const top=Math.max(0,box.top);
-  const width=Math.min(box.right,frameWidth)-left;
-  const height=Math.min(box.bottom,frameHeight)-top;
-  overlay.hidden=width<=0||height<=0;
-  if(overlay.hidden)return;
-  Object.assign(rect.style,{left:(left*scale)+'px',top:(top*scale)+'px',width:(width*scale)+'px',height:(height*scale)+'px'});
-  pointer.style.left=Math.min(view.clientWidth-26,(left+width*.62)*scale)+'px';
-  pointer.style.top=Math.min(view.clientHeight-25,(top+height*.76)*scale)+'px';
- }
- function preview(path,demo){
-  if(iframe&&lastPath===path)return ready;
-  iframe?.remove();
-  iframe=document.createElement('iframe');
-  iframe.title='Aperçu du site pour la démonstration';
-  iframe.setAttribute('sandbox',demo?'allow-same-origin':'allow-same-origin allow-scripts');
-  iframe.setAttribute('tabindex','-1');
-  lastPath=path;
-  const frame=iframe;
-  ready=new Promise(resolve=>{frame.addEventListener('load',()=>resolve(frame.contentDocument),{once:true});});
-  iframe.src=path;
-  view.prepend(iframe);
-  resize();
-  return ready;
- }
- function proceed(){
-  if(!playing||!readyStage)return;
-  if(stage<steps.length-1){seek(cues[stage+1][0]);return;}
-  updatePosition(duration);
-  pause();
- }
- audio.addEventListener('timeupdate',()=>{
-  if(!playing||!readyStage||audio.seeking)return;
-  animateGesture();
-  if(audio.currentTime>=cues[stage][1]-.015)proceed();
-  else updatePosition(audio.currentTime);
- });
- audio.addEventListener('ended',proceed);
- audio.addEventListener('error',()=>{
-  pause();
-  status.textContent='Le son du tutoriel n’a pas pu être chargé.';
- });
- function seek(time){
-  const offset=Math.min(duration,Math.max(0,time));
-  const previousStage=stage;
-  const nextStage=cues.findIndex(([,end])=>offset<end);
-  stage=nextStage===-1?steps.length-1:nextStage;
-  updatePosition(offset);
-  if(offset===duration)pause();
-  else updatePlay();
-  if(stage!==previousStage||!readyStage){void render();return;}
-  resetGesture();
-  audio.currentTime=offset;
-  if(playing&&audio.paused)playCue(generation);
- }
- async function render(){
-  const token=++generation;
-  readyStage=false;
+ function goTo(index,keepPlaying){
   audio.pause();
-  observer?.disconnect();
-  target?.ownerDocument.defaultView.removeEventListener('scroll',resize);
-  target=null;
-  overlay.hidden=true;
-  resetGesture();
-  comparison=null;
-  const [path,selector,name,,demo]=steps[stage];
-  status.textContent='';
-  context.textContent=name+' · '+(stage+1)+' / '+steps.length;
-  captions.textContent=narrationText[host.dataset.tutorial][stage];
-  previous.disabled=stage===0;
-  next.disabled=stage===steps.length-1;
-  view.setAttribute('aria-label',name);
-  const doc=await preview(path,demo);
-  if(token!==generation||!doc?.body)return;
-  if(demo)showDemo(doc,path);
-  const found=await waitForTarget(doc,selector);
-  if(token!==generation)return;
-  target=found;
-  if(target){
-   const sample=path===reader?[...doc.querySelectorAll('#pdf-text-layer span[role="presentation"]')]
-     .reduce((line,span)=>(span.textContent.trim().length>(line?.textContent.trim().length||0)?span:line),null):null;
-   if(sample&&stage===2)target=sample;
-   const box=target.getBoundingClientRect();
-   if(box.top<0||box.bottom>doc.defaultView.innerHeight){
-    target.scrollIntoView({block:'center',inline:'nearest',behavior:'instant'});
-   }
-   if(path===reader){
-    const selection=doc.defaultView.getSelection();
-    selection?.removeAllRanges();
-    if(sample&&[2,3].includes(stage)&&selection){
-     const range=doc.createRange();
-     range.selectNodeContents(sample);
-     selection.addRange(range);
-     doc.getElementById('save-selection').disabled=false;
-    }
-    if(stage===4){
-     const note=doc.getElementById('reader-annotation');
-     note.disabled=false;
-     note.value='Ce passage ouvre le dialogue entre Silvia et Lisette.';
-     doc.getElementById('save-reader-passage').disabled=false;
-     if(sample?.textContent)doc.getElementById('chosen-excerpt').textContent=sample.textContent;
-    }
-    if(stage===5){
-     doc.getElementById('reader-sheet-page').value='2';
-     doc.getElementById('reader-sheet-passage').value=sample?.textContent||'Le début du chapitre';
-     doc.getElementById('reader-sheet-text').value='Observer comment l’auteur installe le récit.';
-    }
-   }
-   // Allow one frame for the real page to settle before placing the callout.
-   await new Promise(resolve=>requestAnimationFrame(resolve));
-   if(token!==generation)return;
-   resize();
-   doc.defaultView.addEventListener('scroll',resize,{passive:true});
-   observer=new ResizeObserver(resize);
-   observer.observe(target);
-   if(name==='Le tableau comparatif'){
-    const table=doc.querySelector('.circle-table-scroll');
-    if(table&&table.scrollWidth>table.clientWidth)comparison=table;
-   }
-  }
-  else status.textContent='Cet élément de la page n’a pas pu s’afficher.';
-  readyStage=true;
-  if(Math.abs(audio.currentTime-position)>.35)audio.currentTime=position;
-  playCue(token);
+  audio.onended=null;
+  stage_=Math.max(0,Math.min(steps.length-1,index));
+  playing=keepPlaying;
+  const token=++generation;
+  if(keepPlaying)runStep(token);else render(token);
  }
- progress.addEventListener('input',()=>seek(progress.valueAsNumber));
- previous.onclick=()=>seek(cues[Math.max(0,stage-1)][0]);
- next.onclick=()=>seek(cues[Math.min(steps.length-1,stage+1)][0]);
- play.onclick=()=>{
-  if(playing){pause();return;}
-  pauseActiveGuide();
-  pauseActiveGuide=pause;
-  status.textContent='';
-  const restart=position>=duration;
+ function startPlaying(){
+  pauseOthers();
+  pauseOthers=pause;
+  start.hidden=true;
   playing=true;
-  updatePlay();
-  if(readyStage&&!restart){playCue(generation);return;}
-  // On touch devices, unlock this audio element during the tap.
-  audio.muted=true;
-  audio.play().then(()=>{if(!readyStage)audio.pause();}).catch(()=>{});
-  if(restart)seek(0);
-  else void render();
+  audio.muted=false;
+  if(audio.src&&audio.currentTime>0&&!audio.ended&&!status.textContent){
+   updateChrome(steps[stage_]);
+   audio.play().catch(()=>{});
+   return;
+  }
+  runStep(++generation);
+ }
+ play.onclick=()=>{playing?pause():startPlaying();};
+ start.onclick=startPlaying;
+ previous.onclick=()=>goTo(stage_-1,playing);
+ next.onclick=()=>goTo(stage_+1,playing);
+ full.onclick=()=>{
+  const article=host.closest('article')||host;
+  if(document.fullscreenElement)document.exitFullscreen();
+  else article.requestFullscreen?.().catch(()=>{});
  };
+ new ResizeObserver(()=>{layoutFrame();if(target){cursorToTarget();}}).observe(stage);
  const preload=new IntersectionObserver(entries=>{
   if(!entries.some(entry=>entry.isIntersecting))return;
   preload.disconnect();
-  if(!generation)void render();
- },{rootMargin:'160px'});
+  if(!generation)render(++generation);
+ },{rootMargin:'200px'});
  preload.observe(host);
- expand.onclick=()=>{
-  const wide=!host.closest('article').classList.toggle('tutorial-compact');
-  expand.setAttribute('aria-pressed',String(wide));
-  expand.setAttribute('aria-label',wide?'Réduire':'Agrandir');
- };
- new ResizeObserver(resize).observe(view);
+ updateChrome(steps[0]);
+ setCaption(steps[0].say);
 }
-for(const host of document.querySelectorAll('[data-tutorial]'))makeGuide(host,paths[host.dataset.tutorial]);
+
+fetch('videos/narration/v2/etapes.json?v='+VERSION).then(response=>response.json()).then(data=>{
+ for(const host of document.querySelectorAll('[data-tutorial]')){
+  const guide=data[host.dataset.tutorial];
+  if(guide)makeGuide(host,guide,host.dataset.tutorial);
+ }
+}).catch(error=>{
+ for(const host of document.querySelectorAll('[data-tutorial]'))host.textContent='Le tutoriel n’a pas pu se charger. Recharge la page.';
+ console.error(error);
+});

@@ -16,4 +16,5 @@ el('reset').onclick=()=>run(async()=>{if(!el('email').value.trim())return msg('I
 el('google').onclick=()=>run(async()=>{await signInWithPopup(auth,new GoogleAuthProvider());go()});
 el('resend').onclick=()=>run(async()=>{const user=auth.currentUser;if(!user)return;await user.reload();if(user.emailVerified){await user.getIdToken(true);el('resend').hidden=true;msg('Ton adresse e-mail est vérifiée.');return;}await sendEmailVerification(user);msg('Vérifie ta boîte mail pour confirmer ton adresse.');});
 el('logout').onclick=()=>run(async()=>{await signOut(auth);el('password').value='';msg('Déconnecté. Tu peux saisir une autre adresse.')});
-</script></body></html>
+</script><script src="js/quentin-nav.js?v=1" type="module"></script>
+</body></html>

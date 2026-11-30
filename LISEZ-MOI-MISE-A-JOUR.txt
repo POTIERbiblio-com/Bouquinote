@@ -1,0 +1,31 @@
+ENTRE LES LIGNES — MISE À JOUR DU 30 NOVEMBRE 2026
+
+INSTALLATION
+Décompresse l'archive à la racine du dépôt Lecture-Entre-Les-Lignes (les fichiers
+remplacent les anciens, les dossiers gardent la même organisation), puis envoie sur GitHub.
+
+CE QUI CHANGE
+1. Tutoriels 2 à 5 (genres, carnet, proposer un livre, abonnements) refaits :
+   nouvelle voix féminine plus naturelle, étapes détaillées, encadré + bulle fléchée,
+   curseur qui se déplace et clique, grand cadre de navigateur avec le nom de la page,
+   zoom progressif. Chaque étape a son propre son : l'image n'avance qu'à la fin de la phrase.
+   Fichiers : js/tutoriels-guides.js, css/tutoriels-guides.css, videos/narration/v2/
+2. Catalogue : tous les livres sans cadenas, doublons fusionnés, genres et sous-genres
+   corrigés (rien d'autre que de vraies sciences dans « Sciences »), pastilles orange
+   (très recherchés / rares) et jaunes (coups de cœur). Sources et références retirées
+   des présentations.
+3. Compte de Quentin : une barre « Espace Quentin » apparaît en haut de toutes les pages
+   (visible uniquement par lui) : Ma bibliothèque privée, Toutes les critiques,
+   Livres prêts à ajouter, Ajouter un livre privé.
+   Nouvelle page critiques-recentes.html : toutes les critiques avec couverture, compte,
+   note, texte, j'aime, commentaires, tri plus récentes / plus anciennes, recherche par compte.
+4. Onze livres prêts pour la bibliothèque privée (import-prive.html) : fiche d'identité,
+   résumé, résumés chapitre par chapitre, couverture, liens de critiques.
+   Les fiches sont dans livres/prets-prives.json et les couvertures dans
+   images/couvertures/prive/. Pour chaque livre : « Ajouter à ma bibliothèque »,
+   choisir le PDF, cocher les droits, valider. Les PDF ne sont PAS dans le dépôt public.
+
+À SAVOIR
+- Les cadenas déjà enregistrés sur le serveur (Supabase) ne s'affichent plus. Si un livre
+  dont le PDF est stocké sur le serveur refuse de s'ouvrir, passe-le en « Gratuit »
+  avec « Gérer ce livre » sur sa fiche.

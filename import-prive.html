@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Livres prêts à ajouter · Entre les lignes</title><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/carnet-pastel.css"><link rel="stylesheet" href="css/collage.css"><link rel="stylesheet" href="css/reliure.css"><link rel="stylesheet" href="css/carnet-illustre.css">
+<link rel="stylesheet" href="css/atelier.css"><link rel="stylesheet" href="css/objets.css"><link rel="stylesheet" href="css/livres-documentes.css"><link rel="stylesheet" href="css/lecture-atelier.css"><link rel="stylesheet" href="css/roses-carnet.css"><link rel="stylesheet" href="css/edition.css"><link rel="stylesheet" href="css/outils-lecture.css"><link rel="stylesheet" href="css/graphisme.css"><link rel="manifest" href="manifest.webmanifest?v=livre-20261120"><meta name="theme-color" content="#ba7897"><link rel="stylesheet" href="css/favoris-listes.css?v=coeur-20261119-3"><link rel="stylesheet" href="css/catalogue-recherche.css"><link rel="stylesheet" href="css/plan-locks.css"><meta property="og:type" content="website"><meta property="og:locale" content="fr_FR"><meta property="og:title" content="Bibliothèque de livres PDF et fiches de lecture · Entre les lignes"><meta property="og:description" content="Explore le catalogue Entre les lignes par titre, auteur, genre et sous-genre. Découvre des fiches de lecture, des résumés et des liens vers les critiques."><meta property="og:url" content="https://potierbiblio-com.github.io/Lecture-Entre-Les-Lignes/mes-livres.html"><meta property="og:image" content="https://potierbiblio-com.github.io/Lecture-Entre-Les-Lignes/images/atelier/livre-paysage.jpg"><meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/png" sizes="192x192" href="images/raccourci-192.png?v=livre-20261120"><link rel="apple-touch-icon" sizes="180x180" href="images/raccourci-apple.png?v=livre-20261120">
+</head>
+<body class="page-mes-livres atelier-page">
+<a class="skip-link" href="#contenu">Aller au contenu</a>
+<div class="site-header" role="banner">
+<a class="brand" href="index.html">Entre les lignes<span>.</span></a>
+<div class="site-nav" aria-label="Menu principal" role="navigation">
+<a href="index.html">Accueil</a>
+<a href="genres.html">Genres</a>
+<a href="lecture.html">Lecture</a>
+<a href="mes-livres.html" class="nav-search">Chercher un livre</a>
+<a href="critiques.html">Critiques</a>
+<a href="demander-un-livre.html">Proposer un livre</a>
+
+<a href="mon-espace.html">Mon espace</a>
+</div>
+</div>
+<div class="site-main" role="main" id="contenu">
+<div class="crumb"><a href="mon-espace.html">Mon espace</a> › <a href="bibliotheque-privee.html">Ma bibliothèque privée</a> › Livres prêts à ajouter</div>
+<h1>Livres prêts à <em>ajouter</em></h1>
+<p id="ready-status" role="status">Vérification de ton accès…</p>
+<section id="ready-books" hidden>
+<p>Ces fiches sont déjà rédigées : carte d’identité, résumé complet, résumé chapitre par chapitre, couverture et liens vers des critiques. Pour chaque livre, clique sur « Ajouter à ma bibliothèque », choisis le PDF correspondant sur ton appareil, puis valide. Le PDF est rangé dans ton stockage privé : toi seul peux le lire et le télécharger.</p>
+<div id="ready-list" class="ready-grid"></div>
+</section>
+<style>
+.ready-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.1rem;margin:1.2rem 0}
+.ready-card{display:flex;flex-direction:column;gap:.5rem;padding:1rem;border:1px solid #e3bfd2;border-radius:18px;background:#fff8fb}
+.ready-card img{width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:10px;box-shadow:0 3px 10px #5f2c4b33}
+.ready-card h2{font-size:1.05rem;margin:.2rem 0 0}
+.ready-card p{margin:0;font-size:.9rem}
+.ready-card .btn{margin-top:auto;text-align:center}
+.ready-pick{align-self:flex-start;padding:.2rem .6rem;border-radius:1rem;font-size:.78rem;font-weight:700}
+.ready-pick.orange{background:#ffcc9f;color:#6b3410}.ready-pick.jaune{background:#fbec9a;color:#5c4b00}
+</style>
+<script type="module">
+import {onAccount,isQuentinAccount} from './js/request-service.js';
+const GENRES={"fiction":["Fiction",["Roman contemporain","Imaginaire","Suspense","Amour et relations","Histoire et aventure","BD et manga","Poésie et théâtre","Contes et nouvelles","Horreur"]],"savoirs":["Savoirs",["Sciences","Psychologie","Philosophie","Histoire","Économie et politique","Management et entrepreneuriat","Informatique et numérique","Langues et apprentissage","Marketing et vente"]],"arts":["Arts",["Musique","Cinéma","Architecture","Peinture et photographie","Littérature et critique"]],"vie-et-societe":["Vie et société",["Biographies","Témoignages","Vie pratique","Sociologie","Finances personnelles","Développement personnel","Relations et communication"]]};
+const picks={orange:'✦ Très recherché',jaune:'✦ À lire'};
+const badge={'bardeche-stendhal-romancier':'orange','bolano-trois':'orange','castellanos-moya-revulsion':'orange','sontag-a-propos-des-femmes':'orange','de-waal-singe-en-nous':'jaune','moukheiber-neuromania':'jaune'};
+const status=document.getElementById('ready-status');
+onAccount(async account=>{
+  if(!isQuentinAccount(account)||account.emailVerified!==true){
+    document.getElementById('ready-books').hidden=true;
+    status.hidden=false;
+    status.textContent=account?'Cette page est réservée au compte de Quentin.':'Connecte-toi avec le compte de Quentin pour voir cette page.';
+    return;
+  }
+  const books=await (await fetch('livres/prets-prives.json',{cache:'no-store'})).json();
+  const list=document.getElementById('ready-list');
+  list.replaceChildren(...books.map(book=>{
+    const card=document.createElement('article');card.className='ready-card';
+    const img=document.createElement('img');img.src=book.cover;img.alt='Couverture de '+book.title;img.loading='lazy';
+    const title=document.createElement('h2');title.textContent=book.title;
+    const author=document.createElement('p');author.textContent=book.author;
+    const shelf=document.createElement('p');shelf.textContent=(GENRES[book.genre]?.[0]||'')+' · '+(GENRES[book.genre]?.[1][book.sub]||'')+' · '+book.chapters.length+' résumés de chapitres · '+book.language;
+    const file=document.createElement('p');file.textContent='PDF à choisir : '+book.pdfName;file.style.color='#82536b';
+    card.append(img);
+    if(badge[book.slug]){const b=document.createElement('span');b.className='ready-pick '+badge[book.slug];b.textContent=picks[badge[book.slug]];card.append(b);}
+    const link=document.createElement('a');link.className='btn';link.href='publier-livre.html?selection=privee&preparer='+encodeURIComponent(book.slug);link.textContent='Ajouter à ma bibliothèque';
+    card.append(title,author,shelf,file,link);
+    return card;
+  }));
+  status.hidden=true;
+  document.getElementById('ready-books').hidden=false;
+});
+</script>
+</div>
+<script src="js/quentin-nav.js?v=1" type="module"></script>
+</body></html>

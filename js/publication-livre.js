@@ -24,6 +24,41 @@ if(editId){
   fields.pdf.required=false;
   fields.rights.required=false;
 }
+
+// Fiches préparées pour la bibliothèque privée (livres/prets-prives.json) :
+// tout est pré-rempli, il ne reste qu'à choisir le PDF et à confirmer.
+const preparedSlug=params.get('preparer');
+async function prefillPrepared(slug){
+  const response=await fetch('livres/prets-prives.json',{cache:'no-store'});
+  if(!response.ok)throw Error('fichier indisponible');
+  const book=(await response.json()).find(item=>item.slug===slug);
+  if(!book)throw Error(slug);
+  fields.title.value=book.title;
+  fields.author.value=book.author;
+  fields.genre.value=book.genre;subgenres();fields.sub.value=String(book.sub);
+  fields.secondaryGenre.value=book.secondaryGenre||'';secondarySubgenres();
+  if(book.secondaryGenre)fields.secondarySub.value=String(book.secondarySub);
+  fields.presentation.value=book.presentation;
+  fields.summary.value=book.summary;
+  for(const [name,value] of Object.entries({...book.edition,language:book.language})){
+    if(fields['edition-'+name])fields['edition-'+name].value=value??'';
+  }
+  if(fields.privateReviewUrl)fields.privateReviewUrl.value=book.reviews?.[0]||'';
+  chapters.replaceChildren();
+  for(const chapter of book.chapters)appendChapter(chapter);
+  try{
+    const image=await fetch(book.cover);
+    if(image.ok){
+      const blob=await image.blob();
+      const transfer=new DataTransfer();
+      transfer.items.add(new File([blob],book.slug+'.jpg',{type:'image/jpeg'}));
+      fields.cover.files=transfer.files;
+    }
+  }catch(error){console.warn('Couverture non préchargée',error);}
+  $('publication-title').textContent='Ajouter « '+book.title+' »';
+  message.textContent='Fiche, résumés, chapitres et couverture sont prêts. Choisis le PDF « '+book.pdfName+' », coche la confirmation des droits, puis clique sur « Ajouter à ma bibliothèque ».';
+  fields.pdf.scrollIntoView({block:'center'});
+}
 const isQuentin=account=>account?.emailVerified===true&&account.email?.toLowerCase()==='quentinmorel1912@gmail.com';
 const proposalId=new URLSearchParams(location.search).get('proposition');
 const audienceNote=document.getElementById('publication-private-note');
@@ -174,6 +209,11 @@ watchAdministration({status:message,onClosed(){
     }
     form.hidden=false;
     message.textContent=warnings.length?warnings.join(' · '):'Proposition reprise. Vérifie la fiche avant de publier.';
+    return;
+  }
+  if(preparedSlug){
+    form.hidden=false;
+    try{await prefillPrepared(preparedSlug);}catch(error){message.textContent='Fiche préparée introuvable : '+error.message;}
     return;
   }
   form.hidden=false;
