@@ -124,7 +124,8 @@ function makeGuide(host,steps){
  status.setAttribute('role','status');
  const captions=element(host,'p','tutorial-caption');
  let stage=0, generation=0, playing=false, readyStage=false, position=0;
- let iframe, lastPath, ready, target, clickTimer, observer, comparison;
+ let iframe, lastPath, ready, target, observer, comparison;
+ let gestureShown=false;
  function formatTime(time){
   const seconds=Math.floor(time);
   return Math.floor(seconds/60)+':'+String(seconds%60).padStart(2,'0');
@@ -142,13 +143,11 @@ function makeGuide(host,steps){
  function pause(){
   playing=false;
   audio.pause();
-  clearTimeout(clickTimer);
   updatePlay();
  }
  function playCue(token){
   if(!playing||token!==generation)return;
   audio.muted=false;
-  animateClick(steps[stage][3],token);
   audio.play().catch(()=>{
    if(token!==generation||!playing||!readyStage)return;
    pause();
@@ -156,15 +155,17 @@ function makeGuide(host,steps){
   });
  }
  updatePosition(0);
- function animateClick(enabled,token){
-  clearTimeout(clickTimer);
+ function resetGesture(){
+  gestureShown=false;
   overlay.classList.remove('tutorial-click');
-  if(!enabled&&!comparison)return;
-  clickTimer=setTimeout(()=>{
-   if(token!==generation||!playing)return;
-   if(comparison)comparison.scrollTo({left:comparison.scrollWidth,behavior:'smooth'});
-   else overlay.classList.add('tutorial-click');
-  },comparison?1700:Math.max(100,(cues[stage][1]-audio.currentTime)*1000-1450));
+ }
+ function animateGesture(){
+  if(gestureShown||(!steps[stage][3]&&!comparison))return;
+  const at=comparison?cues[stage][0]+1.7:cues[stage][1]-1.45;
+  if(audio.currentTime<at)return;
+  gestureShown=true;
+  if(comparison)comparison.scrollTo({left:comparison.scrollWidth,behavior:'smooth'});
+  else overlay.classList.add('tutorial-click');
  }
  updatePlay();
  function resize(){
@@ -210,6 +211,7 @@ function makeGuide(host,steps){
  }
  audio.addEventListener('timeupdate',()=>{
   if(!playing||!readyStage||audio.seeking)return;
+  animateGesture();
   if(audio.currentTime>=cues[stage][1]-.015)proceed();
   else updatePosition(audio.currentTime);
  });
@@ -227,9 +229,9 @@ function makeGuide(host,steps){
   if(offset===duration)pause();
   else updatePlay();
   if(stage!==previousStage||!readyStage){void render();return;}
+  resetGesture();
   audio.currentTime=offset;
   if(playing&&audio.paused)playCue(generation);
-  else if(playing)animateClick(steps[stage][3],generation);
  }
  async function render(){
   const token=++generation;
@@ -237,10 +239,9 @@ function makeGuide(host,steps){
   audio.pause();
   observer?.disconnect();
   target?.ownerDocument.defaultView.removeEventListener('scroll',resize);
-  clearTimeout(clickTimer);
   target=null;
   overlay.hidden=true;
-  overlay.classList.remove('tutorial-click');
+  resetGesture();
   comparison=null;
   const [path,selector,name,,demo]=steps[stage];
   status.textContent='';
@@ -299,7 +300,7 @@ function makeGuide(host,steps){
   }
   else status.textContent='Cet élément de la page n’a pas pu s’afficher.';
   readyStage=true;
-  audio.currentTime=position;
+  if(Math.abs(audio.currentTime-position)>.35)audio.currentTime=position;
   playCue(token);
  }
  progress.addEventListener('input',()=>seek(progress.valueAsNumber));
