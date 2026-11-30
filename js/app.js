@@ -1149,8 +1149,8 @@ function planLock(level){
 }
 function lockBadge(book){
  if(book.accessLevel)return planLock(book.accessLevel);
- if(book.editorialBadge==='orange')return '<span class="book-editorial-pick">✦ Sélection du site</span>';
- if(book.editorialBadge==='jaune')return '<span class="book-editorial-pick">✦ À lire</span>';
+ if(book.editorialBadge==='orange')return '<span class="book-editorial-pick book-editorial-pick-orange">✦ Sélection du site</span>';
+ if(book.editorialBadge==='jaune')return '<span class="book-editorial-pick book-editorial-pick-jaune">✦ À lire</span>';
  return '';
 }
 function bookSubscriptionOffer(book){
@@ -1496,6 +1496,9 @@ function bookFileActions(book, meta) {
     return '<div class="book-file-actions">'+lockBadge(book)+' <a class="btn" href="'+read+'">Ouvrir le lecteur</a> <button class="btn" type="button" data-private-download="'+esc(book.accessBookId||book.id)+'" data-public-download="'+String(!book.accessLevel && !book.quentinOnly && book.guestDownloads===true)+'">Télécharger le PDF</button></div>';
   }
   const pdf = meta.pdf || meta.pdfPath;
+  if(book.catalogueSource==='notices'&&!pdf){
+    return '<p class="note">'+lockBadge(book)+' Fiche disponible · PDF indisponible sur le site.</p>';
+  }
   const readLabel = pdf ? 'Lire le PDF ici' : 'Ouvrir le texte';
   const readHint = pdf ? 'Lecteur intégré · surlignage et notes' : 'Lire et prendre des notes';
   const downloadHint = meta.pdfPages ? 'PDF · '+meta.pdfPages+' pages' : 'Enregistrer une copie sur ton appareil';
@@ -4487,6 +4490,7 @@ async function loadPublicCatalogue(){
   return {id:source+'-'+entry.id,title:entry.title,author:entry.author||'',genre:genreSlug,sub:String(subIndex),
    cover:safeCover,pdfPath:safePath,presentation:entry.description||entry.presentation||'',summary:entry.summary||entry.description||'',
    publisher:entry.publisher||'',pdfLanguage:entry.pdfLanguage||entry.language||entry.edition?.language||'',year:entry.publication_year||entry.year||'',isbn:entry.isbn||'',
+   edition:entry.edition,pdfPages:entry.pdfPages,editorialBadge:entry.editorialBadge,chapterUnit:entry.chapterUnit,
    shelves:entry.shelves,reviewLinks:Array.isArray(entry.review_links)?entry.review_links:[],chapters:Array.isArray(entry.chapters)?entry.chapters:[],
    addedAt:entry.published_at||entry.publishedAt||entry.created_at||entry.createdAt,catalogueSource:source};
  };
@@ -4497,10 +4501,17 @@ async function loadPublicCatalogue(){
   if(existing)Object.assign(existing,book);
   else state.books.push(book);
  };
- try{
-  const response=await fetch('livres/catalogue-public.json',{cache:'no-store'});
-  if(response.ok){const data=await response.json();for(const item of data.books||[])if(item.published===true)add(item,'github');}
- }catch(err){console.warn('Catalogue GitHub non chargé',err);}
+ await Promise.allSettled([
+  fetch('livres/catalogue-public.json',{cache:'no-store'}).then(async response=>{
+   if(!response.ok)return;
+   const data=await response.json();
+   for(const item of data.books||[])if(item.published===true)add(item,'github');
+  }),
+  fetch('livres/notices-20261130.json',{cache:'no-store'}).then(async response=>{
+   if(!response.ok)return;
+   for(const item of await response.json())add(item,'notices');
+  })
+ ]);
  try{
   const [{initializeApp,getApps,getApp},{getFirestore,collection,getDocs,query,where}]=await Promise.all([
    import('https://www.gstatic.com/firebasejs/10.12.5/firebase-app.js'),
@@ -4622,6 +4633,12 @@ for(const book of state.books){
 }
 await applyCatalogueSuppressions();
 await applyCatalogueAccess();
+for(const book of state.books){
+ if(catalogueIdentity(book)!=='10 points cles pour reussir|jean philippe tixier')continue;
+ book.genre='savoirs';
+ book.sub='5';
+ book.shelves=bookShelves(book).slice(1).filter(shelf=>shelf.genre!=='savoirs'||String(shelf.sub)!=='0');
+}
 const isPrivateLibrary=currentPage==='bibliotheque-privee.html';
 const privateStatus=$('private-library-status');
 if(isPrivateLibrary&&!catalogueManager){

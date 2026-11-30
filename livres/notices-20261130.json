@@ -1,0 +1,593 @@
+[
+  {
+    "id": "marivaux-jeu-amour-hasard",
+    "title": "Le Jeu de l’amour et du hasard",
+    "author": "Marivaux",
+    "genre": "fiction",
+    "sub": 6,
+    "cover": "images/couvertures/marivaux-jeu-amour-hasard.webp",
+    "summary": "Silvia et Dorante, que leurs pères destinent au mariage, veulent s’observer incognito. Chacun échange son rôle avec son domestique. Sous les yeux d’Orgon et de Mario, cette double comédie met leurs sentiments à l’épreuve des différences de rang.",
+    "edition": {
+      "publisher": "Libre Théâtre",
+      "year": "2016",
+      "isbn": "",
+      "translator": "",
+      "language": "Français"
+    },
+    "chapterUnit": "Acte par acte",
+    "chapters": [
+      {
+        "title": "Acte I",
+        "summary": "Silvia obtient d’Orgon la permission de se faire passer pour Lisette. Dorante arrive lui-même sous le nom de Bourguignon, laissant Arlequin tenir son rôle. Orgon et Mario connaissent les deux secrets. Les jeunes gens se plaisent d’emblée tout en croyant avoir affaire à un domestique.",
+        "page": 2
+      },
+      {
+        "title": "Acte II",
+        "summary": "Lisette et Arlequin se courtisent sous leurs faux noms. Silvia demande à son père de mettre fin au jeu, mais Orgon la laisse poursuivre. Dorante lui révèle son identité. Soulagée, Silvia conserve son déguisement pour découvrir s’il serait prêt à l’épouser dans la condition qu’il lui prête.",
+        "page": 16
+      },
+      {
+        "title": "Acte III",
+        "summary": "Arlequin et Lisette s’avouent leurs véritables identités et acceptent leur situation. Mario attise la jalousie de Dorante, qui finit par offrir le mariage à celle qu’il croit toujours servante. Silvia lui révèle alors qui elle est et les deux couples peuvent se former.",
+        "page": 34
+      }
+    ],
+    "review_links": [
+      "https://outils.vread.fr/lectoguide/le-jeu-de-l-amour-et-du-hasard/"
+    ],
+    "editorialBadge": "orange",
+    "pdf_path": "livres/marivaux-jeu-amour-hasard/livre.pdf",
+    "pdfPages": 48
+  },
+  {
+    "id": "sabard-femme-manteau-violet",
+    "title": "La Femme au manteau violet",
+    "author": "Clarisse Sabard",
+    "genre": "fiction",
+    "sub": 0,
+    "cover": "images/couvertures/sabard-femme-manteau-violet.webp",
+    "summary": "En 2018, Jo part en Angleterre avec sa sœur Adeline pour retrouver Doris Evans. Ce que Doris leur apprend sur Charlotte les ramène au New York des années 1920 et 1930. Le roman alterne l’enquête familiale de Jo et la vie de Charlotte, faisant apparaître les choix et les silences qui relient les générations.",
+    "edition": {
+      "publisher": "Charleston",
+      "year": 2020,
+      "isbn": "978-2-36812-444-4",
+      "translator": "",
+      "language": "Français"
+    },
+    "chapterUnit": "Chapitres",
+    "chapters": [
+      {
+        "title": "Prologue",
+        "summary": "En mars 1957, Victor remarque dans les gradins d’un combat de boxe une femme en manteau violet. Cette rencontre pose une énigme que le récit familial éclaircira."
+      },
+      {
+        "title": "Chapitre 1",
+        "summary": "En 2018, Jo retrouve Adrien. Le trajet en voiture et leurs échanges introduisent leur relation, juste avant le bouleversement qui va l’occuper."
+      },
+      {
+        "title": "Chapitre 2",
+        "summary": "Jo rend visite à Lucette comme chaque lundi. La conversation revient vers la vie de Jo et ce qu’elle garde pour elle."
+      },
+      {
+        "title": "Chapitre 3",
+        "summary": "Adeline rejoint Jo aux urgences après son accident. L’examen médical devient le point de départ d’une nouvelle inquiétude."
+      },
+      {
+        "title": "Chapitre 4",
+        "summary": "De retour chez elle, Jo a annulé son rendez-vous avec Adrien. Sa sœur la pousse à prendre au sérieux ce qu’elle traverse."
+      },
+      {
+        "title": "Chapitre 5",
+        "summary": "Jo cherche dans le miroir un signe visible de ce qu’elle redoute. Une information médicale pèse désormais sur ses décisions."
+      },
+      {
+        "title": "Chapitre 6",
+        "summary": "Jo et Adeline arrivent à Luton. L’inquiétude d’Adeline pour sa sœur accompagne le début de leur recherche en Angleterre."
+      },
+      {
+        "title": "Chapitre 7",
+        "summary": "Les deux sœurs partent de l’adresse qu’elles possèdent pour retrouver Doris Evans et entendre son histoire."
+      },
+      {
+        "title": "Chapitre 8",
+        "summary": "Retour en 1929. Charlotte découvre New York et entre au Plaza avec son mari, au seuil d’une vie américaine dont elle ignore les épreuves."
+      },
+      {
+        "title": "Chapitre 9",
+        "summary": "Charlotte accepte une invitation de Mme Dolan. Leur rencontre la rapproche d’un milieu dont elle appréhende les usages."
+      },
+      {
+        "title": "Chapitre 10",
+        "summary": "Le récit retrouve Charlotte à New York et installe son quotidien entre les images séduisantes de l’époque et les tensions de sa propre situation."
+      },
+      {
+        "title": "Chapitre 11",
+        "summary": "De retour en 2018, Doris observe la réaction de Jo et lui laisse le temps d’absorber ce qu’elle vient d’apprendre."
+      },
+      {
+        "title": "Chapitre 12",
+        "summary": "Seule dans sa chambre d’hôtel, Jo repasse le récit de Doris. Elle voudrait joindre son grand-père pour lui poser les questions que ces révélations soulèvent."
+      },
+      {
+        "title": "Chapitre 13",
+        "summary": "En 1929-1930, Ryan découvre Charlotte bouleversée et la rejoint. Leur dialogue marque une rupture dans la vie qu’elle s’était imaginée."
+      },
+      {
+        "title": "Chapitre 14",
+        "summary": "Charlotte se rend dans une compagnie maritime. Le voyage qu’elle envisage rend concrète une décision jusque-là difficile à prendre."
+      },
+      {
+        "title": "Chapitre 15",
+        "summary": "Ryan propose à Charlotte de passer le réveillon au Cotton Club. Cette sortie à deux fait évoluer leur proximité."
+      },
+      {
+        "title": "Chapitre 16",
+        "summary": "En 2018, Jo et Adeline poursuivent leurs échanges avec Doris, dont le petit-fils Jack et son père font momentanément revenir la conversation au présent."
+      },
+      {
+        "title": "Chapitre 17",
+        "summary": "Une nouvelle bouleverse Jo, qui abandonne son écran et rejoint Adeline. Elle s’appuie sur sa sœur quand ses propres inquiétudes deviennent trop lourdes."
+      },
+      {
+        "title": "Chapitre 18",
+        "summary": "En 1930, Maggie prépare Charlotte à son travail et lui explique l’importance du sourire et de la présentation. Charlotte doit apprendre à se faire une place."
+      },
+      {
+        "title": "Chapitre 19",
+        "summary": "En juin 1930, Charlotte poste une lettre à laquelle elle a beaucoup réfléchi. Le fait d’agir lui redonne une possibilité d’espérer."
+      },
+      {
+        "title": "Chapitre 20",
+        "summary": "Charlotte se prépare avec soin avant de sortir. Au fil du chapitre, sa vie sociale et ses engagements intimes deviennent difficiles à dissocier."
+      },
+      {
+        "title": "Chapitre 21",
+        "summary": "Après une conversation avec Curtis, Charlotte reconnaît combien Ryan compte pour elle. Elle doit composer avec les conséquences de ce choix."
+      },
+      {
+        "title": "Chapitre 22",
+        "summary": "Jo se réveille dans le studio où elle séjourne avec Adeline. Le récit de Doris continue de l’occuper et redessine leur recherche."
+      },
+      {
+        "title": "Chapitre 23",
+        "summary": "Une soirée sur la plage ouvre un moment de confidence sur les relations et la vie sentimentale dans le récit de Jo."
+      },
+      {
+        "title": "Chapitre 24",
+        "summary": "Après la rupture avec Ryan, Charlotte s’isole. Maggie vient la voir et mesure l’effet de la séparation sur sa santé et son quotidien."
+      },
+      {
+        "title": "Chapitre 25",
+        "summary": "Charlotte comprend que ses nausées pourraient avoir une cause plus concrète que les chocs émotionnels. La possibilité d’une grossesse change les décisions qu’elle doit prendre."
+      },
+      {
+        "title": "Chapitre 26",
+        "summary": "Norma part chercher de l’aide tandis que Charlotte accouche. La scène donne une place centrale aux femmes qui lui viennent en aide."
+      },
+      {
+        "title": "Chapitre 27",
+        "summary": "Charlotte se retrouve face à Jack O’Dell. L’émotion de cette rencontre éclaire le récit que Doris transmettra plus tard."
+      },
+      {
+        "title": "Chapitre 28",
+        "summary": "En écoutant Doris, Jo revient sur le rôle de Jack O’Dell et sur ce que cette histoire a laissé dans leur famille."
+      },
+      {
+        "title": "Chapitre 29",
+        "summary": "Le point de vue passe à Doris entre 1946 et 1957. Ses souvenirs permettent de rejoindre la période ouverte par le prologue."
+      },
+      {
+        "title": "Chapitre 30",
+        "summary": "Jo écoute Doris jusqu’au bout. Sa colère et son incompréhension mesurent la distance entre ce qu’elle croyait et ce qui lui a été transmis."
+      },
+      {
+        "title": "Chapitre 31",
+        "summary": "En 1991, un moment d’émotion réunit Charlotte, Marvin et sa fille. Cette scène fait entendre une génération qui a longtemps vécu avec les suites de l’histoire."
+      },
+      {
+        "title": "Chapitre 32",
+        "summary": "Jo rentre en France avec Adrien après le mariage. Leur rapprochement lui permet d’envisager l’avenir qu’elle avait jusque-là redouté."
+      },
+      {
+        "title": "Épilogue",
+        "summary": "Deux mois plus tard, Jo revient près de la maison que son grand-père avait promis de lui transmettre. Elle doit désormais y prendre sa place avec ce qu’elle sait de son histoire."
+      }
+    ],
+    "review_links": [
+      "https://www.critiqueslibres.com/livre/61627-la-femme-au-manteau-violet-sabard-clarisse"
+    ],
+    "editorialBadge": "jaune"
+  },
+  {
+    "id": "sontag-amant-volcan",
+    "title": "L’Amant du volcan",
+    "author": "Susan Sontag",
+    "genre": "fiction",
+    "sub": 4,
+    "cover": "images/couvertures/sontag-amant-volcan.webp",
+    "summary": "À Naples, le diplomate britannique William Hamilton collectionne les antiquités et observe le Vésuve. Son mariage avec Emma et la liaison de celle-ci avec Nelson se nouent dans l’Europe des guerres révolutionnaires. Sontag mêle leur histoire à une réflexion sur la passion de posséder et fait entendre, à la fin, des voix laissées en marge du récit officiel.",
+    "edition": {
+      "publisher": "Christian Bourgois",
+      "year": "",
+      "isbn": "",
+      "translator": "Sophie Bastide-Foltz",
+      "language": "Français"
+    },
+    "chapterUnit": "Chapitres",
+    "chapters": [
+      {
+        "title": "Prologue",
+        "summary": "Une visite au marché aux puces introduit le désir de trouver, de regarder et de posséder qui traversera le roman."
+      },
+      {
+        "title": "I · Chapitre 1",
+        "summary": "Le Cavaliere retourne à son poste à Naples. Sa visite au volcan devient un moyen d’aborder sa curiosité de collectionneur et d’observateur."
+      },
+      {
+        "title": "I · Chapitre 2",
+        "summary": "Le récit remonte au mariage du Cavaliere avec Catherine, dont la fortune rend sa carrière possible, et à la place que les collections prennent dans leur vie."
+      },
+      {
+        "title": "I · Chapitre 3",
+        "summary": "Un été marqué par les manifestations du Vésuve relie l’observation du volcan au risque vécu dans la baie de Naples."
+      },
+      {
+        "title": "I · Chapitre 4",
+        "summary": "La vie de cour, les chasses et les visites savantes rythment un nouvel hiver. Les obligations diplomatiques se croisent avec les travaux du collectionneur."
+      },
+      {
+        "title": "I · Chapitre 5",
+        "summary": "Le séjour italien du marquis de Sade introduit un autre regard sur l’Italie et sur le milieu fréquenté par le Cavaliere."
+      },
+      {
+        "title": "I · Chapitre 6",
+        "summary": "William Beckford, jeune parent fortuné, rejoint le Cavaliere. Sa présence met en regard deux formes de goût et d’excès."
+      },
+      {
+        "title": "I · Chapitre 7",
+        "summary": "La maladie de Catherine atteint le couple. Le récit confronte la curiosité du Cavaliere à une souffrance qu’il ne peut tenir à distance."
+      },
+      {
+        "title": "II · Chapitre 1",
+        "summary": "Après le deuil, une joie inattendue vient déranger le retrait du Cavaliere. Emma bouleverse un quotidien dominé par les objets et les habitudes."
+      },
+      {
+        "title": "II · Chapitre 2",
+        "summary": "Les personnages regardent un volcan en activité comme un tableau vivant. La mise en scène fait se rencontrer spectacle naturel et goût des images."
+      },
+      {
+        "title": "II · Chapitre 3",
+        "summary": "Un hiver glacial traverse l’Italie et Naples. Le cadre domestique et mondain d’Emma et du Cavaliere se transforme à l’approche des événements politiques."
+      },
+      {
+        "title": "II · Chapitre 4",
+        "summary": "Nelson entre au premier plan. Son apparence, sa réputation et l’attachement d’Emma font évoluer la relation du trio."
+      },
+      {
+        "title": "II · Chapitre 5",
+        "summary": "La traversée en tempête inscrit le départ de Naples dans une Méditerranée en guerre. Le voyage révèle la fragilité des positions acquises."
+      },
+      {
+        "title": "II · Chapitre 6",
+        "summary": "Le portrait de Scarpia et de la répression napolitaine rapproche le récit amoureux de la violence exercée contre les républicains."
+      },
+      {
+        "title": "II · Chapitre 7",
+        "summary": "Alors que l’histoire politique rattrape le Cavaliere, les questions de collection, de jugement et de fidélité s’entrecroisent."
+      },
+      {
+        "title": "III · 6 avril 1803",
+        "summary": "La date recentre le récit sur les derniers moments du Cavaliere et sur les liens tissés autour de lui."
+      },
+      {
+        "title": "IV · Chapitre 1",
+        "summary": "Catherine prend la parole et raconte ce qu’a été son mariage depuis son propre point de vue."
+      },
+      {
+        "title": "IV · Chapitre 2",
+        "summary": "La mère d’Emma évoque la vie de sa fille et la discrétion que lui a imposée sa place auprès d’elle."
+      },
+      {
+        "title": "IV · Chapitre 3",
+        "summary": "Emma revient sur son charme, sa célébrité et les histoires que d’autres ont construites à son sujet."
+      },
+      {
+        "title": "IV · Chapitre 4",
+        "summary": "La républicaine Eleonora de Fonseca Pimentel raconte, depuis sa captivité, les conséquences du renversement du traité et de la restauration napolitaine."
+      }
+    ],
+    "review_links": [
+      "https://www.lemonde.fr/archives/article/1997/07/04/l-amant-du-volcan-de-susan-sontag_3784291_1819218.html"
+    ],
+    "editorialBadge": ""
+  },
+  {
+    "id": "sontag-oeuvre-parle",
+    "title": "L’Œuvre parle",
+    "author": "Susan Sontag",
+    "genre": "arts",
+    "sub": 4,
+    "cover": "images/couvertures/sontag-oeuvre-parle.webp",
+    "summary": "Dans ce recueil, Susan Sontag défend une critique attentive à la forme, au style et à l’expérience sensible. Elle met cette approche à l’épreuve de la littérature, du cinéma, du théâtre et d’esthétiques telles que le camp.",
+    "edition": {
+      "publisher": "Seuil",
+      "year": 1968,
+      "isbn": "",
+      "translator": "Guy Durand",
+      "language": "Français"
+    },
+    "chapterUnit": "Essai par essai",
+    "chapters": [
+      {
+        "title": "Contre l’interprétation",
+        "summary": "Sontag conteste la tendance à chercher derrière l’œuvre un message que le commentaire pourrait traduire. Elle demande à la critique de décrire comment l’œuvre produit ses effets sensibles."
+      },
+      {
+        "title": "À propos du style",
+        "summary": "L’essai discute la séparation entre fond et forme. Le style est envisagé comme une manière d’organiser notre perception de l’œuvre."
+      },
+      {
+        "title": "L’artiste, victime exemplaire",
+        "summary": "La lecture des journaux de Cesare Pavese interroge le rapport entre vie, souffrance et figure publique de l’écrivain."
+      },
+      {
+        "title": "L’Âge d’homme",
+        "summary": "La lecture de Michel Leiris examine la mise en scène autobiographique et le risque que suppose l’exposition de soi."
+      },
+      {
+        "title": "Héros de notre temps, l’anthropologue",
+        "summary": "À partir de Lévi-Strauss, Sontag réfléchit à la position de l’anthropologue entre son propre monde et celui qu’il étudie."
+      },
+      {
+        "title": "Une fleur du mal",
+        "summary": "Le texte examine la singularité littéraire de Jean Genet et la valeur esthétique qu’il donne à des expériences condamnées par la morale dominante."
+      },
+      {
+        "title": "William Burroughs et le roman",
+        "summary": "Sontag étudie comment l’usage du montage et la discontinuité narrative chez Burroughs déplacent les attentes attachées au roman."
+      },
+      {
+        "title": "Notes et contrenotes",
+        "summary": "À travers les écrits de Ionesco, Sontag met en regard les déclarations du dramaturge et les ambitions de son théâtre."
+      },
+      {
+        "title": "De la tragédie au métathéâtre",
+        "summary": "Le texte discute une conception du théâtre où les personnages représentent et commentent les rôles qu’ils endossent."
+      },
+      {
+        "title": "Marat-Sade… et Artaud",
+        "summary": "La pièce de Peter Weiss permet de mettre à l’épreuve l’idée artaudienne d’un théâtre qui agit directement sur le spectateur."
+      },
+      {
+        "title": "Théâtre et cinéma",
+        "summary": "Sontag examine le partage habituel des deux arts et les possibilités qui apparaissent quand leurs techniques se rencontrent."
+      },
+      {
+        "title": "Les films de Robert Bresson",
+        "summary": "La retenue de Bresson est étudiée à travers la construction des gestes, des voix et des images."
+      },
+      {
+        "title": "Muriel de Resnais",
+        "summary": "Le montage et les récits lacunaires de Resnais font de la mémoire de la guerre et de ses traces une question de forme."
+      },
+      {
+        "title": "Vivre sa vie de Godard",
+        "summary": "La construction en tableaux et la distance entre personne, personnage et image structurent la lecture du film de Godard."
+      },
+      {
+        "title": "Images du désastre",
+        "summary": "Les films de science-fiction sont abordés à travers le plaisir visuel de la catastrophe et les angoisses collectives qu’ils mettent en scène."
+      },
+      {
+        "title": "L’Imagination pornographique",
+        "summary": "Sontag défend la possibilité d’étudier certains textes pornographiques comme œuvres littéraires et d’examiner la logique de leurs mondes extrêmes."
+      },
+      {
+        "title": "Les Happenings",
+        "summary": "L’essai décrit des actions où les objets, les gestes et la place du public remettent en cause la continuité d’un spectacle traditionnel."
+      },
+      {
+        "title": "Le Style camp",
+        "summary": "L’essai définit une sensibilité à l’artifice, à l’exagération et au goût de la stylisation, en suivant la manière dont ils transforment le regard."
+      },
+      {
+        "title": "Culture et sensibilité d’aujourd’hui",
+        "summary": "Sontag examine une sensibilité qui circule entre arts savants, culture populaire et innovations techniques, déplaçant les hiérarchies du goût."
+      }
+    ],
+    "review_links": [
+      "https://lescarnetsdeucharis.hautetfort.com/archive/2012/03/16/susan-sontag-l-oeuvre-parle.html"
+    ],
+    "editorialBadge": ""
+  },
+  {
+    "id": "hubert-rise-celts",
+    "title": "The Rise of the Celts",
+    "author": "Henri Hubert",
+    "genre": "savoirs",
+    "sub": 3,
+    "cover": "images/couvertures/hubert-rise-celts.webp",
+    "summary": "Henri Hubert rapproche textes anciens, langues et vestiges archéologiques pour étudier l’identité des Celtes et leur expansion en Europe. L’ouvrage expose des hypothèses historiques élaborées au début du XXe siècle.",
+    "edition": {
+      "publisher": "Routledge",
+      "year": 1934,
+      "isbn": "",
+      "translator": "M. R. Dobie",
+      "language": "Anglais"
+    },
+    "chapterUnit": "Chapitres",
+    "chapters": [
+      {
+        "title": "Introduction",
+        "summary": "Hubert examine les noms donnés aux Celtes par les auteurs anciens, leurs relations avec les Grecs et les directions supposées de leurs migrations."
+      },
+      {
+        "title": "I · Le nom et les populations",
+        "summary": "Les ethnonymes des textes anciens sont confrontés aux données anthropologiques alors disponibles afin d’interroger les limites du mot « Celtes »."
+      },
+      {
+        "title": "I · La langue",
+        "summary": "Hubert compare les familles de langues celtiques et les traits qui permettent de les rapprocher, en distinguant langue et appartenance sociale."
+      },
+      {
+        "title": "I · La langue, suite",
+        "summary": "La distinction entre groupes centum et satem sert à situer le celtique dans le domaine indo-européen."
+      },
+      {
+        "title": "I · La langue, fin",
+        "summary": "Les rapprochements linguistiques et leur distribution géographique sont mobilisés pour discuter les relations et les déplacements des populations."
+      },
+      {
+        "title": "I · Les vestiges archéologiques",
+        "summary": "Hubert étudie comment les objets et les ensembles de vestiges peuvent étayer ou compliquer les rapprochements tirés des textes et des langues."
+      },
+      {
+        "title": "II · Les origines des Celtes",
+        "summary": "Les hypothèses sur les foyers anciens sont mises à l’épreuve des témoignages archéologiques et des relations avec les peuples voisins."
+      },
+      {
+        "title": "II · L’expansion dans les îles Britanniques",
+        "summary": "Le chapitre confronte les traces matérielles et linguistiques aux hypothèses de peuplement de la Grande-Bretagne et de l’Irlande."
+      },
+      {
+        "title": "II · L’expansion continentale à l’âge du bronze",
+        "summary": "Hubert examine les déplacements supposés des Goïdels et des Brittoniques dans le cadre de son interprétation de l’âge du bronze."
+      },
+      {
+        "title": "II · L’expansion continentale à l’époque de Hallstatt",
+        "summary": "La culture matérielle du premier âge du fer sert de cadre pour discuter l’extension et les contacts des populations étudiées."
+      },
+      {
+        "title": "II · Hallstatt, suite : les Celtes en Espagne",
+        "summary": "Le dernier chapitre applique cette enquête à la péninsule Ibérique et met en regard les traditions locales et les indices d’implantations celtiques."
+      }
+    ],
+    "review_links": [
+      "https://www.nature.com/articles/133667b0"
+    ],
+    "editorialBadge": "jaune"
+  },
+  {
+    "id": "schmid-philosophie-savant",
+    "title": "Une philosophie de savant",
+    "author": "Anne-Françoise Schmid",
+    "genre": "savoirs",
+    "sub": 2,
+    "cover": "images/couvertures/schmid-philosophie-savant.webp",
+    "summary": "Anne-Françoise Schmid étudie la philosophie des sciences de Henri Poincaré pour expliquer son opposition à la logique mathématique naissante. Elle suit les distinctions que Poincaré établit entre mathématiques, géométrie, mécanique et physique, puis revient sur le débat autour des fondements des mathématiques.",
+    "edition": {
+      "publisher": "François Maspero",
+      "year": 1978,
+      "isbn": "2-7071-0950-9",
+      "translator": "",
+      "language": "Français"
+    },
+    "chapterUnit": "Chapitres",
+    "chapters": [
+      {
+        "title": "I · Les mathématiques",
+        "summary": "Schmid distingue les rapports des mathématiques à l’expérience, à la logique et au langage. Elle examine ce que la représentation des pratiques mathématiques laisse à l’invention et à l’intuition."
+      },
+      {
+        "title": "II · La géométrie",
+        "summary": "Le chapitre étudie le statut des conventions et la façon dont Poincaré situe la géométrie par rapport à la logique et aux faits expérimentaux."
+      },
+      {
+        "title": "III · La mécanique et la physique",
+        "summary": "Schmid suit les différences que Poincaré établit entre géométrie, mécanique et physique, notamment dans la manière dont théorie et expérience s’articulent."
+      },
+      {
+        "title": "IV · La philosophie",
+        "summary": "L’enquête se tourne vers les choix philosophiques qui organisent la délimitation des sciences dans les textes de Poincaré."
+      },
+      {
+        "title": "V · Le fait et l’exemple",
+        "summary": "Schmid analyse le rôle des exemples et les procédés d’écriture par lesquels une construction philosophique est présentée comme le constat d’un fait scientifique."
+      },
+      {
+        "title": "VI · Critique de la logique mathématique",
+        "summary": "Le chapitre revient sur les définitions, les raisonnements analytiques et synthétiques, puis sur la récurrence, les antinomies et la non-prédicativité dans les débats de 1905 à 1912."
+      },
+      {
+        "title": "Conclusion",
+        "summary": "Schmid rassemble ses analyses de la rhétorique et des démarcations entre sciences pour proposer une lecture philosophique de la résistance de Poincaré au logicisme."
+      }
+    ],
+    "review_links": [],
+    "editorialBadge": ""
+  },
+  {
+    "id": "cela-toreros-salon",
+    "title": "Toreros de salon",
+    "author": "Camilo José Cela",
+    "genre": "arts",
+    "sub": 4,
+    "cover": "images/couvertures/cela-toreros-salon.webp",
+    "summary": "Cette farce met en scène une tauromachie pratiquée sans taureau, devant un miroir, face au vent ou avec un partenaire. Entre préface, portraits et scènes théâtrales, Cela joue avec les gestes, les mots et les figures du monde de la corrida.",
+    "edition": {
+      "publisher": "Verdier",
+      "year": 1989,
+      "isbn": "2-86432-090-8",
+      "translator": "Antoine Martin",
+      "language": "Français"
+    },
+    "chapterUnit": "Préface et quatre parties",
+    "chapters": [
+      {
+        "title": "Préface légèrement didactique",
+        "summary": "Cela décrit une pratique qui se passe d’arène et de taureau. Le partenaire, l’ombre ou le miroir suffisent à transformer la répétition des gestes en jeu de leurres."
+      },
+      {
+        "title": "Opus primum · Palaestra",
+        "summary": "Les premières pièces installent l’exercice de salon et son vocabulaire, sur un ton qui transforme le cérémonial en farce."
+      },
+      {
+        "title": "Opus secundum · Mimi personae",
+        "summary": "La succession de personnages compose une galerie de figures autour desquelles la tauromachie de salon prend la forme d’un petit théâtre."
+      },
+      {
+        "title": "Opus tertium · Schola doctrinae",
+        "summary": "Ce volet met en scène l’apprentissage et prolonge la parodie didactique avec des explications de vocabulaire."
+      },
+      {
+        "title": "Opus quartum · Repraesentatio",
+        "summary": "La représentation finale rassemble des figures et des situations qui donnent corps à la farce annoncée au début du livre."
+      }
+    ],
+    "review_links": [],
+    "editorialBadge": ""
+  },
+  {
+    "id": "dupin-valein-raisonnement",
+    "title": "Initiation au raisonnement mathématique",
+    "author": "Jean-Claude Dupin et Jean-Luc Valein",
+    "genre": "savoirs",
+    "sub": 0,
+    "cover": "images/couvertures/dupin-valein-raisonnement.webp",
+    "summary": "Manuel de logique et de théorie des ensembles. Les exercices mettent en pratique les raisonnements sur les propositions, les ensembles, les applications et les relations, en explicitant les étapes d’une démonstration.",
+    "edition": {
+      "publisher": "Armand Colin",
+      "year": 1993,
+      "isbn": "978-2-200-21376-3",
+      "translator": "",
+      "language": "Français"
+    },
+    "chapterUnit": "Repères de lecture",
+    "chapters": [
+      {
+        "title": "Logique",
+        "summary": "Le manuel introduit les outils logiques employés dans une démonstration et apprend à lire les conditions qui interviennent dans un énoncé."
+      },
+      {
+        "title": "Ensembles et applications",
+        "summary": "Les notions d’ensemble, d’inclusion et d’application donnent un cadre pour formuler et démontrer les propriétés des correspondances entre ensembles."
+      },
+      {
+        "title": "Relations et dénombrement",
+        "summary": "Les exercices font vérifier les propriétés des relations d’équivalence, construire des applications sur des classes et raisonner sur le cardinal des ensembles finis."
+      }
+    ],
+    "review_links": [],
+    "editorialBadge": ""
+  }
+]
