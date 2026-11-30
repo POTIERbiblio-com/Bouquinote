@@ -1232,7 +1232,7 @@ function bindPrivateBookControls(){
   finally{button.disabled=false;}
  });
 }
-function card(b,admin=false,dest='livre'){return '<article data-ell-book-id="'+esc(b.id)+'" class="panel book'+(isHorror(b)?' horror-book':'')+'">'+(b.cover?'<img loading="lazy" decoding="async" src="'+esc(b.cover)+'" alt="Couverture de '+esc(b.title)+'">':'<div class="cover">'+esc(b.title)+'</div>')+'<div><h2>'+esc(b.title)+'</h2>'+lockBadge(b)+''+horrorMark(b)+'<p>'+esc(b.author)+'</p>'+(bookYear(b)?'<p class="book-meta-line">'+esc(bookYear(b))+' · '+esc(b.edition?.publisher ?? b.publisher ?? '')+'</p>':'')+(b.privatePdf?'<p class="book-pdf-label">PDF disponible</p>':b.pdfPath?'<p class="book-pdf-label">PDF inclus · '+b.pdfPages+' pages</p>':'')+'<a class="btn" href="'+bookLink(b,dest)+'">'+(dest==='avis'?'Ma critique':'Présentation du livre')+'</a>'+(b.catalogueSource==='notices'&&!b.pdfPath&&!b.pdf&&!b.privatePdf&&!canOpenEncrypted(b)?'':'<a class="btn secondary" href="'+bookLink(b,'lire')+'">Lire</a>')+(b.quentinOnly?privateBookControls(b):catalogueControls(b))+(admin?'<a class="btn secondary" href="'+bookLink(b,'ajouter-livre')+'">Modifier</a><button class="danger" data-delete-book="'+esc(b.id)+'">Supprimer</button>':'')+'</div></article>';}
+function card(b,admin=false,dest='livre'){return '<article data-ell-book-id="'+esc(b.id)+'" class="panel book'+(isHorror(b)?' horror-book':'')+'">'+(b.cover?'<img loading="lazy" decoding="async" src="'+esc(b.cover)+'" alt="Couverture de '+esc(b.title)+'">':'<div class="cover">'+esc(b.title)+'</div>')+'<div><h2>'+esc(b.title)+'</h2>'+lockBadge(b)+''+horrorMark(b)+'<p>'+esc(b.author)+'</p>'+(bookYear(b)?'<p class="book-meta-line">'+esc(bookYear(b))+' · '+esc(b.edition?.publisher ?? b.publisher ?? '')+'</p>':'')+(b.privatePdf?'<p class="book-pdf-label">PDF disponible</p>':b.pdfPath?'<p class="book-pdf-label">PDF inclus · '+b.pdfPages+' pages</p>':'')+'<a class="btn" href="'+bookLink(b,dest)+'">'+(dest==='avis'?'Ma critique':'Présentation du livre')+'</a>'+(b.catalogueSource==='notices'&&!b.pdfPath&&!b.pdf&&!b.privatePdf&&!canOpenEncrypted(b)?'':(b.accessLevel>readerLevel?'<a class="btn secondary card-locked" href="'+bookLink(b,'livre')+'" title="Disponible avec l’abonnement '+(['','Découverte','Passion','Illimité'][Number(b.accessLevel)]||'')+'">🔒 Lire avec '+(['','Découverte','Passion','Illimité'][Number(b.accessLevel)]||'le Cercle')+'</a>':'<a class="btn secondary" href="'+bookLink(b,'lire')+'">Lire</a>'))+(b.quentinOnly?privateBookControls(b):catalogueControls(b))+(admin?'<a class="btn secondary" href="'+bookLink(b,'ajouter-livre')+'">Modifier</a><button class="danger" data-delete-book="'+esc(b.id)+'">Supprimer</button>':'')+'</div></article>';}
 function searchTerms(value) {
   return value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
     .replace(/œ/g, 'oe').replace(/æ/g, 'ae').match(/[\p{L}\p{N}]+/gu) || [];
@@ -1514,7 +1514,15 @@ async function decryptedPdf(book){
  return url;
 }
 function bookFileActions(book, meta) {
-  if(book.accessLevel>readerLevel)return bookSubscriptionOffer(book);
+  if(book.accessLevel>readerLevel){
+    // Livre réservé à un abonnement : on montre les deux boutons, verrouillés, pour comprendre ce qu'on débloque
+    const plan=['','Découverte','Passion','Illimité'][Number(book.accessLevel)]||'';
+    const target=siteHref(ellUser?'le-cercle.html#formules':'le-cercle.html#formules');
+    const locked=(label,hint,glyph)=>'<a class="book-file-action book-file-locked" href="'+target+'" aria-label="'+esc(label)+' : disponible avec l’abonnement '+esc(plan)+'"><span class="locked-glyph" aria-hidden="true">'+glyph+'</span><span><strong>'+label+'</strong><small>🔒 Avec l’abonnement '+esc(plan)+'</small></span></a>';
+    return '<div class="book-file-actions book-file-actions-locked">'+locked('Lire le PDF ici','Lecteur intégré','📖')+locked('Télécharger le PDF','PDF','⬇')+'</div>'
+      +'<p class="book-locked-explain">Ce livre est inclus dans la formule <strong>'+esc(plan)+'</strong>'+(Number(book.accessLevel)<3?' (et les formules supérieures)':'')+'. Abonne-toi pour l’ouvrir dans le lecteur, le surligner et le télécharger.'+(ellUser?'':' Déjà abonné·e ? <a href="'+siteHref('mon-espace.html')+'">Connecte-toi</a>.')+'</p>'
+      +bookSubscriptionOffer(book);
+  }
   if(book.accessLevel||book.privatePdf){
     const read='lire.html?id='+encodeURIComponent(book.id)+'#reader-content';
     return '<div class="book-file-actions">'+lockBadge(book)+' <a class="btn" href="'+read+'">Ouvrir le lecteur</a> <button class="btn" type="button" data-private-download="'+esc(book.accessBookId||book.id)+'" data-public-download="'+String(!book.accessLevel && !book.quentinOnly && book.guestDownloads===true)+'">Télécharger le PDF</button></div>';
@@ -4686,7 +4694,8 @@ function renderHomeShelves(){
  if(!anchor)return;
  const pool=state.books.filter(book=>!book.quentinOnly&&book.cover&&!String(book.id).startsWith('demo'));
  const time=book=>Date.parse(book.addedAt||'')||0;
- const recent=[...pool].sort((a,b)=>time(b)-time(a)||String(b.id).localeCompare(String(a.id))).slice(0,10);
+ const fresh=book=>/couvertures\/prive\//.test(book.cover)?1:0;
+ const recent=[...pool].sort((a,b)=>fresh(b)-fresh(a)||time(b)-time(a)||String(b.id).localeCompare(String(a.id))).slice(0,10);
  const wanted=pool.filter(book=>book.editorialBadge==='orange').slice(0,10);
  if(!recent.length&&!wanted.length)return;
  const row=(title,list,more)=>list.length?'<div class="home-row"><div class="home-row-head"><h2>'+title+'</h2><a href="'+more+'">Tout voir ↗</a></div><div class="home-row-track">'+list.map((book,index)=>'<a class="home-book" href="'+bookLink(book,'livre')+'"><img loading="'+(index<5?'eager':'lazy')+'" decoding="async" src="'+esc(book.cover)+'" alt=""><strong>'+esc(book.title)+'</strong><span>'+esc(book.author||'')+'</span>'+(book.editorialBadge==='orange'?'<em>✦ Très recherché</em>':'')+'</a>').join('')+'</div></div>':'';

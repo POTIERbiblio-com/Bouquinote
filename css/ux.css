@@ -38,18 +38,41 @@ a.genre-plate.ux-empty-shelf:hover,a.rayon-image.ux-empty-shelf:hover{opacity:1}
 .ux-help:hover{background:#ffd9ea}
 body.ux-immersive .ux-help{display:none}
 
-/* Carte de bienvenue (première visite) */
-.ux-welcome{position:relative;margin:1.4rem auto;max-width:1100px;padding:1.3rem 1.4rem;border:2px dashed #d9a9c3;border-radius:22px;background:#fff8fb}
-.ux-welcome-kicker{margin:0;color:#a0466f;font-size:.8rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
-.ux-welcome h2{margin:.2rem 0 .9rem;color:#4b2240}
-.ux-welcome ol{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.8rem;margin:0 0 1rem;padding:0;list-style:none;counter-reset:etape}
-.ux-welcome li{display:flex;flex-direction:column;gap:.25rem;padding:.8rem .9rem;border-radius:16px;background:#f7e6ef}
-.ux-welcome li strong{color:#5f2c4b;font-size:1.02rem}
-.ux-welcome li span{color:#5a4452;font-size:.94rem;line-height:1.4}
-.ux-welcome-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem}
-.ux-welcome-link{color:#6c2f55;font-weight:700}
-.ux-welcome-close{margin-left:auto;padding:.45rem 1rem;border:1px solid #c79ab2;border-radius:2rem;background:#fff;color:#5f2c4b;font:inherit;font-weight:700;cursor:pointer}
-@media (max-width:700px){.ux-help{left:.75rem;bottom:.75rem;width:2.75rem;height:2.75rem}.ux-welcome{margin:1rem 0;padding:1rem}.ux-welcome-close{margin-left:0}}
+/* Carte de bienvenue (première visite), façon carnet collé */
+.ux-welcome{position:relative;overflow:hidden;margin:1.6rem auto;max-width:1100px;padding:1.6rem 1.4rem 1.3rem;border-radius:6px 22px 8px 26px;background:#fffaf3 url("../images/atelier/quadrillage-papier.svg");box-shadow:0 2px 0 #e9cddb,0 10px 26px #5f2c4b22;transform:rotate(-.4deg)}
+.ux-welcome::before{content:"";position:absolute;left:50%;top:-10px;width:120px;height:30px;transform:translateX(-50%) rotate(-3deg);background:repeating-linear-gradient(45deg,#f4b3d1cc 0 8px,#fbd5e6cc 8px 16px);border-radius:3px}
+.ux-welcome-head{text-align:center;margin-bottom:1rem}
+.ux-welcome-sticker{display:inline-block;padding:.25rem .8rem;border:2px dashed #b9608a;border-radius:2rem;background:#ffe9b8;color:#7a2e57;font-weight:800;font-size:.85rem;transform:rotate(-3deg)}
+.ux-welcome h2{margin:.35rem 0 .15rem;font-family:Caveat,"Segoe Print",cursive;font-size:clamp(2.2rem,6vw,3.1rem);font-weight:700;line-height:1;color:#5f2c4b}
+.ux-welcome-head p{margin:0;color:#6d5262}
+.ux-welcome-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.4rem;margin:0 0 1.2rem;padding:.6rem .3rem;list-style:none}
+.ux-welcome-steps li{display:flex}
+.ux-welcome-steps li:nth-child(1){transform:rotate(-2.5deg)}
+.ux-welcome-steps li:nth-child(2){transform:rotate(1.8deg) translateY(8px)}
+.ux-welcome-steps li:nth-child(3){transform:rotate(-1.2deg)}
+.ux-welcome-steps a{position:relative;display:flex;flex-direction:column;width:100%;padding:.6rem .6rem 1rem;background:#fff;color:#3e2433;text-decoration:none;box-shadow:0 6px 16px #5f2c4b2e;transition:transform .2s}
+.ux-welcome-steps a:hover,.ux-welcome-steps a:focus-visible{transform:translateY(-4px) rotate(0)}
+.ux-welcome-steps img{width:100%;aspect-ratio:4/3;object-fit:cover;background:#f3e2ec}
+.ux-tape{position:absolute;top:-11px;left:50%;width:70px;height:22px;transform:translateX(-50%) rotate(4deg);background:#c9e7d4cc;box-shadow:0 1px 2px #0001}
+.ux-welcome-steps li:nth-child(2) .ux-tape{background:#f7c6dccc;transform:translateX(-50%) rotate(-5deg)}
+.ux-welcome-steps li:nth-child(3) .ux-tape{background:#fbe6a2cc}
+.ux-welcome-steps b{position:absolute;top:calc(.6rem + 8px);left:calc(.6rem + 8px);display:grid;place-items:center;width:2.3rem;height:2.3rem;border-radius:50%;background:#5f2c4b;color:#fff;font-family:Caveat,cursive;font-size:1.6rem;box-shadow:0 2px 6px #0003}
+.ux-welcome-steps strong{margin:.6rem .2rem 0;font-family:Caveat,"Segoe Print",cursive;font-size:1.65rem;line-height:1;color:#5f2c4b}
+.ux-welcome-steps span:not(.ux-tape){margin:.25rem .2rem 0;color:#5a4452;font-size:.92rem;line-height:1.35}
+.ux-welcome-actions{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.6rem 1.2rem}
+.ux-welcome-link{color:#6c2f55;font-weight:800}
+.ux-welcome-close{position:absolute;top:.6rem;right:.7rem;z-index:2;display:grid;place-items:center;width:2.3rem;height:2.3rem;border:0;border-radius:50%;background:#fff;color:#5f2c4b;font:inherit;font-size:1rem;font-weight:800;box-shadow:0 2px 6px #5f2c4b33;cursor:pointer}
+.ux-welcome-deco{position:absolute;width:44px;pointer-events:none;opacity:.9}
+.ux-deco-1{left:.6rem;top:.8rem;transform:rotate(-14deg)}
+.ux-deco-2{right:3.4rem;bottom:.7rem;width:36px;transform:rotate(12deg)}
+@media (max-width:700px){
+ .ux-welcome{margin:1.2rem 0;padding:1.4rem .9rem 1.1rem;transform:none}
+ .ux-welcome-steps{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:68%;overflow-x:auto;scroll-snap-type:x mandatory;gap:1rem;padding:.9rem .4rem 1rem;margin:0 -.9rem 1rem;padding-left:.9rem;scrollbar-width:none}
+ .ux-welcome-steps::-webkit-scrollbar{display:none}
+ .ux-welcome-steps li{scroll-snap-align:center}
+ .ux-deco-2{display:none}
+}
+@media (prefers-reduced-motion:reduce){.ux-welcome-steps a{transition:none}}
 
 /* Accueil : rangées de livres */
 .home-shelves{box-sizing:border-box;width:100%;max-width:min(1180px,100%);min-width:0;margin:1.6rem auto;display:grid;grid-template-columns:minmax(0,1fr);gap:1.4rem}
@@ -74,3 +97,13 @@ body.ux-immersive .ux-help{display:none}
  .ell-cercle-mini .ell-cercle-sticker{writing-mode:horizontal-tb!important;transform:none!important;width:auto!important;height:auto!important}
  .ell-cercle-mini .ell-cercle-action{align-self:stretch;text-align:center;justify-content:center}
 }
+
+/* Livres réservés à un abonnement : boutons visibles mais verrouillés */
+.book-file-actions-locked .book-file-locked{position:relative;opacity:.92;background:repeating-linear-gradient(135deg,#fff7fb 0 10px,#f8eaf2 10px 20px)!important;border:2px dashed #c58aa9!important;color:#5f2c4b!important}
+.book-file-locked .locked-glyph{display:grid;place-items:center;width:2.4rem;height:2.4rem;border-radius:50%;background:#f1dbe7;font-size:1.2rem;flex:none}
+.book-file-locked small{color:#8b2f62!important;font-weight:800}
+.book-file-locked:hover{opacity:1;border-style:solid!important}
+.book-locked-explain{margin:.6rem 0 1rem;padding:.7rem .9rem;border-left:4px solid #c2185b;border-radius:0 12px 12px 0;background:#fff4f8;color:#4b2240;line-height:1.45}
+.book-locked-explain a{color:#8b2f62;font-weight:800}
+.card-locked{border-style:dashed!important}
+@media (min-width:701px){.ux-welcome-steps img{aspect-ratio:16/10}.ux-welcome-steps{max-width:960px;margin-left:auto;margin-right:auto}}
