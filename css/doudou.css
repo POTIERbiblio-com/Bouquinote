@@ -215,3 +215,32 @@ body.page-accueil .cover-lettering .edition-cover-actions{margin-top:6px!importa
 .page-accueil .bq-banner--home .bq-banner-text mark{background:#ffd6e7;color:inherit;padding:0 .15em}
 .page-accueil .bq-banner--home .btn{display:inline-flex;align-items:center;gap:6px}
 @media (max-width:700px){.page-accueil .bq-banner--home{padding-top:170px}.page-accueil .bq-banner--home .bq-banner-bg{height:210px}.page-accueil .bq-banner--home h1#cover-title{font-size:clamp(2.8rem,13.5vw,3.6rem)!important}}
+/* Téléphone : photos plein cadre derrière l'encadré + étapes à faire glisser */
+@media (max-width:700px){
+ .page-accueil .bq-banner--home{min-height:560px;padding:28px 14px;align-items:end}
+ .page-accueil .bq-banner--home .bq-banner-bg{height:100%;bottom:0}
+ .page-accueil .bq-banner--home .bq-banner-bg img{flex-basis:50%}
+ .page-accueil .bq-banner--home .bq-banner-bg img:nth-child(1){clip-path:polygon(0 0,100% 0,86% 100%,0 100%);margin-right:-8%;object-position:30% 55%}
+ .page-accueil .bq-banner--home .bq-banner-bg img:nth-child(2){clip-path:polygon(14% 0,100% 0,100% 100%,0 100%);object-position:70% 35%}
+ .page-accueil .bq-banner--home .bq-banner-card{background:#f6effbeb;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);padding:20px 16px;gap:10px}
+ .page-accueil .bq-banner--home .bq-banner-label{font-size:.66rem;letter-spacing:.06em}
+ .page-accueil .bq-banner--home .bq-banner-actions{flex-wrap:nowrap;gap:8px;width:100%}
+ .page-accueil .bq-banner--home .bq-banner-actions .btn{flex:1 1 0;justify-content:center;min-height:46px;padding-inline:10px!important;font-size:.9rem}
+ /* Comment ça marche : cartes à faire glisser */
+ .page-accueil .home-steps ol{display:grid!important;grid-auto-flow:column;grid-auto-columns:72%;grid-template-columns:none!important;gap:14px!important;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;margin:0 -16px!important;padding:6px 16px 16px!important;scrollbar-width:none}
+ .page-accueil .home-steps ol::-webkit-scrollbar{display:none}
+ .page-accueil .home-steps li{scroll-snap-align:start;margin:0!important}
+ .page-accueil .home-steps li a{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:0!important;height:100%;padding:0!important;overflow:hidden;border-radius:18px;background:#fff;box-shadow:0 8px 20px #5f2c4b17;text-decoration:none}
+ .page-accueil .home-steps li img{width:100%!important;height:auto!important;aspect-ratio:4/3;object-fit:cover;border-radius:0!important;margin:0!important}
+ .page-accueil .home-steps li span{display:grid!important;gap:4px;padding:14px 16px 16px!important;text-align:left}
+ .page-accueil .home-steps li b{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#7a3560;color:#fff;font-size:.9rem}
+ .page-accueil .home-steps-head::after{content:"Glisse pour voir les étapes →";display:block;margin-top:4px;color:#7b5a6d;font:700 .82rem Manrope,system-ui,sans-serif}
+}
+@media (max-width:700px){
+ .page-accueil .home-steps ol{margin:0!important;padding:6px 2px 16px!important;scroll-padding-left:2px}
+ .page-accueil .home-steps-head{display:block!important}
+ .page-accueil .home-steps-head h2{margin-bottom:0!important}
+ .page-accueil .bq-banner--home .bq-banner-actions{flex-direction:column;flex-wrap:nowrap}
+ .page-accueil .bq-banner--home .bq-banner-actions .btn{flex:none;width:100%;white-space:nowrap}
+ .page-accueil .home-steps li img,.page-accueil .home-steps li a{rotate:0deg!important;transform:none!important}
+}
