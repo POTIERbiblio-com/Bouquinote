@@ -26,3 +26,5 @@
  .bq-banner-card{padding:22px 18px}
 }
 .bq-banner-actions .btn{display:inline-flex;align-items:center;gap:6px}.bq-banner-actions .bq-ico{width:1em;height:1em}
+.bq-banner{overflow:visible;z-index:5}
+.bq-banner-bg{overflow:hidden;border-radius:inherit}

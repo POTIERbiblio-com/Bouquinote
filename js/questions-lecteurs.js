@@ -160,10 +160,35 @@ function questionCard(q,{showBook,onChange}={}){
 }
 function confirmInline(btn){if(btn.dataset.sure)return true;btn.dataset.sure='1';btn.textContent='Confirmer la suppression';setTimeout(()=>{delete btn.dataset.sure;btn.textContent='Supprimer';},4000);return false;}
 
+
+// ---------- Sujets de FAQ : livre, auteur, genre, rayon ----------
+const G=()=>{try{return typeof GENRES!=='undefined'?GENRES:{};}catch{return {};}};
+const genreLabel=g=>G()[g]?.[0]||g;
+const rayonLabel=(g,s)=>G()[g]?.[1]?.[s]||'';
+const KIND={livre:'FAQ du livre',auteur:'FAQ de l’auteur',genre:'FAQ du genre',rayon:'FAQ du rayon'};
+function subjectFromId(id,books){
+ if(id.startsWith('auteur:')){const name=id.slice(7);const list=books.filter(b=>norm(b.author)===norm(name));return {kind:'auteur',id:'auteur:'+(list[0]?.author||name),title:list[0]?.author||name,books:list};}
+ if(id.startsWith('genre:')){const g=id.slice(6);if(!G()[g])return null;return {kind:'genre',id,title:genreLabel(g),genre:g,books:books.filter(b=>b.genre===g)};}
+ if(id.startsWith('rayon:')){const [g,s]=id.slice(6).split(':');const label=rayonLabel(g,s);if(!label)return null;return {kind:'rayon',id,title:label,parent:genreLabel(g),genre:g,sub:s,books:books.filter(b=>b.genre===g&&String(b.sub)===String(s))};}
+ const b=books.find(x=>x.id===id||x.id==='notices-'+id||'notices-'+x.id===id);
+ return b?{kind:'livre',...b,books:[b]}:null;
+}
+const backLink=s=>s.kind==='livre'?['Retour à la fiche','livre.html?id='+encodeURIComponent(s.id)]:s.kind==='genre'?['Voir le genre',s.genre+'.html']:s.kind==='rayon'?['Voir le rayon','livres-'+s.genre+'-'+s.sub+'.html']:['Ses livres','mes-livres.html?q='+encodeURIComponent(s.title)];
+
 // Pistes de discussion : pour que la FAQ ne soit jamais vide (cours, club de lecture)
 const PRATIQUE=new Set(['savoirs','vie-et-societe','creativite','spiritualites']);
-function prompts(book){
- if(PRATIQUE.has(book.genre))return [
+function prompts(s){
+ if(s.kind==='auteur')return [
+  ['conseils','Par quel livre de cet auteur conseillerais-tu de commencer ?'],
+  ['idees','Quel thème revient dans toute son œuvre ?'],
+  ['style','Comment décrirais-tu son style en quelques mots ?'],
+  ['contexte','Que faut-il savoir sur sa vie pour mieux comprendre ses livres ?']];
+ if(s.kind==='genre'||s.kind==='rayon')return [
+  ['conseils','Quel livre de ce '+(s.kind==='genre'?'genre':'rayon')+' conseillerais-tu pour débuter ?'],
+  ['conseils','Un livre méconnu de ce '+(s.kind==='genre'?'genre':'rayon')+' à recommander ?'],
+  ['idees','Qu’est-ce qui fait un bon livre dans ce '+(s.kind==='genre'?'genre':'rayon')+', selon toi ?'],
+  ['style','Quel auteur t’a fait aimer ce '+(s.kind==='genre'?'genre':'rayon')+' ?']];
+ if(PRATIQUE.has(s.genre))return [
   ['pratique','Quel conseil du livre as-tu appliqué en premier, et qu’est-ce que ça a changé ?'],
   ['idees','Quelle idée du livre t’a fait changer d’avis ?'],
   ['pratique','Qu’est-ce qui a vraiment marché pour toi, et qu’est-ce qui n’a pas marché ?'],
@@ -175,9 +200,55 @@ function prompts(book){
   ['style','Quel passage ou quelle phrase t’a le plus touché·e ?']];
 }
 
+// ---------- Recherche : livres, auteurs, genres, rayons ----------
+export function faqSearch(books,{placeholder='Un livre, un auteur, un genre…'}={}){
+ const wrap=el('form','bq-ac');wrap.setAttribute('role','search');
+ const input=el('input','bq-search');input.type='search';input.placeholder=placeholder;input.autocomplete='off';
+ input.setAttribute('aria-label','Chercher une FAQ : livre, auteur, genre ou rayon');input.setAttribute('role','combobox');input.setAttribute('aria-expanded','false');input.setAttribute('aria-controls','bq-ac-list');
+ const go=el('button','btn','Ouvrir la FAQ');
+ const list=el('div','bq-ac-list');list.id='bq-ac-list';list.setAttribute('role','listbox');list.hidden=true;
+ const msg=el('p','bq-q-muted');msg.setAttribute('role','status');
+ wrap.append(input,go,list,msg);
+ // index
+ const authors=new Map();for(const b of books){if(!b.author)continue;const k=norm(b.author);const a=authors.get(k)||{name:b.author,n:0};a.n++;authors.set(k,a);}
+ const entries=[];
+ for(const b of books)entries.push({type:'Livre',label:b.title,hint:b.author,cover:b.cover,id:b.id,key:norm(b.title+' '+b.author)});
+ for(const a of authors.values())entries.push({type:'Auteur',label:a.name,hint:a.n+' livre'+(a.n>1?'s':''),id:'auteur:'+a.name,key:norm(a.name)});
+ for(const [g,[label,subs]] of Object.entries(G())){if(g==='a-classer')continue;entries.push({type:'Genre',label,hint:'Genre',id:'genre:'+g,key:norm(label)});
+  (subs||[]).forEach((s,i)=>entries.push({type:'Rayon',label:s,hint:label,id:'rayon:'+g+':'+i,key:norm(s+' '+label)}));}
+ let shown=[],cur=-1;
+ const score=(e,q)=>{const ws=q.split(/\s+/).filter(Boolean);if(!ws.every(w=>e.key.includes(w)))return 0;return (norm(e.label).startsWith(q)?3:1)+(e.type==='Livre'?0:.5);};
+ const render=()=>{
+  const q=norm(input.value.trim());list.replaceChildren();cur=-1;
+  if(q.length<2){list.hidden=true;input.setAttribute('aria-expanded','false');shown=[];return;}
+  const groups={Livre:5,Auteur:3,Genre:3,Rayon:4};
+  shown=[];
+  for(const t of Object.keys(groups)){
+   const r=entries.filter(e=>e.type===t).map(e=>[score(e,q),e]).filter(x=>x[0]).sort((a,b)=>b[0]-a[0]).slice(0,groups[t]).map(x=>x[1]);
+   if(!r.length)continue;
+   list.append(el('p','bq-ac-group',{Livre:'Livres',Auteur:'Auteurs',Genre:'Genres',Rayon:'Rayons'}[t]));
+   for(const e of r){
+    const o=el('a','bq-ac-item');o.href=faqHref(e.id);o.setAttribute('role','option');o.id='bq-ac-'+shown.length;
+    if(e.cover){const i=el('img');i.src=e.cover;i.alt='';i.loading='lazy';o.append(i);}else o.append(el('span','bq-ac-ico',{Auteur:'✎',Genre:'◆',Rayon:'▤'}[e.type]||'?'));
+    const t2=el('span','bq-ac-t');t2.append(el('strong','',e.label),el('small','',e.hint||''));o.append(t2);
+    list.append(o);shown.push(o);
+   }
+  }
+  if(!shown.length)list.append(el('p','bq-ac-empty','Aucun résultat. Essaie un autre mot.'));
+  list.hidden=false;input.setAttribute('aria-expanded','true');
+ };
+ const move=d=>{if(!shown.length)return;cur=(cur+d+shown.length)%shown.length;shown.forEach((o,i)=>o.classList.toggle('is-on',i===cur));input.setAttribute('aria-activedescendant',shown[cur].id);shown[cur].scrollIntoView({block:'nearest'});};
+ input.oninput=render;input.onfocus=render;
+ input.onkeydown=e=>{if(e.key==='ArrowDown'){e.preventDefault();move(1);}else if(e.key==='ArrowUp'){e.preventDefault();move(-1);}else if(e.key==='Escape'){list.hidden=true;}};
+ document.addEventListener('click',e=>{if(!wrap.contains(e.target))list.hidden=true;});
+ wrap.onsubmit=e=>{e.preventDefault();render();const t=shown[Math.max(cur,0)];if(t)location.href=t.href;else msg.textContent='Aucun résultat. Essaie un autre mot du titre, l’auteur ou le genre.';};
+ return wrap;
+}
+
 function askForm(book,getItems,onDone){
  const form=el('form','bq-ask');form.id='poser';
- form.append(el('h2','bq-ask-title','4 · Pose ta question'),el('p','bq-q-muted','À propos de « '+book.title+' ». Une question claire = de meilleures réponses.'));
+ const ht=el('h2','bq-block-title');ht.append(el('span','bq-block-n',''),el('span','','Pose ta question'));
+ form.append(ht,el('p','bq-block-sub','À propos de « '+book.title+' ». Une question claire = de meilleures réponses.'));
  const themeLabel=el('label','', 'Thème');
  const sel=el('select');sel.required=true;
  sel.append(new Option('Choisis un thème',''));
@@ -211,11 +282,12 @@ function askForm(book,getItems,onDone){
  return form;
 }
 
+
 function chips(onChange){
  const box=el('div','bq-chips');box.setAttribute('role','group');box.setAttribute('aria-label','Filtrer par thème');
  let theme='';
  const mk=(k,label)=>{const b=el('button','bq-chip'+(k===''?' is-on':''),label);b.type='button';b.onclick=()=>{theme=k;for(const c of box.children)c.classList.toggle('is-on',c===b);onChange();};return b;};
- box.append(mk('','Tous les thèmes'));
+ box.append(mk('','Tous'));
  for(const [k,v] of Object.entries(THEMES))box.append(mk(k,v));
  return {box,get theme(){return theme;}};
 }
@@ -227,72 +299,89 @@ function tabs(defs,onChange){
 }
 const byTop=(a,b)=>(b.likeCount||0)-(a.likeCount||0)||(b.createdAt?.seconds||0)-(a.createdAt?.seconds||0);
 const byRecent=(a,b)=>(b.createdAt?.seconds||9e9)-(a.createdAt?.seconds||9e9);
-function section(cls,title,sub){const s=el('section','bq-block '+cls);const h=el('h2','bq-block-title',title);s.append(h);if(sub)s.append(el('p','bq-block-sub',sub));return s;}
-function sticker(name,cls){const i=el('img','bq-sticker '+cls);i.src='images/stickers-bq/'+name+'.webp';i.alt='';i.setAttribute('aria-hidden','true');i.loading='lazy';return i;}
+function section(cls,title,sub){const s=el('section','bq-block '+cls);const h=el('h2','bq-block-title');h.append(el('span','bq-block-n',''),el('span','',title));s.append(h);if(sub)s.append(el('p','bq-block-sub',sub));return s;}
+function emptyCard(text,cta){const d=el('div','bq-empty');d.append(el('p','',text));if(cta)d.append(cta);return d;}
+function filterRow(label,node){const r=el('div','bq-filter-row');r.append(el('span','bq-filter-l',label),node);return r;}
+const bookCard=b=>{const a=el('a','bq-book-card');a.href=faqHref(b.id);if(b.cover){const i=el('img');i.src=b.cover;i.alt='';i.loading='lazy';a.append(i);}a.append(el('strong','',b.title),el('span','','FAQ du livre →'));return a;};
 
-// ---------- Page FAQ d'un livre ----------
-export function mountFaq(host,book){
+// ---------- Page FAQ (livre, auteur, genre ou rayon) ----------
+export function mountFaq(host,s,allBooks){
  host.replaceChildren();
- document.title='FAQ · '+book.title+' · Bouquinote';
- // Bandeau : illustrations en fond, encadré au centre
+ document.title=KIND[s.kind]+' · '+s.title+' · Bouquinote';
+ const crumb=document.querySelector('.crumb [aria-current]');if(crumb)crumb.textContent=KIND[s.kind];
+ // Bandeau
  const hero=el('header','bq-banner bq-banner--2 bq-banner--bleu bq-faq-banner');
  const bg=el('div','bq-banner-bg');bg.setAttribute('aria-hidden','true');
  for(const n of ['bn-telephone-rose','bn-conversation']){const i=el('img');i.src='images/stickers-bq/'+n+'.webp';i.alt='';bg.append(i);}
  const card=el('div','bq-banner-card');
  const head=el('div','bq-faq-headline');
- if(book.cover){const img=el('img','bq-faq-mini');img.src=book.cover;img.alt='';head.append(img);}
+ const covers=(s.books||[]).filter(b=>b.cover).slice(0,s.kind==='livre'?1:3);
+ if(covers.length){const fan=el('div','bq-faq-fan'+(covers.length>1?' is-many':''));for(const b of covers){const img=el('img','bq-faq-mini');img.src=b.cover;img.alt='';fan.append(img);}head.append(fan);}
  const tt=el('div','bq-faq-tt');
- const kick=el('p','bq-banner-label','FAQ du livre');
- const h1=el('h1','bq-faq-title',book.title);
- const by=el('p','bq-faq-author',book.author||'');
- tt.append(kick,h1,by);head.append(tt);
+ tt.append(el('p','bq-banner-label',KIND[s.kind]),el('h1','bq-faq-title',s.title));
+ const subline=s.kind==='livre'?s.author:s.kind==='rayon'?'Rayon du genre '+s.parent:(s.books?.length||0)+' livre'+((s.books?.length||0)>1?'s':'')+' sur Bouquinote';
+ if(subline)tt.append(el('p','bq-faq-author',subline));
+ head.append(tt);
  const stats=el('p','bq-faq-stats','Chargement des questions…');
  const go=el('div','bq-banner-actions');
  const ask=el('a','btn','Poser une question');ask.href='#poser';
- const back=el('a','btn secondary','Retour à la fiche');back.href='livre.html?id='+encodeURIComponent(book.id);
+ const [bl,bh]=backLink(s);const back=el('a','btn secondary',bl);back.href=bh;
  go.append(ask,back);
  card.append(head,stats,go);hero.append(bg,card);
- // Sommaire des sections
+ // Raccourcis vers les FAQ voisines
+ const near=el('div','bq-near');
+ const link=(label,id)=>{const a=el('a','bq-near-link',label);a.href=faqHref(id);return a;};
+ if(s.kind==='livre'){if(s.author)near.append(link('FAQ de l’auteur · '+s.author,'auteur:'+s.author));if(rayonLabel(s.genre,s.sub))near.append(link('FAQ du rayon · '+rayonLabel(s.genre,s.sub),'rayon:'+s.genre+':'+s.sub));}
+ if(s.kind==='rayon')near.append(link('FAQ du genre · '+s.parent,'genre:'+s.genre));
+ if(s.kind==='genre')(G()[s.genre]?.[1]||[]).forEach((r,i)=>near.append(link(r,'rayon:'+s.genre+':'+i)));
+ const other=el('a','bq-near-link is-alt','Chercher une autre FAQ');other.href='questions.html';near.append(other);
+ // Sections
  const nav=el('nav','bq-sections');nav.setAttribute('aria-label','Sections de la FAQ');
- const navItem=(id,num,label)=>{const a=el('a','');a.href='#'+id;a.append(el('span','bq-sec-n',num),document.createTextNode(label));a.onclick=e=>{e.preventDefault();document.getElementById(id)?.scrollIntoView({behavior:'smooth',block:'start'});};return a;};
- const navEss=navItem('faq-essentiel','1','L’essentiel');
- nav.append(navEss,navItem('faq-toutes','2','Toutes les questions'),navItem('faq-pistes','3','Pistes de discussion'),navItem('poser','4','Poser ta question'));
- // Blocs
- const essentiel=section('bq-essentiel','1 · L’essentiel','Les questions que les lecteurs se posent le plus, avec la réponse jugée la plus utile.');
- const essList=el('div','bq-faq-list');essentiel.append(essList);essentiel.hidden=true;
- const pistes=section('bq-pistes','3 · Pistes de discussion','Pour un exposé, un club de lecture ou juste pour aller plus loin. Clique pour lancer la discussion.');
- const pGrid=el('div','bq-pistes-grid');pistes.append(pGrid);
- const all=section('bq-all','2 · Toutes les questions','Classées par les lecteurs : les plus demandées en haut.');
- essentiel.id='faq-essentiel';pistes.id='faq-pistes';all.id='faq-toutes';
+ const essentiel=section('bq-essentiel','L’essentiel','Les questions que les lecteurs se posent le plus, avec la réponse jugée la plus utile.');
+ const essList=el('div','bq-faq-list');essentiel.append(essList);essentiel.hidden=true;essentiel.id='faq-essentiel';
+ const all=section('bq-all','Toutes les questions','Les plus demandées en haut. Vote « J’ai la même question » plutôt que de la reposer.');all.id='faq-toutes';
  const tb=tabs([['top','Les plus demandées'],['recent','Récentes'],['open','Sans réponse']],draw);
  const ch=chips(draw);
- const status=el('p','bq-q-muted');status.setAttribute('role','status');
+ const filters=el('div','bq-filters');filters.append(filterRow('Trier',tb.box),filterRow('Thème',ch.box));
+ const status=el('div','bq-status');status.setAttribute('role','status');
  const list=el('div','bq-q-list');
- all.append(tb.box,ch.box,status,list);
+ all.append(filters,status,list);
+ let related=null,relList=null;
+ if(s.kind!=='livre'){related=section('bq-related','Questions sur '+(s.kind==='auteur'?'ses livres':'les livres de ce '+s.kind),'Les discussions ouvertes sur chacun des livres.');related.id='faq-livres';relList=el('div','bq-hot-list');related.append(relList);related.hidden=true;}
+ const pistes=section('bq-pistes','Pistes de discussion','Pour un exposé, un club de lecture ou juste pour aller plus loin. Clique pour lancer la discussion.');pistes.id='faq-pistes';
+ const pGrid=el('div','bq-pistes-grid');pistes.append(pGrid);
+ let shelf=null;
+ if(s.kind!=='livre'&&s.books?.length){shelf=section('bq-shelf',s.kind==='auteur'?'Ses livres':'Les livres de ce '+s.kind,'Chaque livre a aussi sa propre FAQ.');shelf.id='faq-shelf';const g=el('div','bq-book-grid');for(const b of s.books.slice(0,18))g.append(bookCard(b));shelf.append(g);}
  let items=[];
- const form=askForm(book,()=>items,load);
- const formWrap=el('div','bq-ask-wrap');formWrap.append(form);
- host.append(hero,nav,essentiel,all,pistes,formWrap);
+ const form=askForm(s,()=>items,load);
+ const formWrap=el('section','bq-block bq-ask-block');formWrap.id='faq-poser';formWrap.append(form);
+ const blocks=[essentiel,all,related,pistes,formWrap,shelf].filter(Boolean);
+ const labels=new Map([[essentiel,'L’essentiel'],[all,'Toutes les questions'],[related,'Sur les livres'],[pistes,'Pistes'],[formWrap,'Poser ta question'],[shelf,s.kind==='auteur'?'Ses livres':'Les livres']]);
+ const navItems=new Map();
+ const renumber=()=>{let n=0;nav.replaceChildren();for(const b of blocks){if(b.hidden)continue;n++;const nEl=b.querySelector('.bq-block-n');if(nEl)nEl.textContent=n;else{const t=b.querySelector('.bq-ask-title');if(t)t.dataset.n=n;}
+   const a=el('a','');a.href='#'+b.id;a.append(el('span','bq-sec-n',String(n)),document.createTextNode(labels.get(b)));a.onclick=e=>{e.preventDefault();b.scrollIntoView({behavior:'smooth',block:'start'});};nav.append(a);}};
+ host.append(hero,near,nav,...blocks);
  ask.onclick=e=>{e.preventDefault();form.scrollIntoView({behavior:'smooth',block:'center'});};
+ renumber();
 
  function drawPistes(){
   pGrid.replaceChildren();
-  for(const [theme,text] of prompts(book)){
-   const card=el('article','bq-piste');
-   card.append(el('span','bq-theme',THEMES[theme]),el('p','bq-piste-text',text));
+  for(const [theme,text] of prompts(s)){
+   const c=el('article','bq-piste');
+   c.append(el('span','bq-theme',THEMES[theme]),el('p','bq-piste-text',text));
    const existing=items.find(q=>norm(q.text)===norm(text));
    const b=el('button','bq-piste-go',existing?'Voir la discussion →':'Lancer la discussion →');b.type='button';
-   b.onclick=()=>{if(existing){const c=document.getElementById('q-'+existing.id);c?.scrollIntoView({behavior:'smooth',block:'center'});c?.open?.();}else form.prefill(theme,text);};
-   card.append(b);pGrid.append(card);
+   b.onclick=()=>{if(existing){const c2=document.getElementById('q-'+existing.id);c2?.scrollIntoView({behavior:'smooth',block:'center'});c2?.open?.();}else form.prefill(theme,text);};
+   c.append(b);pGrid.append(c);
   }
  }
  async function drawEssentiel(){
   const top=[...items].filter(q=>q.answers>0&&!q.spoiler).sort(byTop).slice(0,5);
-  essentiel.hidden=!top.length;navEss.hidden=!top.length;essList.replaceChildren();
+  essentiel.hidden=!top.length;essList.replaceChildren();renumber();
   for(const q of top){
-   const d=el('details','bq-faq-item');const s=el('summary');
-   s.append(el('span','bq-faq-q',q.text),el('span','bq-faq-n',(q.likeCount||0)+' lecteur'+((q.likeCount||0)>1?'s':'')+' · '+q.answers+' réponse'+(q.answers>1?'s':'')));
-   d.append(s);const body=el('div','bq-faq-a');d.append(body);essList.append(d);
+   const d=el('details','bq-faq-item');const sm=el('summary');
+   sm.append(el('span','bq-faq-q',q.text),el('span','bq-faq-n',(q.likeCount||0)+' lecteur'+((q.likeCount||0)>1?'s':'')+' · '+q.answers+' réponse'+(q.answers>1?'s':'')));
+   d.append(sm);const body=el('div','bq-faq-a');d.append(body);essList.append(d);
    d.addEventListener('toggle',async()=>{if(!d.open||body.dataset.done)return;body.dataset.done=1;body.append(el('p','bq-q-muted','…'));const a=await bestAnswer(q.id);body.replaceChildren();
     if(a){body.append(el('p','bq-faq-a-text',a.text),el('p','bq-q-meta','Réponse de '+(a.authorName||'Membre Bouquinote')));}
     const more=el('a','bq-link','Voir toute la discussion');more.href='#q-'+q.id;more.onclick=e=>{e.preventDefault();const c=document.getElementById('q-'+q.id);c?.scrollIntoView({behavior:'smooth',block:'center'});c?.open?.();};body.append(more);});
@@ -300,26 +389,43 @@ export function mountFaq(host,book){
   essList.firstChild&&(essList.firstChild.open=true);
  }
  function draw(){
-  list.replaceChildren();
+  list.replaceChildren();status.replaceChildren();
   let shown=items.filter(q=>!ch.theme||q.theme===ch.theme);
   if(tb.value==='open')shown=shown.filter(q=>!q.answers);
   shown.sort(tb.value==='recent'?byRecent:byTop);
-  status.textContent=!items.length?'Aucune question pour l’instant. Lance une piste de discussion ou pose la première question !':!shown.length?(tb.value==='open'?'Toutes les questions ont au moins une réponse ✦':'Aucune question dans ce thème.'):'';
+  if(loadError){status.append(emptyCard(loadError));return;}
+  if(!items.length){const b=el('a','btn','Poser la première question');b.href='#poser';b.onclick=e=>{e.preventDefault();form.scrollIntoView({behavior:'smooth',block:'center'});};status.append(emptyCard('Aucune question pour l’instant. Lance une piste de discussion ou pose la première question !',b));}
+  else if(!shown.length)status.append(emptyCard(tb.value==='open'?'Toutes les questions ont au moins une réponse ✦':'Aucune question dans ce thème pour l’instant.'));
   for(const q of shown)list.append(questionCard(q,{onChange:load}));
  }
+ let loadError='';
  async function load(){
   try{
-   const snap=await getDocs(query(collection(db,'book_questions'),where('bookId','==',book.id),limit(200)));
-   items=snap.docs.map(d=>({id:d.id,...d.data()}));
+   const snap=await getDocs(query(collection(db,'book_questions'),where('bookId','==',s.id),limit(200)));
+   items=snap.docs.map(d=>({id:d.id,...d.data()}));loadError='';
    await Promise.all(items.map(async q=>{q.answers=await answerCount(q.id);}));
-   const nA=items.reduce((s,q)=>s+q.answers,0);
+   const nA=items.reduce((t,q)=>t+q.answers,0);
    stats.textContent=items.length?items.length+' question'+(items.length>1?'s':'')+' · '+nA+' réponse'+(nA>1?'s':''):'Pas encore de question : à toi de lancer la discussion.';
    draw();drawPistes();drawEssentiel();
    if(location.hash.startsWith('#q-')){const c=document.getElementById(location.hash.slice(1));if(c){c.scrollIntoView({block:'center'});c.open?.();}}
-  }catch(e){status.textContent=friendly(e);stats.textContent='';drawPistes();}
+  }catch(e){loadError=friendly(e);stats.textContent='';draw();drawPistes();}
+  if(related){
+   try{
+    const ids=new Set(s.books.map(b=>b.id));
+    const snap=await getDocs(query(collection(db,'book_questions'),orderBy('likeCount','desc'),limit(200)));
+    const rel=snap.docs.map(d=>({id:d.id,...d.data()})).filter(q=>ids.has(q.bookId)).slice(0,8);
+    relList.replaceChildren();for(const q of rel)relList.append(mini(q,'♥ '+(q.likeCount||0)+' ont la même question'));
+    related.hidden=!rel.length;renumber();
+   }catch{}
+  }
  }
- const sync=()=>draw();listeners.add(sync);
+ listeners.add(()=>draw());
  drawPistes();load();
+}
+function mini(q,label){
+ const a=el('a','bq-mini');a.href=faqHref(q.bookId,'#q-'+q.id);
+ a.append(el('span','bq-theme',THEMES[q.theme]||'Question'),el('strong','bq-mini-q',q.spoiler?'⚠ Question avec révélations':q.text),el('span','bq-mini-book',q.bookTitle||''),el('span','bq-mini-n',label));
+ return a;
 }
 
 // ---------- Aperçu + bouton sur la fiche livre ----------
@@ -327,21 +433,23 @@ export function mountTeaser(host,book){
  host.hidden=false;host.className='bq-teaser';host.replaceChildren();
  const href=faqHref(book.id);
  const txt=el('div','bq-teaser-text');
- const kick=el('p','bq-qh-label','FAQ du livre');
  const line=el('p','bq-teaser-line','Les questions des lecteurs sur ce livre, et les réponses les plus utiles.');
  const top=el('p','bq-teaser-top');
  const btn=el('a','btn','Ouvrir la FAQ du livre');btn.href=href;
- txt.append(kick,line,top,btn);
- host.append(sticker('megaphone','bq-st-teaser'),txt);
- // bouton dans les actions de la fiche
+ const more=el('p','bq-teaser-more');
+ if(book.author){const a=el('a','','FAQ de l’auteur');a.href=faqHref('auteur:'+book.author);more.append(a);}
+ if(rayonLabel(book.genre,book.sub)){const a=el('a','','FAQ du rayon '+rayonLabel(book.genre,book.sub));a.href=faqHref('rayon:'+book.genre+':'+book.sub);more.append(a);}
+ txt.append(el('p','bq-banner-label','FAQ du livre'),line,top,btn,more);
+ const img=el('img','bq-teaser-art');img.src='images/stickers-bq/bn-confidences-roses.webp';img.alt='';img.setAttribute('aria-hidden','true');img.loading='lazy';
+ host.append(img,txt);
  const addAction=()=>{
   if(document.querySelector('.bq-faq-action'))return true;
   const zone=document.querySelector('#book-detail .book-file-actions')||document.querySelector('#book-detail .album-heading');
   if(!zone)return false;
   const a=el('a','book-file-action bq-faq-action');a.href=href;
   const g=el('span','bq-faq-glyph','?');g.setAttribute('aria-hidden','true');
-  const t=el('span');const strong=el('strong','','FAQ du livre');const small=el('small','','Questions des lecteurs');t.append(strong,small);a.append(g,t);
-  zone.append(a);a.small=small;return true;
+  const t=el('span');t.append(el('strong','','FAQ du livre'),el('small','','Questions des lecteurs'));a.append(g,t);
+  zone.append(a);return true;
  };
  let tries=0;const tick=()=>{if(!addAction()&&tries++<40)setTimeout(tick,250);};tick();
  getDocs(query(collection(db,'book_questions'),where('bookId','==',book.id),limit(200))).then(snap=>{
@@ -349,7 +457,7 @@ export function mountTeaser(host,book){
   const n=items.length;
   line.textContent=n?n+' question'+(n>1?'s':'')+' de lecteurs sur ce livre.':'Pas encore de question sur ce livre : pose la première !';
   const best=items.find(q=>!q.spoiler);
-  if(best){top.replaceChildren(el('span','bq-teaser-label','La plus demandée'),document.createTextNode(' « '+best.text+' »'));}
+  if(best)top.replaceChildren(el('span','bq-teaser-label','La plus demandée'),document.createTextNode(' « '+best.text+' »'));
   const sm=document.querySelector('.bq-faq-action small');if(sm)sm.textContent=n?n+' question'+(n>1?'s':''):'Pose la première question';
  }).catch(()=>{});
 }
@@ -358,51 +466,38 @@ export function mountTeaser(host,book){
 export function mountHub(host,books){
  host.replaceChildren();host.classList.add('bq-hub');
  const byId=new Map(books.map(b=>[b.id,b]));
- // 1. Trouver la FAQ d'un livre
- const find=section('bq-find','Trouve la FAQ d’un livre');
- const f=el('form','bq-find-form');
- const input=el('input','bq-search');input.type='search';input.setAttribute('list','bq-books');input.placeholder='Titre du livre ou auteur';input.setAttribute('aria-label','Titre du livre');
- const dl=el('datalist');dl.id='bq-books';for(const b of books)dl.append(new Option(b.title+(b.author?' — '+b.author:'')));
- const go=el('button','btn','Ouvrir la FAQ');
- const msg=el('p','bq-q-muted');msg.setAttribute('role','status');
- f.append(input,dl,go);find.append(f,msg);
- f.onsubmit=e=>{e.preventDefault();const v=norm(input.value.split(' — ')[0].trim());if(!v)return;
-  const b=books.find(x=>norm(x.title)===v)||books.find(x=>norm(x.title).includes(v)||norm(x.author).includes(v));
-  if(b)location.href=faqHref(b.id);else msg.textContent='Aucun livre trouvé. Essaie un autre mot du titre.';};
- // 2. Questions du moment
+ const slot=document.getElementById('bq-hero-find');
+ const search=faqSearch(books);
+ if(slot)slot.append(search);
+ // Par genre
+ const byGenre=section('bq-bygenre','FAQ par genre','Les questions générales sur un genre ou un rayon : par où commencer, quoi lire ensuite…');
+ const gl=el('div','bq-genre-links');
+ for(const [g,[label]] of Object.entries(G())){if(g==='a-classer')continue;const a=el('a','bq-genre-link',label);a.href=faqHref('genre:'+g);gl.append(a);}
+ byGenre.append(gl);
  const hot=section('bq-hot','Les questions du moment','Celles que le plus de lecteurs se posent.');
- const hotList=el('div','bq-hot-list');hot.append(hotList);
- // 3. Livres les plus discutés
+ const hotList=el('div','bq-hot-list');const status=el('div','bq-status');status.setAttribute('role','status');hot.append(status,hotList);
  const books3=section('bq-books3','Les livres dont on parle');
  const bGrid=el('div','bq-book-grid');books3.append(bGrid);books3.hidden=true;
- // 4. Sans réponse
  const open=section('bq-open','Sans réponse : aide un lecteur','Tu as lu le livre ? Ta réponse peut débloquer quelqu’un.');
  const openList=el('div','bq-hot-list');open.append(openList);open.hidden=true;
- const status=el('p','bq-q-muted');status.setAttribute('role','status');hot.append(status);
- const slot=document.getElementById('bq-hero-find');
- if(slot){slot.append(f,msg);host.append(hot,books3,open);}else host.append(find,hot,books3,open);
- const mini=(q,label)=>{
-  const a=el('a','bq-mini');a.href=faqHref(q.bookId,'#q-'+q.id);
-  a.append(el('span','bq-theme',THEMES[q.theme]||'Question'),el('strong','bq-mini-q',q.spoiler?'⚠ Question avec révélations':q.text),el('span','bq-mini-book',q.bookTitle||''),el('span','bq-mini-n',label));
-  return a;
- };
+ const blocks=[hot,open,books3,byGenre];
+ if(!slot){const f=section('bq-find','Trouve une FAQ');f.append(search);blocks.unshift(f);}
+ host.append(...blocks);
+ const renumber=()=>{let n=0;for(const b of blocks){if(b.hidden)continue;n++;const e=b.querySelector('.bq-block-n');if(e)e.textContent=n;}};renumber();
  getDocs(query(collection(db,'book_questions'),orderBy('likeCount','desc'),limit(200))).then(async snap=>{
   const items=snap.docs.map(d=>({id:d.id,...d.data()}));
-  if(!items.length){status.textContent='Aucune question pour l’instant. Ouvre la FAQ d’un livre et pose la première !';return;}
+  if(!items.length){status.append(emptyCard('Aucune question pour l’instant. Cherche un livre, un auteur ou un genre et pose la première !'));return;}
   for(const q of items.slice(0,8))hotList.append(mini(q,'♥ '+(q.likeCount||0)+' ont la même question'));
   const counts=new Map();for(const q of items)counts.set(q.bookId,(counts.get(q.bookId)||0)+1);
-  const top=[...counts].sort((a,b)=>b[1]-a[1]).slice(0,6);
-  for(const [id,n] of top){const b=byId.get(id);const title=b?.title||items.find(q=>q.bookId===id)?.bookTitle||'Livre';
-   const a=el('a','bq-book-card');a.href=faqHref(id);
-   if(b?.cover){const i=el('img');i.src=b.cover;i.alt='';i.loading='lazy';a.append(i);}
-   a.append(el('strong','',title),el('span','',n+' question'+(n>1?'s':'')));bGrid.append(a);}
+  const top=[...counts].filter(([id])=>byId.has(id)).sort((a,b)=>b[1]-a[1]).slice(0,6);
+  for(const [id,n] of top){const b=byId.get(id);const c=bookCard(b);c.lastChild.textContent=n+' question'+(n>1?'s':'');bGrid.append(c);}
   books3.hidden=!top.length;
   const recent=[...items].sort(byRecent).slice(0,40);
   await Promise.all(recent.map(async q=>{q.answers=await answerCount(q.id);}));
   const unanswered=recent.filter(q=>!q.answers).slice(0,6);
   for(const q of unanswered)openList.append(mini(q,'Répondre →'));
-  open.hidden=!unanswered.length;
- }).catch(e=>{status.textContent=friendly(e);});
+  open.hidden=!unanswered.length;renumber();
+ }).catch(e=>{status.append(emptyCard(friendly(e)));});
 }
 
 // ---------- Démarrage automatique ----------
@@ -414,26 +509,26 @@ function waitBooks(){
   tick();
  });
 }
-const findBook=(books,id)=>books.find(x=>x.id===id||x.id==='notices-'+id||'notices-'+x.id===id);
-const pick=b=>({id:b.id,title:b.title,author:b.author||'',cover:b.cover||'',genre:b.genre||''});
+const pick=b=>({id:b.id,title:b.title,author:b.author||'',cover:b.cover||'',genre:b.genre||'',sub:b.sub});
+const visible=books=>books.filter(b=>!b.quentinOnly).map(pick);
 const bookHost=document.getElementById('questions-livre');
 if(bookHost){
  const id=new URLSearchParams(location.search).get('id');
  if(id)waitBooks().then(books=>{
-  const b=findBook(books,id);
-  const title=b?.title||document.querySelector('#book-detail h1')?.textContent?.trim();
-  if(title)mountTeaser(bookHost,b?pick(b):{id,title});
+  const s=subjectFromId(id,books.map(pick));
+  const title=s?.title||document.querySelector('#book-detail h1')?.textContent?.trim();
+  if(title)mountTeaser(bookHost,s||{id,title});
  });
 }
 const faqHost=document.getElementById('faq-livre');
 if(faqHost){
  const id=new URLSearchParams(location.search).get('id');
- if(!id){faqHost.replaceChildren(el('p','bq-q-muted','Choisis un livre depuis la page Questions.'));}
+ if(!id){faqHost.replaceChildren(el('p','bq-q-muted','Choisis un livre, un auteur ou un genre depuis la page Questions.'));}
  else waitBooks().then(books=>{
-  const b=findBook(books,id);
-  if(b)mountFaq(faqHost,pick(b));
-  else faqHost.replaceChildren(el('p','bq-q-muted','Ce livre est introuvable. '),Object.assign(el('a','btn','Voir toutes les questions'),{href:'questions.html'}));
+  const s=subjectFromId(id,visible(books));
+  if(s)mountFaq(faqHost,s,books);
+  else faqHost.replaceChildren(emptyCard('Cette FAQ est introuvable.',Object.assign(el('a','btn','Voir toutes les questions'),{href:'questions.html'})));
  });
 }
 const hubHost=document.getElementById('questions-hub');
-if(hubHost)waitBooks().then(books=>mountHub(hubHost,books.filter(b=>!b.quentinOnly).map(pick)));
+if(hubHost)waitBooks().then(books=>mountHub(hubHost,visible(books)));
