@@ -105,3 +105,6 @@
  const start=()=>{scan();new MutationObserver(()=>{if(!queued){queued=true;requestAnimationFrame(scan);}}).observe(document.body,{childList:true,subtree:true});};
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
 })();
+
+// Accueil : diaporama dans l'écran de la télé
+(()=>{const box=document.querySelector('.bq-slides');if(!box)return;const imgs=[...box.querySelectorAll('img')];if(imgs.length<2||matchMedia('(prefers-reduced-motion: reduce)').matches)return;let i=0;box.classList.add('is-running');imgs[0].classList.add('is-on');setInterval(()=>{imgs[i].classList.remove('is-on');i=(i+1)%imgs.length;imgs[i].classList.add('is-on');},4000);})();

@@ -70,3 +70,4 @@
 
 .page-genres .catalogue-drawer{padding-top:clamp(14px,3vw,28px)!important}
 .page-genres .bq-banner{margin-top:0}
+.page-genres .catalogue-drawer{background:none!important;box-shadow:none!important;padding:0!important}

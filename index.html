@@ -10,7 +10,7 @@
 
 <link rel="icon" type="image/png" sizes="48x48" href="images/favicon-48.png"><link rel="icon" type="image/png" sizes="192x192" href="images/raccourci-192.png?v=livre-20261120"><link rel="apple-touch-icon" sizes="180x180" href="images/raccourci-apple.png?v=livre-20261120">
 <meta property="og:site_name" content="Bouquinote">
-<link rel="stylesheet" href="css/ux.css?v=12"><link rel="stylesheet" href="css/doudou.css?v=12">
+<link rel="stylesheet" href="css/ux.css?v=12"><link rel="stylesheet" href="css/doudou.css?v=13">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Bouquinote","alternateName":"Entre les lignes","url":"https://potierbiblio-com.github.io/Bouquinote/"}</script>
 </head>
 <body class="page-accueil atelier-page">
@@ -28,29 +28,20 @@
 </div>
 </div>
 <div class="site-main" role="main" id="contenu">
-<section class="cover-affiche" aria-labelledby="cover-title">
-  <figure class="cover-montage" aria-hidden="true">
-    <img class="cover-room" src="images/collage/salon-rose.jpg" alt="" fetchpriority="high">
-    <img class="cover-landscape" src="images/atelier/livre-paysage.jpg" alt="" fetchpriority="high">
-    <img class="cover-garden" src="images/atelier/porte-du-jardin.jpg" alt="" loading="lazy" decoding="async">
-    <img class="cover-books" src="images/collage/etagere-etoilee.jpg" alt="" loading="lazy" decoding="async">
-    <img class="cover-reader" src="images/collage/lectrice.png" alt="" loading="lazy" decoding="async">
-    <img class="cover-flower" src="images/stickers-bq/pile.webp" alt="" loading="lazy" decoding="async">
-    <img class="cover-deco cover-deco-coeur" src="images/stickers-bq/livre.webp" alt="" decoding="async">
-    <img class="cover-deco cover-deco-etoile" src="images/stickers-bq/megaphone.webp" alt="" decoding="async">
-    <img class="cover-deco cover-deco-livre" src="images/stickers-bq/tele.webp" alt="" decoding="async">
-    <img class="cover-deco cover-deco-lune" src="images/stickers-bq/telephone.webp" alt="" decoding="async">
-    <img class="cover-deco cover-deco-crayon" src="images/stickers-bq/clap.webp" alt="" decoding="async">
-    <img class="cover-deco cover-deco-lunettes" src="images/stickers-bq/micro.webp" alt="" decoding="async">
-    <img class="cover-deco cover-deco-bonbon" src="images/collage/livres-bonbon.png" alt="" decoding="async">
-    <span class="cover-spark cover-spark-high">✦</span>
-    <span class="cover-spark cover-spark-low">✧</span>
-  </figure>
-  <div class="cover-lettering">
-    <p class="cover-byline">Bibliothèque numérique &amp; carnet de lecture</p>
-    <h1 id="cover-title"><span class="bq-cut-a">Bouqui</span><span class="bq-cut-b">note</span></h1>
-    <p class="cover-promise">Trouve un livre, lis-le ici, <mark>surligne</mark> et <span class="bq-wave">garde tes notes</span>.</p>
-    <div class="edition-cover-actions">
+<section class="bq-home" aria-labelledby="cover-title">
+  <div class="bq-home-head">
+    <p class="bq-banner-label">Bibliothèque numérique &amp; carnet de lecture</p>
+    <h1 id="cover-title">Bouqui<em>note</em></h1>
+  </div>
+  <div class="tele-scene bq-home-tele" aria-hidden="true">
+    <div class="tele-cadre">
+      <img class="tele-boitier" src="images/carnet-video/tele-rose.png" alt="" fetchpriority="high">
+      <div class="tele-ecran bq-slides"><img src="images/stickers-bq/tv-2.webp" alt="" fetchpriority="high" decoding="async"><img src="images/stickers-bq/tv-3.webp" alt="" loading="lazy" decoding="async"><img src="images/stickers-bq/tv-4.webp" alt="" loading="lazy" decoding="async"><img src="images/stickers-bq/tv-5.webp" alt="" loading="lazy" decoding="async"></div>
+    </div>
+  </div>
+  <div class="bq-home-prog">
+    <p class="bq-home-promise">Trouve un livre, lis-le ici, <mark>surligne</mark> et garde tes notes.</p>
+    <div class="bq-home-actions">
       <a class="edition-button" href="mes-livres.html"><svg class="bq-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/></svg> Chercher un livre</a>
       <a class="edition-text-link bq-soft-btn" href="genres.html"><svg class="bq-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h4v16H4zM10 4h4v16h-4z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="m16.2 5.2 3.6-1 3.2 14.6-3.6 1z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg> Parcourir les genres</a>
     </div>
@@ -172,6 +163,6 @@ shareLibrary?.addEventListener('click',async()=>{
 });
 </script>
 <script src="js/quentin-nav.js?v=1" type="module"></script>
-<script src="js/ux.js?v=6" defer></script>
+<script src="js/ux.js?v=7" defer></script>
 </body>
 </html>
