@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=DynaPuff:wght@500;600;700&display=swap');
+/* Bouquinote : en-tête aéré, boutons « doudou » arrondis et animations ludiques.
+   Feuille chargée en dernier sur toutes les pages. */
+:root{--bq-prune:#7a3560;--bq-prune-fonce:#5f2c4b;--bq-rose:#ffd6e7;--bq-rose-vif:#e0478a;--bq-creme:#fff8fb}
+
+/* ---------- En-tête ---------- */
+body .site-header{position:sticky;top:0;z-index:60;display:flex;align-items:center;justify-content:space-between;gap:12px 28px;margin:0!important;padding:14px clamp(16px,4vw,44px)!important;background:linear-gradient(180deg,#86406b,var(--bq-prune))!important;border:0!important;border-radius:0 0 28px 28px!important;box-shadow:0 10px 28px #5f2c4b33!important;flex-wrap:nowrap}
+body .site-header::before,body .site-header::after{display:none!important}
+body .site-header .brand{flex:none;display:inline-flex;align-items:center;gap:10px;margin:0!important;padding:0!important;font:700 clamp(1.55rem,2.6vw,2.05rem)/1 'DynaPuff',system-ui,sans-serif!important;letter-spacing:-.02em!important;color:#fff!important;text-decoration:none!important;transform:none!important}
+body .site-header .brand::before{content:"";flex:none;width:1.25em;height:1.25em;border-radius:30%;background:url(../images/raccourci-192.png) center/cover;box-shadow:0 3px 8px #0003;transition:rotate .35s cubic-bezier(.3,1.6,.5,1)}
+body .site-header .brand:hover::before{rotate:-12deg}
+body .site-header .site-nav{display:flex!important;align-items:center;gap:8px!important;flex-wrap:wrap;justify-content:flex-end;margin:0!important;padding:0!important;border:0!important;background:none!important}
+body .site-header .site-nav a{position:relative;display:inline-flex;align-items:center;gap:6px;min-height:42px;padding:9px 16px!important;border-radius:999px!important;background:#ffffff17!important;color:#fff!important;font:700 .95rem/1.1 Manrope,system-ui,sans-serif!important;letter-spacing:0!important;text-transform:none!important;text-decoration:none!important;white-space:nowrap;transition:background .2s,transform .25s cubic-bezier(.3,1.6,.5,1),box-shadow .2s}
+body .site-header .site-nav a::before,body .site-header .site-nav a::after{display:none!important}
+body .site-header .site-nav a:hover,body .site-header .site-nav a:focus-visible{background:#ffffff30!important;transform:translateY(-2px)}
+body .site-header .site-nav a.active,body .site-header .site-nav a[aria-current=page]{background:#fff!important;color:var(--bq-prune)!important;box-shadow:0 4px 0 #f0b9d1}
+body .site-header .site-nav a.nav-search{background:var(--bq-rose)!important;color:var(--bq-prune-fonce)!important;box-shadow:0 4px 0 #e39cbc,0 6px 14px #0002}
+body .site-header .site-nav a.nav-search::before{display:inline-block!important;content:"🔍";position:static!important;inset:auto!important;width:auto!important;height:auto!important;background:none!important;opacity:1!important;transform:none!important;font-size:.95em;line-height:1;margin-right:2px}
+body .site-header .site-nav a.nav-search:hover{transform:translateY(-2px) rotate(-1.5deg)}
+@media (max-width:900px){
+ body .site-header{flex-direction:column;align-items:stretch;gap:12px;padding:14px 0 14px!important;position:relative;border-radius:0 0 24px 24px!important}
+ body .site-header .brand{align-self:center}
+ body .site-header .site-nav{flex-wrap:nowrap!important;justify-content:flex-start;overflow-x:auto;scroll-snap-type:x proximity;padding:2px 16px 8px!important;scrollbar-width:none;mask-image:linear-gradient(90deg,transparent 0,#000 14px,#000 calc(100% - 24px),transparent)}
+ body .site-header .site-nav::-webkit-scrollbar{display:none}
+ body .site-header .site-nav a{flex:none;scroll-snap-align:start;min-height:40px;padding:8px 14px!important;font-size:.92rem!important}
+}
+
+/* ---------- Boutons « doudou » ---------- */
+.btn,a.btn,button.btn,.edition-button,.tg-start,.book-file-action,.ell-cercle-action,.ux-retry,.home-row-more,.card a.btn,.card button{border-radius:999px!important}
+.btn:not(.secondary),a.btn:not(.secondary),.edition-button,.ell-cercle-action{box-shadow:inset 0 -4px 0 #00000026,inset 0 2px 0 #ffffff33,0 8px 18px #5f2c4b33!important;padding-inline:1.35em!important}
+.edition-button{background:var(--bq-prune)!important;color:#fff!important;border:0!important;min-height:48px;display:inline-flex!important;align-items:center;gap:.5em}
+.btn.secondary,a.btn.secondary{border-width:2px!important;box-shadow:0 5px 0 #e6c3d5!important}
+.btn,a.btn,button.btn,.edition-button,.tg-start,.book-file-action,.ell-cercle-action,.edition-text-link{transition:transform .25s cubic-bezier(.3,1.6,.5,1),box-shadow .2s,filter .2s}
+@media (hover:hover){
+ .btn:hover,a.btn:hover,.edition-button:hover,.tg-start:hover,.book-file-action:hover,.ell-cercle-action:hover{animation:bq-jelly .55s ease both;filter:brightness(1.06)}
+}
+.btn:active,a.btn:active,.edition-button:active,.book-file-action:active,.ell-cercle-action:active{transform:translateY(2px) scale(.97);box-shadow:inset 0 -1px 0 #00000026,0 3px 8px #5f2c4b33!important;animation:none}
+@keyframes bq-jelly{0%{transform:scale(1)}30%{transform:scale(1.07,.93)}50%{transform:scale(.96,1.05)}70%{transform:scale(1.03,.98)}100%{transform:scale(1)}}
+
+/* ---------- Accueil : espaces entre les sections ---------- */
+.page-accueil .site-main>*+*{margin-top:clamp(2.8rem,7vw,5.5rem)!important}
+.page-accueil .site-main>#carnet-sync-status+*{margin-top:1rem!important}
+.page-accueil .home-row+.home-row{margin-top:clamp(2rem,5vw,3.4rem)}
+.page-accueil .home-steps ol{gap:clamp(1.2rem,3vw,2.4rem)}
+
+/* ---------- Accueil : illustration plus courte et plus remplie ---------- */
+.page-accueil .cover-affiche{min-height:clamp(400px,38vw,540px)!important}
+.cover-montage .cover-deco{position:absolute;height:auto;object-fit:contain;pointer-events:none;filter:drop-shadow(0 4px 6px #5f2c4b26)}
+.cover-deco-coeur{left:31%;top:62%;width:clamp(34px,4.2vw,64px)}
+.cover-deco-etoile{left:56%;top:6%;width:clamp(30px,3.4vw,52px)}
+.cover-deco-livre{right:31%;top:58%;width:clamp(36px,4.4vw,66px)}
+.cover-deco-lune{left:38%;top:9%;width:clamp(26px,3vw,44px)}
+.cover-deco-bonbon{left:44%;bottom:-3%;width:clamp(90px,11vw,170px)}
+.cover-deco-note{right:24%;top:30%;width:clamp(30px,3.4vw,52px)}
+@media (max-width:600px){
+ .page-accueil .cover-affiche{min-height:500px!important}
+ .cover-deco-coeur{left:3%;top:47%;width:38px}
+ .cover-deco-etoile{left:auto;right:22%;top:3%;width:32px}
+ .cover-deco-livre{right:3%;left:auto;top:47%;width:38px}
+ .cover-deco-lune{left:6%;top:4%;width:28px}
+ .cover-montage .cover-deco-note{display:none}
+ .cover-deco-bonbon{left:34%;bottom:36%;width:96px}
+}
+
+/* ---------- Animations ---------- */
+@media (prefers-reduced-motion:no-preference){
+ .cover-montage .cover-deco,.cover-montage .cover-flower{animation:bq-float 5.5s ease-in-out infinite}
+ .cover-deco-etoile,.cover-deco-note{animation-delay:-1.8s!important}
+ .cover-deco-livre,.cover-deco-lune{animation-delay:-3.2s!important;animation-duration:6.5s!important}
+ .cover-montage .cover-garden{animation:bq-sway 7s ease-in-out infinite}
+ .cover-montage .cover-reader{animation:bq-sway 6s ease-in-out -2s infinite}
+ .cover-spark{animation:bq-twinkle 2.6s ease-in-out infinite}
+ .cover-spark-low{animation-delay:-1.3s}
+ .page-accueil .cover-lettering>*{animation:bq-rise .8s cubic-bezier(.2,.8,.2,1) both}
+ .page-accueil .cover-lettering>:nth-child(2){animation-delay:.12s}
+ .page-accueil .cover-lettering>:nth-child(3){animation-delay:.24s}
+ .page-accueil .cover-lettering>:nth-child(4){animation-delay:.36s}
+ .page-accueil .edition-button{animation:bq-rise .8s .36s cubic-bezier(.2,.8,.2,1) both,bq-pulse 2.8s 1.6s ease-in-out infinite!important}
+ .page-accueil .edition-button:hover{animation:bq-jelly .55s ease both!important}
+ /* Couvertures et vignettes qui réagissent au survol */
+ .home-row img,#books article img,.resume-related img,.rayon-image-photo,.home-steps img{transition:transform .35s cubic-bezier(.3,1.6,.5,1),box-shadow .3s}
+ .home-row a:hover img,#books article:hover img,.resume-related a:hover img{transform:rotate(-2.5deg) translateY(-6px) scale(1.04);box-shadow:0 16px 28px #5f2c4b40}
+ .rayon-image:hover .rayon-image-photo{transform:rotate(1.5deg) scale(1.03)}
+ .rayon-image-stamp{transition:rotate .4s cubic-bezier(.3,1.6,.5,1)}
+ .rayon-image:hover .rayon-image-stamp{rotate:-18deg}
+ /* Apparition au défilement (activée par ux.js) */
+ html.bq-reveal [data-reveal]{opacity:0;translate:0 34px;scale:.97;transition:opacity .7s ease,translate .7s cubic-bezier(.2,.8,.2,1),scale .7s cubic-bezier(.2,.8,.2,1);transition-delay:var(--bq-d,0s)}
+ html.bq-reveal [data-reveal].bq-in{opacity:1;translate:0 0;scale:1}
+}
+@keyframes bq-float{0%,100%{translate:0 0;rotate:0deg}50%{translate:0 -10px;rotate:6deg}}
+@keyframes bq-sway{0%,100%{rotate:-1.2deg}50%{rotate:1.2deg}}
+@keyframes bq-twinkle{0%,100%{opacity:.35;scale:.8}50%{opacity:1;scale:1.15}}
+@keyframes bq-rise{from{opacity:0;translate:0 18px}to{opacity:1;translate:0 0}}
+@keyframes bq-pulse{0%,100%{box-shadow:inset 0 -4px 0 #00000026,inset 0 2px 0 #ffffff33,0 8px 18px #5f2c4b33,0 0 0 0 #e0478a55}50%{box-shadow:inset 0 -4px 0 #00000026,inset 0 2px 0 #ffffff33,0 8px 18px #5f2c4b33,0 0 0 10px #e0478a00}}

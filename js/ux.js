@@ -93,3 +93,15 @@
   new MutationObserver(()=>{cancelAnimationFrame(pending);pending=requestAnimationFrame(scan);}).observe(document.body,{childList:true,subtree:true,characterData:true});
  });
 })();
+
+// Apparition douce des blocs au défilement (désactivée si l'utilisateur préfère moins d'animations).
+(function(){
+ if(window.self!==window.top||matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window))return;
+ document.documentElement.classList.add('bq-reveal');
+ const io=new IntersectionObserver(entries=>{for(const e of entries){if(e.isIntersecting){e.target.classList.add('bq-in');io.unobserve(e.target);}}},{rootMargin:'0px 0px -6% 0px',threshold:.06});
+ const sel='.home-how,.home-row,.artist-cinema,.ell-cercle-mini,.home-about,.rayons-dans-images>li,.genre-plate,#books article,.resume>section,.resume-related li,.resume-books li,.guide-steps li';
+ let queued=false;
+ const scan=()=>{queued=false;let i=0;for(const el of document.querySelectorAll(sel)){if(el.hasAttribute('data-reveal'))continue;el.setAttribute('data-reveal','');el.style.setProperty('--bq-d',((i++)%6)*0.07+'s');io.observe(el);}};
+ const start=()=>{scan();new MutationObserver(()=>{if(!queued){queued=true;requestAnimationFrame(scan);}}).observe(document.body,{childList:true,subtree:true});};
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
+})();
