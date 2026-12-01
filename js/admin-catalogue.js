@@ -76,7 +76,7 @@ async function setPublication(published){
   if(published){
    const book=books.find(b=>b.id===current);
    if(!book?.title||!book?.category||!book?.subcategory){msg('Titre, genre et sous-genre obligatoires avant publication.');return;}
-   if(book.pdf_path && !(/^(pdf\/|livres\/).+\.pdf$/i.test(book.pdf_path)||/^https:\/\/potierbiblio-com\.github\.io\/Lecture-Entre-Les-Lignes\/(pdf|livres)\/.+\.pdf$/i.test(book.pdf_path))){msg('Le chemin PDF doit correspondre à un fichier PDF du site GitHub Pages, ou laisse ce champ vide pour publier la fiche seule.');return;}
+   if(book.pdf_path && !(/^(pdf\/|livres\/).+\.pdf$/i.test(book.pdf_path)||/^https:\/\/potierbiblio-com\.github\.io\/(?:Lecture-Entre-Les-Lignes|Bouquinote)\/(pdf|livres)\/.+\.pdf$/i.test(book.pdf_path))){msg('Le chemin PDF doit correspondre à un fichier PDF du site GitHub Pages, ou laisse ce champ vide pour publier la fiche seule.');return;}
    if(!confirm(book.pdf_path?'Publier la fiche ? Vérifie que le PDF est réellement accessible et que sa diffusion est autorisée.':'Publier la fiche SANS PDF ? Le livre sera présenté dans le catalogue, mais la lecture et le téléchargement seront indisponibles.'))return;
   }
   await setDoc(doc(db,'books',current),{published},{merge:true});
