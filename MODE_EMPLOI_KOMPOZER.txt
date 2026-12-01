@@ -1,4 +1,4 @@
-ENTRE LES LIGNES
+BOUQUINOTE
 Site de lecture · pages HTML modifiables dans KompoZer
 
 1. Extraire le ZIP en entier avec WinRAR ou « Extraire tout ».

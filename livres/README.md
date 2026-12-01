@@ -1,4 +1,4 @@
-# Entre les lignes — Ajout de livres par dossiers GitHub
+# Bouquinote — Ajout de livres par dossiers GitHub
 
 ## Fonctionnement
 Un dossier = un livre : `livres/identifiant-livre/` avec `fiche.json`, `livre.pdf`, `couverture.jpg` (ou PNG/WebP).

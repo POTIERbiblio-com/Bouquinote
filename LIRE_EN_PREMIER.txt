@@ -1,4 +1,4 @@
-ENTRE LES LIGNES
+BOUQUINOTE
 
 1. Clique droit sur le ZIP, puis Extraire tout.
 2. Ouvre KompoZer, puis Fichier > Ouvrir.

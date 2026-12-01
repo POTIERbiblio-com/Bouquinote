@@ -1,22 +1,22 @@
 <!DOCTYPE html>
 <html lang="fr">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Entre les lignes Biblio – Bibliothèque numérique et carnet de lecture</title>
-<meta name="description" content="Entre les lignes Biblio : explore les genres littéraires, découvre des livres numériques et utilise un lecteur PDF avec annotations, surlignage et carnet de lecture.">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Bouquinote – Bibliothèque numérique et carnet de lecture</title>
+<meta name="description" content="Bouquinote : explore les genres littéraires, découvre des livres numériques et utilise un lecteur PDF avec annotations, surlignage et carnet de lecture.">
 <meta property="og:type" content="website"><meta property="og:locale" content="fr_FR">
-<meta property="og:title" content="Entre les lignes Biblio – Bibliothèque numérique et carnet de lecture"><meta property="og:description" content="Entre les lignes Biblio : explore les genres littéraires, découvre des livres numériques et utilise un lecteur PDF avec annotations, surlignage et carnet de lecture.">
+<meta property="og:title" content="Bouquinote – Bibliothèque numérique et carnet de lecture"><meta property="og:description" content="Bouquinote : explore les genres littéraires, découvre des livres numériques et utilise un lecteur PDF avec annotations, surlignage et carnet de lecture.">
 <meta property="og:url" content="https://potierbiblio-com.github.io/Lecture-Entre-Les-Lignes/"><meta property="og:image" content="https://potierbiblio-com.github.io/Lecture-Entre-Les-Lignes/images/atelier/livre-paysage.jpg">
 <meta property="og:image:alt" content="Un livre ouvert dans un décor pastel"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/carnet-pastel.css"><link rel="stylesheet" href="css/collage.css"><link rel="stylesheet" href="css/reliure.css"><link rel="stylesheet" href="css/carnet-illustre.css">
 <link rel="stylesheet" href="css/atelier.css"><link rel="stylesheet" href="css/objets.css"><link rel="stylesheet" href="css/lecture-atelier.css"><link rel="stylesheet" href="css/roses-carnet.css"><link rel="stylesheet" href="css/edition.css"><link rel="stylesheet" href="css/outils-lecture.css"><link rel="stylesheet" href="css/graphisme.css"><link rel="stylesheet" href="css/carnet-video.css"><link rel="manifest" href="manifest.webmanifest?v=livre-20261120"><meta name="theme-color" content="#ba7897"><link rel="stylesheet" href="css/titre-dynapuff.css?v=20261117b"><link rel="stylesheet" href="css/cercle-banners.css"><link rel="canonical" href="https://potierbiblio-com.github.io/Lecture-Entre-Les-Lignes/">
 
 <link rel="icon" type="image/png" sizes="48x48" href="images/favicon-48.png"><link rel="icon" type="image/png" sizes="192x192" href="images/raccourci-192.png?v=livre-20261120"><link rel="apple-touch-icon" sizes="180x180" href="images/raccourci-apple.png?v=livre-20261120">
-<meta property="og:site_name" content="Entre les lignes Biblio">
-<link rel="stylesheet" href="css/ux.css?v=8">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Entre les lignes","alternateName":"Entre les lignes Biblio","url":"https://potierbiblio-com.github.io/Lecture-Entre-Les-Lignes/"}</script>
+<meta property="og:site_name" content="Bouquinote">
+<link rel="stylesheet" href="css/ux.css?v=9">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Bouquinote","alternateName":"Entre les lignes","url":"https://potierbiblio-com.github.io/Lecture-Entre-Les-Lignes/"}</script>
 </head>
 <body class="page-accueil atelier-page">
 <a class="skip-link" href="#contenu">Aller au contenu</a>
 <div class="site-header" role="banner">
-<a class="brand" href="index.html">Entre les lignes<span>.</span></a>
+<a class="brand" href="index.html">Bouquinote<span>.</span></a>
 <div class="site-nav" aria-label="Menu principal" role="navigation">
 <a href="index.html" class="active" aria-current="page">Accueil</a>
 <a href="genres.html">Genres</a>
@@ -41,7 +41,7 @@
   </figure>
   <div class="cover-lettering">
     <p class="cover-byline">Bibliothèque numérique &amp; carnet de lecture</p>
-    <h1 id="cover-title">Entre<br><span>les lignes</span></h1>
+    <h1 id="cover-title">Bouqui<span>note</span></h1>
     <p class="cover-promise">Trouve un livre, lis-le ici, surligne et garde tes notes.</p>
     <div class="edition-cover-actions">
       <a class="edition-button" href="mes-livres.html">Chercher un livre <span aria-hidden="true">↗</span></a>
@@ -159,7 +159,7 @@ shareLibrary?.addEventListener('click',async()=>{
  const url="https://potierbiblio-com.github.io/Lecture-Entre-Les-Lignes/index.html";
  const feedback=document.getElementById('share-library-status');
  try{
-  if(navigator.share)await navigator.share({title:'Entre les lignes',text:'Des livres en PDF gratuits et ton carnet de lecture.',url});
+  if(navigator.share)await navigator.share({title:'Bouquinote',text:'Des livres en PDF gratuits et ton carnet de lecture.',url});
   else{await navigator.clipboard.writeText(url);feedback.textContent='Lien copié.';}
  }catch(error){if(error.name!=='AbortError')feedback.textContent='Copie le lien dans ta barre d’adresse.';}
 });

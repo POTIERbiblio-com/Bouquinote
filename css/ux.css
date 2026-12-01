@@ -166,3 +166,6 @@ body.ux-immersive .ux-help{display:none}
 .home-how .home-steps li:nth-child(2){margin-left:0}
 @media (max-width:760px){.home-how .home-steps ol{grid-template-columns:none}}
 .page-accueil .artist-cinema{margin-top:2rem}
+/* Nom Bouquinote sur une ligne dans l'illustration d'accueil */
+.page-accueil #cover-title{white-space:nowrap;font-size:clamp(2.7rem,13.5vw,5.2rem)!important;line-height:1}
+.page-accueil #cover-title span{display:inline!important;color:#c2457f}

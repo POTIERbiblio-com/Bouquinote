@@ -19,7 +19,7 @@ export function watchAdministration({status,onReady,onClosed}){
  async function check(account){
   const turn=++run;
   if(!account||readyUid!==account.uid){readyUid=null;onClosed();}
-  if(!account){status.textContent='Aucune session Entre les lignes sur cette page.';link('Se connecter');return;}
+  if(!account){status.textContent='Aucune session Bouquinote sur cette page.';link('Se connecter');return;}
   const email=account.email?.trim().toLowerCase();
   if(!administrators.has(email)){status.textContent='Compte connecté · '+(email||'adresse inconnue')+'. Choisis ton compte administrateur.';link('Changer de compte');return;}
   status.textContent='Vérification de la session de '+email+'…';

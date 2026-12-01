@@ -1,7 +1,7 @@
 {
   "id": "/Lecture-Entre-Les-Lignes/",
-  "name": "Entre les lignes — Mon carnet de lecture",
-  "short_name": "Entre les lignes",
+  "name": "Bouquinote — Mon carnet de lecture",
+  "short_name": "Bouquinote",
   "description": "Ma bibliothèque, mes lectures, mes annotations et mes fiches.",
   "lang": "fr",
   "start_url": "./mon-espace.html",
