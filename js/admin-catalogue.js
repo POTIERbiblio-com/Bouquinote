@@ -8,10 +8,10 @@ const auth=getAuth(app),db=getFirestore(app);
 const $=id=>document.getElementById(id);
 const msg=t=>{$('admin-msg').textContent=t;};
 const GENRES={
- 'Fiction':['Roman contemporain','Imaginaire','Suspense','Amour et relations','Histoire et aventure','BD et manga','Poésie et théâtre','Contes et nouvelles','Horreur'],
+ 'Fiction':['Roman contemporain','Imaginaire','Suspense','Amour et relations','Histoire et aventure','BD et manga','Poésie et théâtre','Contes et nouvelles','Horreur','Classiques','Littérature étrangère','Littérature française'],
  'Savoirs':['Sciences','Psychologie','Philosophie','Histoire','Économie et politique','Management et entrepreneuriat','Informatique et numérique','Langues et apprentissage','Marketing et vente'],
  'Arts':['Musique','Cinéma','Architecture','Peinture et photographie','Littérature et critique'],
- 'Vie et société':['Biographies','Témoignages','Vie pratique','Sociologie','Finances personnelles','Développement personnel'],
+ 'Vie et société':['Biographies','Témoignages','Vie pratique','Sociologie','Finances personnelles','Développement personnel','Relations et communication','Santé et bien-être','Confiance en soi','Réussite et motivation'],
  'Spiritualités et religions':['Religions','Spiritualités','Mythes','Ésotérisme'],
  'Jeunesse et pédagogie':['Albums','Romans jeunesse','Documentaires','Apprentissage','Magazines et BD jeunesse'],
  'Magazine':['Culture, arts et littérature','Mode et design','Sciences et découvertes','Actualité et société','Voyages et nature','Bien-être et vie pratique','BD et jeunesse']
