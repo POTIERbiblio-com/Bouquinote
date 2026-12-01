@@ -8,16 +8,27 @@
 @media (prefers-reduced-motion:no-preference){.bq-sticker{animation:bq-st-float 7s ease-in-out infinite}.bq-st-q2,.bq-st-hero2{animation-delay:-3s}}
 @keyframes bq-st-float{0%,100%{translate:0 0}50%{translate:0 -7px}}
 
-/* En-tête de la page Questions */
-.bq-q-hero{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;min-height:clamp(300px,32vw,400px);margin:10px 0 0;padding:clamp(56px,7vw,80px) 20px;border-radius:10px;background:#fbf2ea;box-shadow:0 2px 0 #e7d3c8,0 18px 34px #5f2c4b1f;text-align:center}
-.bq-q-hero::before{content:"";position:absolute;inset:0;z-index:-2;background:radial-gradient(circle,#e0478a2e 1.4px,transparent 1.8px) 0 0/9px 9px;mask:linear-gradient(160deg,#000 0,#0000 55%)}
-.bq-q-hero h1{margin:0!important;font:700 clamp(2.8rem,7.5vw,5.2rem)/1.05 Caveat,'Segoe Print',cursive!important;letter-spacing:0!important}
-.bq-q-hero-text{position:relative;max-width:46ch;margin:0;padding:10px 16px;background:#fffdf9;box-shadow:2px 3px 0 #5f2c4b1f;color:#3e2034;font-size:1.02rem;line-height:1.5;rotate:.6deg}
-.bq-st-q1{width:clamp(96px,13vw,180px);left:3%;bottom:8%;rotate:-6deg}
-.bq-st-q2{width:clamp(86px,11vw,150px);right:4%;top:7%;rotate:8deg}
-.bq-st-q3{width:clamp(50px,6vw,84px);right:12%;bottom:6%;rotate:10deg}
+/* En-tête de la page Questions : identité bleu ciel + lectrice rétro */
+.bq-q-hero{display:grid;grid-template-columns:1fr minmax(220px,340px);align-items:center;gap:clamp(20px,4vw,56px);margin:10px 0 0;padding:clamp(26px,4vw,44px) clamp(22px,4vw,52px) 0;background:#cfe6f2;border-radius:16px;overflow:hidden}
+.bq-qh-text{padding-bottom:clamp(26px,4vw,44px)}
+.bq-qh-label{display:inline-block;margin:0 0 12px;padding:4px 12px;background:#2d1f28;color:#ffd6e7;font:800 .78rem Manrope,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.bq-q-hero h1{margin:0!important;font:700 clamp(2.7rem,6vw,4.4rem)/1 Caveat,'Segoe Print',cursive!important;color:#2d1f28!important;letter-spacing:0!important}
+.bq-q-hero-text{margin:12px 0 0;max-width:44ch;color:#2d3f4f;font-size:1.05rem;line-height:1.5}
+#bq-hero-find .bq-find-form{margin:20px 0 4px;max-width:520px}
+#bq-hero-find .bq-search{border-color:#fff;box-shadow:0 6px 16px #2d3f4f1f}
+.bq-qh-art{position:relative;align-self:end;margin:0;display:grid;place-items:end center;height:clamp(230px,26vw,320px)}
+.bq-qh-rond{position:absolute;left:52%;top:46%;width:82%;aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:#f7b5cf}
+.bq-qh-art img{position:relative;width:100%;height:auto;max-height:100%;object-fit:contain;object-position:bottom}
+.bq-qh-bulle{position:absolute;display:grid;place-items:center;width:44px;height:44px;border-radius:50% 50% 50% 6px;color:#fff;font:800 1.35rem Manrope,system-ui,sans-serif;box-shadow:0 6px 12px #2d3f4f26}
+.bq-qh-q{left:4%;top:16%;background:#e0478a}
+.bq-qh-coeur{right:4%;top:34%;background:#7a3560;border-radius:50% 50% 6px 50%;font-size:1.1rem}
 .bq-q-more{text-align:center;margin-top:40px}.bq-q-more a{color:#7a3560;font-weight:700}
-
+@media (max-width:700px){
+ .bq-q-hero{grid-template-columns:1fr;text-align:center;padding-top:30px}
+ .bq-q-hero-text,#bq-hero-find .bq-find-form{margin-inline:auto}
+ .bq-qh-text{padding-bottom:0}
+ .bq-qh-art{height:220px;width:240px;justify-self:center}
+}
 /* Blocs communs */
 .bq-block{margin:clamp(36px,6vw,60px) 0 0}
 .bq-block-title{margin:0 0 4px!important;font:700 clamp(1.9rem,4vw,2.5rem)/1.1 Caveat,'Segoe Print',cursive!important;color:#3e2034!important;letter-spacing:0!important}
@@ -51,9 +62,9 @@
 
 /* Page FAQ d'un livre */
 .bq-faq{max-width:960px;margin:0 auto}
-.bq-faq-hero{position:relative;isolation:isolate;display:grid;grid-template-columns:minmax(150px,230px) 1fr;align-items:center;gap:clamp(20px,4vw,48px);margin-top:10px;padding:clamp(28px,5vw,52px) clamp(20px,5vw,56px);background:#fbf2ea;border-radius:10px;box-shadow:0 2px 0 #e7d3c8,0 18px 34px #5f2c4b1f;overflow:hidden}
-.bq-faq-hero::before{content:"";position:absolute;right:-90px;top:-90px;z-index:-1;width:360px;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#fff6 1.6px,transparent 2px) 0 0/8px 8px,#f6a3c8}
-.bq-faq-cover{margin:0;padding:10px 10px 30px;background:#fff;box-shadow:0 12px 24px #5f2c4b26;rotate:-4deg}
+.bq-faq-hero{position:relative;isolation:isolate;display:grid;grid-template-columns:minmax(140px,200px) 1fr;align-items:center;gap:clamp(20px,4vw,48px);margin-top:10px;padding:clamp(24px,4vw,40px) clamp(20px,5vw,52px);background:#cfe6f2;border-radius:16px;overflow:hidden}
+.bq-faq-hero::before{content:"";position:absolute;right:-80px;bottom:-120px;z-index:-1;width:300px;aspect-ratio:1;border-radius:50%;background:#f7b5cf}
+.bq-faq-cover{margin:0;padding:8px;background:#fff;box-shadow:0 12px 24px #2d3f4f2e}
 .bq-faq-cover img{display:block;width:100%;aspect-ratio:2/3;object-fit:cover}
 .bq-faq-cover-blank{display:grid;place-items:center;aspect-ratio:2/3;padding:10px;background:#ffd6e7;font:700 1.2rem Caveat,cursive;text-align:center}
 .bq-cuts{margin:0 0 10px;font:700 clamp(1.6rem,3vw,2.2rem)/1 Caveat,'Segoe Print',cursive}
@@ -130,8 +141,6 @@
 .bq-faq-action .bq-faq-glyph{display:grid;place-items:center;width:1.6em;height:1.6em;border-radius:50%;background:#ffd6e7;color:#7a3560;font-weight:900}
 
 @media (max-width:700px){
- .bq-q-hero{min-height:420px;padding:130px 14px 120px}
- .bq-st-q1{width:110px;left:2%;bottom:2%}.bq-st-q2{width:100px;right:3%;top:3%}.bq-st-q3{width:56px;right:8%;bottom:4%}
  .bq-faq-hero{grid-template-columns:1fr;justify-items:center;text-align:center;padding-top:34px}
  .bq-faq-cover{width:150px}
  .bq-faq-go{justify-content:center}

@@ -239,7 +239,7 @@ export function mountFaq(host,book){
  const pola=el('figure','bq-faq-cover');
  if(book.cover){const img=el('img');img.src=book.cover;img.alt='Couverture de '+book.title;pola.append(img);}else pola.append(el('span','bq-faq-cover-blank',book.title));
  const txt=el('div','bq-faq-head');
- const kick=el('p','bq-cuts');kick.append(el('span','bq-cut','FAQ'),el('span','bq-cut','du'),el('span','bq-cut','livre'));
+ const kick=el('p','bq-qh-label','FAQ du livre');
  const h1=el('h1','bq-faq-title',book.title);
  const by=el('p','bq-faq-author',book.author||'');
  const stats=el('p','bq-faq-stats','Chargement des questions…');
@@ -248,7 +248,7 @@ export function mountFaq(host,book){
  const back=el('a','btn secondary','Retour à la fiche');back.href='livre.html?id='+encodeURIComponent(book.id);
  go.append(ask,back);
  txt.append(kick,h1,by,stats,go);
- hero.append(sticker('megaphone','bq-st-hero1'),sticker('telephone','bq-st-hero2'),pola,txt);
+ hero.append(pola,txt);
  // Blocs
  const essentiel=section('bq-essentiel','L’essentiel','Les questions que les lecteurs se posent le plus, avec la réponse jugée la plus utile.');
  const essList=el('div','bq-faq-list');essentiel.append(essList);essentiel.hidden=true;
@@ -262,7 +262,7 @@ export function mountFaq(host,book){
  all.append(tb.box,ch.box,status,list);
  let items=[];
  const form=askForm(book,()=>items,load);
- const formWrap=el('div','bq-ask-wrap');formWrap.append(sticker('micro','bq-st-ask'),form);
+ const formWrap=el('div','bq-ask-wrap');formWrap.append(form);
  host.append(hero,essentiel,all,pistes,formWrap);
  ask.onclick=e=>{e.preventDefault();form.scrollIntoView({behavior:'smooth',block:'center'});};
 
@@ -318,7 +318,7 @@ export function mountTeaser(host,book){
  host.hidden=false;host.className='bq-teaser';host.replaceChildren();
  const href=faqHref(book.id);
  const txt=el('div','bq-teaser-text');
- const kick=el('p','bq-cuts');kick.append(el('span','bq-cut','FAQ'),el('span','bq-cut','du'),el('span','bq-cut','livre'));
+ const kick=el('p','bq-qh-label','FAQ du livre');
  const line=el('p','bq-teaser-line','Les questions des lecteurs sur ce livre, et les réponses les plus utiles.');
  const top=el('p','bq-teaser-top');
  const btn=el('a','btn','Ouvrir la FAQ du livre');btn.href=href;
@@ -370,7 +370,8 @@ export function mountHub(host,books){
  const open=section('bq-open','Sans réponse : aide un lecteur','Tu as lu le livre ? Ta réponse peut débloquer quelqu’un.');
  const openList=el('div','bq-hot-list');open.append(openList);open.hidden=true;
  const status=el('p','bq-q-muted');status.setAttribute('role','status');hot.append(status);
- host.append(find,hot,books3,open);
+ const slot=document.getElementById('bq-hero-find');
+ if(slot){slot.append(f,msg);host.append(hot,books3,open);}else host.append(find,hot,books3,open);
  const mini=(q,label)=>{
   const a=el('a','bq-mini');a.href=faqHref(q.bookId,'#q-'+q.id);
   a.append(el('span','bq-theme',THEMES[q.theme]||'Question'),el('strong','bq-mini-q',q.spoiler?'⚠ Question avec révélations':q.text),el('span','bq-mini-book',q.bookTitle||''),el('span','bq-mini-n',label));
