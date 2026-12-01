@@ -302,7 +302,9 @@ function tabs(defs,onChange){
 const byTop=(a,b)=>(b.likeCount||0)-(a.likeCount||0)||(b.createdAt?.seconds||0)-(a.createdAt?.seconds||0);
 const byRecent=(a,b)=>(b.createdAt?.seconds||9e9)-(a.createdAt?.seconds||9e9);
 function section(cls,title,sub){const s=el('section','bq-block '+cls);const h=el('h2','bq-block-title');h.append(el('span','bq-block-n',''),el('span','',title));s.append(h);if(sub)s.append(el('p','bq-block-sub',sub));return s;}
-function emptyCard(text,cta){const d=el('div','bq-empty');d.append(el('p','',text));if(cta)d.append(cta);return d;}
+function emptyCard(text,cta){const d=el('div','bq-empty');d.append(el('p','',text));if(cta)d.append(cta);
+ if(/très bientôt/.test(text)&&account&&isQuentinAccount(account)){const a=el('a','btn','Activer les questions (2 min)');a.href='activer-questions.html';d.append(a);}
+ return d;}
 function filterRow(label,node){const r=el('div','bq-filter-row');r.append(el('span','bq-filter-l',label),node);return r;}
 const bookCard=b=>{const a=el('a','bq-book-card');a.href=faqHref(b.id);if(b.cover){const i=el('img');i.src=b.cover;i.alt='';i.loading='lazy';a.append(i);}a.append(el('strong','',b.title),el('span','','FAQ du livre →'));return a;};
 

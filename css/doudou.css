@@ -205,22 +205,13 @@ body.page-accueil .cover-lettering .edition-cover-actions{margin-top:6px!importa
  body.page-accueil .cover-lettering h1#cover-title{font-size:clamp(3rem,15vw,4rem)!important}
 }
 
-/* Accueil : la télé rose comme cadre (même principe que l'encadré tutoriel) */
-.bq-home{display:grid;justify-items:center;gap:clamp(16px,2.5vw,24px);margin:clamp(8px,2vw,20px) auto 0;padding:0 16px;text-align:center}
-.bq-home-head{display:grid;justify-items:center;gap:10px}
-.bq-home .bq-banner-label{margin:0;padding:4px 12px;background:#2d1f28;color:#ffd6e7;font:800 .76rem Manrope,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase}
-.bq-home h1#cover-title{margin:0!important;font:400 clamp(3.6rem,8vw,6.4rem)/.95 "Instrument Serif",Georgia,serif!important;letter-spacing:-.01em!important;color:#2d1f28!important;white-space:nowrap}
-.bq-home h1#cover-title em{font-style:italic;color:#c2457f}
-.bq-home-tele{width:min(100%,600px)!important;max-width:600px!important}
-.bq-slides{overflow:hidden;background:#f6d8e6}
-.bq-slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.2s ease}
-.bq-slides img.is-on{opacity:1}
-.bq-slides img:first-child{opacity:1}
-.bq-slides.is-running img:first-child:not(.is-on){opacity:0}
-.bq-home-prog{display:grid;justify-items:center;gap:14px}
-.bq-home-promise{margin:0;max-width:40ch;color:#3e2034;font:600 clamp(1rem,1.6vw,1.15rem)/1.5 Manrope,system-ui,sans-serif}
-.bq-home-promise mark{background:#ffd6e7;color:inherit;padding:0 .15em}
-.bq-home-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
-@media (max-width:600px){.bq-home h1#cover-title{font-size:clamp(3.2rem,17vw,4.4rem)!important}}
-.bq-home-actions .bq-soft-btn{display:inline-flex;align-items:center;gap:6px;min-height:48px;padding:0 22px;border-radius:999px;background:#fff;color:#4a1f3d;font-weight:800;text-decoration:none;box-shadow:inset 0 0 0 2px #e6c3d5,0 5px 0 #e6c3d5}
-.bq-home h1#cover-title{font-size:clamp(3.4rem,6.5vw,5.4rem)!important}
+/* Accueil : en-tête encadré avec deux photos (même principe que la page Lecture) */
+.page-accueil .bq-banner--home{margin:clamp(8px,2vw,18px) 0 0;min-height:clamp(380px,36vw,480px)}
+.page-accueil .bq-banner--home .bq-banner-bg img{flex-basis:42%}
+.page-accueil .bq-banner--home .bq-banner-bg img:nth-child(1){object-position:50% 70%}
+.page-accueil .bq-banner--home .bq-banner-bg img:nth-child(2){object-position:50% 30%}
+.page-accueil .bq-banner--home h1#cover-title{margin:0!important;font:700 clamp(3.2rem,7vw,5.4rem)/1.05 'DynaPuff',system-ui,sans-serif!important;letter-spacing:-.045em!important;color:#4a1f3d!important;white-space:nowrap!important;animation:none!important;text-transform:none!important}
+.page-accueil .bq-banner--home h1#cover-title span{display:inline!important;font:inherit!important;color:inherit!important;animation:none!important;transform:none!important}
+.page-accueil .bq-banner--home .bq-banner-text mark{background:#ffd6e7;color:inherit;padding:0 .15em}
+.page-accueil .bq-banner--home .btn{display:inline-flex;align-items:center;gap:6px}
+@media (max-width:700px){.page-accueil .bq-banner--home{padding-top:170px}.page-accueil .bq-banner--home .bq-banner-bg{height:210px}.page-accueil .bq-banner--home h1#cover-title{font-size:clamp(2.8rem,13.5vw,3.6rem)!important}}

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Activer les questions des lecteurs · Bouquinote</title>
+<link rel="icon" href="images/raccourci-192.png">
+<style>
+body{margin:0;background:#f8e4ee;font:16px/1.55 Manrope,system-ui,sans-serif;color:#3e2034}
+main{max-width:760px;margin:0 auto;padding:28px 18px 60px}
+h1{font:800 1.9rem/1.15 system-ui,sans-serif;margin:0 0 6px}
+.lead{margin:0 0 22px;color:#5a3550}
+ol{padding:0;margin:0;list-style:none;counter-reset:s;display:grid;gap:14px}
+li{counter-increment:s;position:relative;padding:16px 18px 16px 62px;background:#fff;border-radius:14px;box-shadow:0 6px 16px #5f2c4b14}
+li::before{content:counter(s);position:absolute;left:16px;top:14px;width:32px;height:32px;border-radius:50%;background:#7a3560;color:#fff;display:grid;place-items:center;font-weight:800}
+a.btn,button.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;margin-top:10px;border:0;border-radius:999px;background:#7a3560;color:#fff;font:800 1rem system-ui,sans-serif;text-decoration:none;cursor:pointer}
+button.btn.done{background:#2e7d4f}
+pre{max-height:220px;overflow:auto;margin:12px 0 0;padding:12px;background:#2d1f28;color:#ffd6e7;border-radius:10px;font-size:.75rem;white-space:pre-wrap}
+.note{margin-top:18px;padding:12px 14px;background:#fff4d6;border-left:4px solid #ffd84d;border-radius:8px;font-size:.92rem}
+</style></head><body><main>
+<h1>Activer les questions des lecteurs</h1>
+<p class="lead">Une seule fois, environ 2 minutes. Ensuite, la FAQ, les questions et les réponses fonctionnent pour tout le monde.</p>
+<ol>
+<li><strong>Copie les règles.</strong><br><button class="btn" id="copy" type="button">Copier les règles</button>
+<details><summary>Voir le texte copié</summary><pre id="rules">rules_version = &#x27;2&#x27;;
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function editor() {
+      return request.auth != null &amp;&amp;
+        (request.auth.token.admin == true || request.auth.token.catalogEditor == true);
+    }
+    match /books/{bookId} {
+      allow get, list: if editor() || resource.data.published == true;
+      allow create, update, delete: if editor();
+    }
+    match /book_chapters/{chapterId} {
+      allow get, list: if editor() ||
+        (resource.data.book_id is string &amp;&amp;
+         exists(/databases/$(database)/documents/books/$(resource.data.book_id)) &amp;&amp;
+         get(/databases/$(database)/documents/books/$(resource.data.book_id)).data.published == true);
+      allow create, update, delete: if editor();
+    }
+    function requestManager() {
+      return editor() &amp;&amp; request.auth.token.email in [&#x27;quentinmorel1912@gmail.com&#x27;, &#x27;juliepotier2006@gmail.com&#x27;];
+    }
+    match /book_requests/{requestId} {
+      function owner() {
+        return request.auth != null &amp;&amp; resource.data.requesterUid == request.auth.uid;
+      }
+      allow get, list: if requestManager() || owner();
+      allow create: if request.auth != null &amp;&amp;
+        request.resource.data.keys().hasOnly([
+          &#x27;title&#x27;,&#x27;author&#x27;,&#x27;genre&#x27;,&#x27;subgenre&#x27;,&#x27;edition&#x27;,&#x27;publicationDate&#x27;,&#x27;price&#x27;,&#x27;isbn&#x27;,&#x27;referenceUrl&#x27;,&#x27;summary&#x27;,&#x27;details&#x27;,
+          &#x27;requesterUid&#x27;,&#x27;requesterEmail&#x27;,&#x27;coverPath&#x27;,&#x27;coverUrl&#x27;,&#x27;pdfPath&#x27;,&#x27;pdfName&#x27;,&#x27;status&#x27;,
+          &#x27;reason&#x27;,&#x27;adminMessage&#x27;,&#x27;createdAt&#x27;
+        ]) &amp;&amp;
+        request.resource.data.requesterUid == request.auth.uid &amp;&amp;
+        request.resource.data.requesterEmail == request.auth.token.email &amp;&amp;
+        request.resource.data.title is string &amp;&amp;
+        request.resource.data.title.size() &gt; 0 &amp;&amp;
+        request.resource.data.title.size() &lt;= 200 &amp;&amp;
+        request.resource.data.details is string &amp;&amp;
+        request.resource.data.details.size() &lt;= 3000 &amp;&amp;
+        (request.resource.data.coverPath == &#x27;&#x27; || request.resource.data.coverPath.matches(&#x27;book-request-covers/&#x27; + request.auth.uid + &#x27;/.*&#x27;)) &amp;&amp;
+        request.resource.data.coverUrl is string &amp;&amp;
+        request.resource.data.pdfPath is string &amp;&amp;
+        (request.resource.data.pdfPath == &#x27;&#x27; || request.resource.data.pdfPath.matches(&#x27;book-request-pdfs/&#x27; + request.auth.uid + &#x27;/[A-Za-z0-9_-]+\\.pdf&#x27;)) &amp;&amp;
+        request.resource.data.pdfName is string &amp;&amp;
+        request.resource.data.pdfName.size() &lt;= 180 &amp;&amp;
+        request.resource.data.status == &#x27;pending&#x27; &amp;&amp;
+        request.resource.data.reason == &#x27;&#x27; &amp;&amp;
+        request.resource.data.adminMessage == &#x27;&#x27; &amp;&amp;
+        request.resource.data.createdAt == request.time;
+      allow update: if requestManager() &amp;&amp;
+        request.resource.data.diff(resource.data).affectedKeys().hasOnly([
+          &#x27;status&#x27;,&#x27;reason&#x27;,&#x27;adminMessage&#x27;,&#x27;reviewedBy&#x27;,&#x27;reviewedAt&#x27;
+        ]) &amp;&amp;
+        request.resource.data.status in [&#x27;pending&#x27;,&#x27;validated&#x27;,&#x27;unresolved&#x27;] &amp;&amp;
+        request.resource.data.reason in [&#x27;&#x27;,&#x27;missing_details&#x27;,&#x27;pdf_unavailable&#x27;,&#x27;other&#x27;] &amp;&amp;
+        request.resource.data.adminMessage is string &amp;&amp;
+        request.resource.data.adminMessage.size() &lt;= 3000 &amp;&amp;
+        request.resource.data.reviewedBy == request.auth.uid &amp;&amp;
+        request.resource.data.reviewedAt == request.time;
+      allow delete: if false;
+    }
+    match /entitlements/{uid} {
+      allow get: if request.auth != null &amp;&amp; request.auth.uid == uid;
+      allow list, create, update, delete: if false;
+    }
+    // Questions des lecteurs (FAQ par livre) : lecture publique, écriture par les comptes connectés.
+    function signedIn() { return request.auth != null; }
+    function moderator() {
+      return signedIn() &amp;&amp; request.auth.token.email == &#x27;quentinmorel1912@gmail.com&#x27; &amp;&amp; request.auth.token.email_verified == true;
+    }
+    function cleanText(t, minSize, maxSize) { return t is string &amp;&amp; t.size() &gt;= minSize &amp;&amp; t.size() &lt;= maxSize; }
+    function likeDelta(path) {
+      return request.resource.data.diff(resource.data).affectedKeys().hasOnly([&#x27;likeCount&#x27;]) &amp;&amp; (
+        (request.resource.data.likeCount == resource.data.likeCount + 1 &amp;&amp;
+          !exists(path) &amp;&amp; existsAfter(path)) ||
+        (request.resource.data.likeCount == resource.data.likeCount - 1 &amp;&amp;
+          exists(path) &amp;&amp; !existsAfter(path)));
+    }
+    match /book_questions/{qid} {
+      allow get, list: if true;
+      allow create: if signedIn() &amp;&amp;
+        request.resource.data.keys().hasOnly([&#x27;bookId&#x27;,&#x27;bookTitle&#x27;,&#x27;theme&#x27;,&#x27;text&#x27;,&#x27;spoiler&#x27;,&#x27;authorUid&#x27;,&#x27;authorName&#x27;,&#x27;likeCount&#x27;,&#x27;createdAt&#x27;]) &amp;&amp;
+        cleanText(request.resource.data.bookId, 1, 120) &amp;&amp;
+        cleanText(request.resource.data.bookTitle, 1, 200) &amp;&amp;
+        request.resource.data.theme in [&#x27;comprendre&#x27;,&#x27;personnages&#x27;,&#x27;idees&#x27;,&#x27;fin&#x27;,&#x27;style&#x27;,&#x27;pratique&#x27;,&#x27;contexte&#x27;,&#x27;conseils&#x27;] &amp;&amp;
+        cleanText(request.resource.data.text, 8, 400) &amp;&amp;
+        request.resource.data.spoiler is bool &amp;&amp;
+        request.resource.data.authorUid == request.auth.uid &amp;&amp;
+        cleanText(request.resource.data.authorName, 1, 80) &amp;&amp;
+        request.resource.data.likeCount == 0 &amp;&amp;
+        request.resource.data.createdAt == request.time;
+      allow update: if signedIn() &amp;&amp;
+        likeDelta(/databases/$(database)/documents/book_questions/$(qid)/likes/$(request.auth.uid));
+      allow delete: if signedIn() &amp;&amp; (resource.data.authorUid == request.auth.uid || moderator());
+      match /likes/{uid} {
+        allow get: if signedIn() &amp;&amp; request.auth.uid == uid;
+        allow create: if signedIn() &amp;&amp; request.auth.uid == uid &amp;&amp; getAfter(/databases/$(database)/documents/book_questions/$(qid)).data.likeCount == get(/databases/$(database)/documents/book_questions/$(qid)).data.likeCount + 1;
+        allow delete: if signedIn() &amp;&amp; request.auth.uid == uid &amp;&amp; getAfter(/databases/$(database)/documents/book_questions/$(qid)).data.likeCount == get(/databases/$(database)/documents/book_questions/$(qid)).data.likeCount - 1;
+      }
+      match /answers/{aid} {
+        allow get, list: if true;
+        allow create: if signedIn() &amp;&amp;
+          exists(/databases/$(database)/documents/book_questions/$(qid)) &amp;&amp;
+          request.resource.data.keys().hasOnly([&#x27;text&#x27;,&#x27;authorUid&#x27;,&#x27;authorName&#x27;,&#x27;likeCount&#x27;,&#x27;createdAt&#x27;]) &amp;&amp;
+          cleanText(request.resource.data.text, 2, 1500) &amp;&amp;
+          request.resource.data.authorUid == request.auth.uid &amp;&amp;
+          cleanText(request.resource.data.authorName, 1, 80) &amp;&amp;
+          request.resource.data.likeCount == 0 &amp;&amp;
+          request.resource.data.createdAt == request.time;
+        allow update: if signedIn() &amp;&amp;
+          likeDelta(/databases/$(database)/documents/book_questions/$(qid)/answers/$(aid)/likes/$(request.auth.uid));
+        allow delete: if signedIn() &amp;&amp; (resource.data.authorUid == request.auth.uid || moderator());
+        match /likes/{uid} {
+          allow get: if signedIn() &amp;&amp; request.auth.uid == uid;
+          allow create: if signedIn() &amp;&amp; request.auth.uid == uid &amp;&amp; getAfter(/databases/$(database)/documents/book_questions/$(qid)/answers/$(aid)).data.likeCount == get(/databases/$(database)/documents/book_questions/$(qid)/answers/$(aid)).data.likeCount + 1;
+          allow delete: if signedIn() &amp;&amp; request.auth.uid == uid &amp;&amp; getAfter(/databases/$(database)/documents/book_questions/$(qid)/answers/$(aid)).data.likeCount == get(/databases/$(database)/documents/book_questions/$(qid)/answers/$(aid)).data.likeCount - 1;
+        }
+      }
+    }
+    match /{document=**} { allow read, write: if false; }
+  }
+}
+</pre></details></li>
+<li><strong>Ouvre l’écran des règles de ta base.</strong> Connecte-toi avec le compte Google du projet si on te le demande.<br><a class="btn" href="https://console.firebase.google.com/project/lecture-entre-les-lignes/firestore/rules" target="_blank" rel="noopener">Ouvrir Firebase › Règles</a></li>
+<li><strong>Remplace le texte.</strong> Clique dans l’éditeur, sélectionne tout (Ctrl + A, ou Cmd + A sur Mac), puis colle (Ctrl + V ou Cmd + V).</li>
+<li><strong>Clique sur « Publier »</strong> en haut de l’éditeur. C’est fini : recharge ton site, les questions sont ouvertes.</li>
+</ol>
+<p class="note">Ces règles reprennent celles déjà en place (livres, propositions de livres, abonnements) et ajoutent seulement la partie « Questions des lecteurs ». Si tu avais ajouté toi-même d’autres règles dans la console, garde-les : colle alors uniquement le bloc qui commence par « // Questions des lecteurs » juste avant la ligne <code>match /{document=**}</code>.</p>
+</main>
+<script>
+document.getElementById('copy').onclick=async e=>{const t=document.getElementById('rules').textContent;try{await navigator.clipboard.writeText(t);}catch{const r=document.createRange();r.selectNodeContents(document.getElementById('rules'));const s=getSelection();s.removeAllRanges();s.addRange(r);document.execCommand('copy');}e.target.textContent='Copié ✓';e.target.classList.add('done');};
+</script></body></html>
