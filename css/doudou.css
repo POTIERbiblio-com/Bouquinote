@@ -165,31 +165,25 @@ body .quentin-nav{border-radius:0!important}
 
 /* ---------- Charte Bouquinote : titres dans la police du logo (DynaPuff) ---------- */
 :root{--bq-font-titre:'DynaPuff',system-ui,sans-serif;--bq-font-texte:Manrope,system-ui,sans-serif;--bq-font-main:Caveat,'Segoe Print',cursive}
-body h1,body .site-main h2,body .shelf-cloud h1,body .collection-titre h1,body .album-heading h1,body .resume-head h1,body #pocket-title,body .home-row h2,body .artist-cinema h2,body .tg-intro h4,body .tg-outro h4{font-family:var(--bq-font-titre)!important;font-style:normal!important;font-weight:700!important;letter-spacing:-.02em!important;text-transform:none!important}
-body h1 em,body h2 em,body h1 i,body h2 i{font-family:inherit!important;font-style:normal!important;color:#c2457f}
-body .site-main h3{font-family:var(--bq-font-titre)!important;font-weight:600!important;letter-spacing:-.01em}
-/* les petits titres manuscrits restent en Caveat, pour l'esprit carnet */
-body .home-steps h2,body .bq-desk .tool-group h2,body .ell-cercle-feature h2.bubble,body .cover-promise,body .resume-head .resume-kicker{font-family:var(--bq-font-main)!important;font-weight:700!important;letter-spacing:0!important}
-body #pocket-title{font-size:clamp(2.6rem,11vw,5.5rem)!important;line-height:.95!important;overflow-wrap:normal!important;word-break:normal!important;hyphens:none!important}
 body h1,body h2{overflow-wrap:normal;word-break:normal;hyphens:none}
 .shelf-down,.collection-retour,.journal-returns a,.editorial-link.btn{border-radius:999px!important}
 .shelf-down{padding-inline:1.2em!important}
-/* Stickers Bouquinote illustrés (accueil) */
-.cover-montage .cover-deco{filter:drop-shadow(0 6px 8px #5f2c4b24)}
-.cover-montage .cover-deco-coeur{left:29%;top:58%;width:clamp(54px,6.2vw,96px);rotate:-10deg}
-.cover-montage .cover-deco-etoile{left:56%;top:4%;width:clamp(48px,5.2vw,80px);rotate:10deg}
-.cover-montage .cover-deco-livre{right:29%;top:56%;width:clamp(60px,6.8vw,104px);rotate:6deg}
-.cover-montage .cover-deco-lune{left:33%;top:5%;width:clamp(46px,5vw,78px);rotate:-6deg}
-.cover-montage .cover-deco-note{left:28%;top:30%;right:auto;width:clamp(44px,4.6vw,72px);rotate:8deg}
-.cover-montage .cover-deco-crayon{right:31%;bottom:6%;width:clamp(48px,5vw,80px);rotate:4deg}
-.cover-montage .cover-deco-lunettes{left:31%;bottom:4%;width:clamp(52px,5.4vw,86px);rotate:-8deg}
-.cover-montage .cover-flower{width:clamp(60px,7vw,110px)!important;height:auto!important}
+/* Découpes rétro tramées (accueil) */
+.cover-montage .cover-deco{filter:drop-shadow(0 6px 8px #5f2c4b1f)}
+.cover-montage .cover-deco-coeur{left:27%;top:56%;width:clamp(90px,10vw,150px);rotate:-8deg}
+.cover-montage .cover-deco-etoile{left:auto;right:24%;top:3%;width:clamp(80px,8.5vw,128px);rotate:6deg}
+.cover-montage .cover-deco-livre{right:27%;top:54%;width:clamp(80px,9vw,136px);rotate:6deg}
+.cover-montage .cover-deco-lune{left:27%;top:6%;width:clamp(76px,8vw,120px);rotate:-6deg}
+.cover-montage .cover-deco-crayon{right:31%;bottom:3%;width:clamp(64px,6.6vw,100px);rotate:4deg}
+.cover-montage .cover-deco-lunettes{left:35%;bottom:3%;width:clamp(36px,3.6vw,56px);rotate:-10deg}
+.cover-montage .cover-flower{width:clamp(84px,9vw,136px)!important;height:auto!important}
+.cover-montage .cover-flower,.cover-montage .cover-deco-crayon,.cover-montage .cover-deco-lunettes{display:none!important}
 @media (max-width:700px){
- .cover-montage .cover-deco-coeur{left:2%;top:40%;width:50px}
- .cover-montage .cover-deco-livre{right:2%;left:auto;top:40%;width:52px}
- .cover-montage .cover-deco-etoile{left:auto;right:6%;top:1%;width:46px}
- .cover-montage .cover-deco-lune{left:3%;top:1%;width:44px}
- .cover-montage .cover-deco-note,.cover-montage .cover-deco-crayon,.cover-montage .cover-deco-lunettes{display:none}
+ .cover-montage .cover-deco-coeur{left:1%;top:40%;width:78px}
+ .cover-montage .cover-deco-livre{right:1%;left:auto;top:40%;width:74px}
+ .cover-montage .cover-deco-etoile{left:auto;right:2%;top:-2%;width:58px}
+ .cover-montage .cover-deco-lune{left:2%;top:-2%;width:56px}
+ .cover-montage .cover-deco-crayon,.cover-montage .cover-deco-lunettes{display:none}
 }
 @media (prefers-reduced-motion:no-preference){.cover-montage .cover-deco,.cover-montage .cover-flower{animation-name:bq-st-float!important}}
-@keyframes bq-st-float{0%,100%{translate:0 0}50%{translate:0 -9px}}
+@keyframes bq-st-float{0%,100%{translate:0 0}50%{translate:0 -8px}}

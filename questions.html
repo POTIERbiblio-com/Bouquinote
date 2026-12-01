@@ -9,13 +9,13 @@
 <meta property="og:locale" content="fr_FR">
 <meta property="og:site_name" content="Bouquinote">
 <meta property="og:title" content="Questions des lecteurs · Bouquinote">
-<meta property="og:description" content="Ouvre un livre et lis-le en ligne : lecteur PDF plein écran avec surlignage, annotations, fiches de lecture et journaux.">
+<meta property="og:description" content="Chaque livre a sa FAQ : les questions des lecteurs, les réponses les plus utiles et des pistes de discussion.">
 <meta property="og:url" content="https://potierbiblio-com.github.io/Bouquinote/questions.html">
 <meta property="og:image" content="https://potierbiblio-com.github.io/Bouquinote/images/carnet-video/carnet-jaune.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="css/questions.css?v=1">
+<link rel="stylesheet" href="css/questions.css?v=2">
 </head>
-<body class="page-lecture atelier-page">
+<body class="page-lecture atelier-page page-questions">
 <a class="skip-link" href="#contenu">Aller au contenu</a>
 <div class="site-header" role="banner">
 <a class="brand" href="index.html">Bouquinote</a>
@@ -31,12 +31,12 @@
 </div>
 <div class="site-main" role="main" id="contenu">
 <div class="crumb"><a href="index.html">Accueil</a> / <span aria-current="page">Questions</span></div>
-<header class="bq-q-hero">
- <p class="genres-ruban">La parole aux lecteurs</p>
- <h1>Questions des lecteurs</h1>
- <p class="bq-q-hero-text">Une scène qui t’échappe, une fin qui fait débat, une idée à mettre en pratique ? Pose ta question sur un livre, réponds aux autres. Les plus utiles remontent grâce aux ♡.</p>
- <img class="bq-q-hero-st bq-q-hero-st1" src="images/carnet-illustre/sticker-lettre.svg" alt="" aria-hidden="true">
- <img class="bq-q-hero-st bq-q-hero-st2" src="images/carnet-illustre/sticker-coeur.svg" alt="" aria-hidden="true">
+<header class="bq-q-hero"><span class="bq-rond" aria-hidden="true"></span>
+ <img class="bq-sticker bq-st-q1" src="images/stickers-bq/megaphone.webp" alt="" aria-hidden="true">
+ <img class="bq-sticker bq-st-q2" src="images/stickers-bq/telephone.webp" alt="" aria-hidden="true">
+ <img class="bq-sticker bq-st-q3" src="images/stickers-bq/micro.webp" alt="" aria-hidden="true">
+ <h1><span class="bq-cut">Questions</span> <span class="bq-cut">des</span> <span class="bq-cut">lecteurs</span></h1>
+ <p class="bq-q-hero-text">Chaque livre a sa FAQ. Trouve la tienne, pose ta question, aide les autres lecteurs : les questions les plus demandées remontent en premier.</p>
 </header>
 <section id="questions-hub" aria-label="Toutes les questions"></section>
 <p class="bq-q-more"><a href="lecture.html">Outils de lecture et tutoriels ↗</a></p>
@@ -48,6 +48,6 @@
 </script>
 <script>if("serviceWorker" in navigator)window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));</script><script src="js/quentin-nav.js?v=1" type="module"></script>
 <script src="js/ux.js?v=6" defer></script>
-<script type="module" src="js/questions-lecteurs.js?v=1"></script>
+<script type="module" src="js/questions-lecteurs.js?v=2"></script>
 </body>
 </html>
