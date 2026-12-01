@@ -177,7 +177,7 @@ function prompts(book){
 
 function askForm(book,getItems,onDone){
  const form=el('form','bq-ask');form.id='poser';
- form.append(el('h2','bq-ask-title','Pose ta question'),el('p','bq-q-muted','À propos de « '+book.title+' ». Une question claire = de meilleures réponses.'));
+ form.append(el('h2','bq-ask-title','4 · Pose ta question'),el('p','bq-q-muted','À propos de « '+book.title+' ». Une question claire = de meilleures réponses.'));
  const themeLabel=el('label','', 'Thème');
  const sel=el('select');sel.required=true;
  sel.append(new Option('Choisis un thème',''));
@@ -234,27 +234,36 @@ function sticker(name,cls){const i=el('img','bq-sticker '+cls);i.src='images/sti
 export function mountFaq(host,book){
  host.replaceChildren();
  document.title='FAQ · '+book.title+' · Bouquinote';
- // En-tête collage
- const hero=el('header','bq-faq-hero');
- const pola=el('figure','bq-faq-cover');
- if(book.cover){const img=el('img');img.src=book.cover;img.alt='Couverture de '+book.title;pola.append(img);}else pola.append(el('span','bq-faq-cover-blank',book.title));
- const txt=el('div','bq-faq-head');
- const kick=el('p','bq-qh-label','FAQ du livre');
+ // Bandeau : illustrations en fond, encadré au centre
+ const hero=el('header','bq-banner bq-banner--2 bq-banner--bleu bq-faq-banner');
+ const bg=el('div','bq-banner-bg');bg.setAttribute('aria-hidden','true');
+ for(const n of ['bn-telephone-rose','bn-conversation']){const i=el('img');i.src='images/stickers-bq/'+n+'.webp';i.alt='';bg.append(i);}
+ const card=el('div','bq-banner-card');
+ const head=el('div','bq-faq-headline');
+ if(book.cover){const img=el('img','bq-faq-mini');img.src=book.cover;img.alt='';head.append(img);}
+ const tt=el('div','bq-faq-tt');
+ const kick=el('p','bq-banner-label','FAQ du livre');
  const h1=el('h1','bq-faq-title',book.title);
  const by=el('p','bq-faq-author',book.author||'');
+ tt.append(kick,h1,by);head.append(tt);
  const stats=el('p','bq-faq-stats','Chargement des questions…');
- const go=el('div','bq-faq-go');
+ const go=el('div','bq-banner-actions');
  const ask=el('a','btn','Poser une question');ask.href='#poser';
  const back=el('a','btn secondary','Retour à la fiche');back.href='livre.html?id='+encodeURIComponent(book.id);
  go.append(ask,back);
- txt.append(kick,h1,by,stats,go);
- hero.append(pola,txt);
+ card.append(head,stats,go);hero.append(bg,card);
+ // Sommaire des sections
+ const nav=el('nav','bq-sections');nav.setAttribute('aria-label','Sections de la FAQ');
+ const navItem=(id,num,label)=>{const a=el('a','');a.href='#'+id;a.append(el('span','bq-sec-n',num),document.createTextNode(label));a.onclick=e=>{e.preventDefault();document.getElementById(id)?.scrollIntoView({behavior:'smooth',block:'start'});};return a;};
+ const navEss=navItem('faq-essentiel','1','L’essentiel');
+ nav.append(navEss,navItem('faq-toutes','2','Toutes les questions'),navItem('faq-pistes','3','Pistes de discussion'),navItem('poser','4','Poser ta question'));
  // Blocs
- const essentiel=section('bq-essentiel','L’essentiel','Les questions que les lecteurs se posent le plus, avec la réponse jugée la plus utile.');
+ const essentiel=section('bq-essentiel','1 · L’essentiel','Les questions que les lecteurs se posent le plus, avec la réponse jugée la plus utile.');
  const essList=el('div','bq-faq-list');essentiel.append(essList);essentiel.hidden=true;
- const pistes=section('bq-pistes','Pistes de discussion','Pour un exposé, un club de lecture ou juste pour aller plus loin. Clique pour lancer la discussion.');
+ const pistes=section('bq-pistes','3 · Pistes de discussion','Pour un exposé, un club de lecture ou juste pour aller plus loin. Clique pour lancer la discussion.');
  const pGrid=el('div','bq-pistes-grid');pistes.append(pGrid);
- const all=section('bq-all','Toutes les questions');
+ const all=section('bq-all','2 · Toutes les questions','Classées par les lecteurs : les plus demandées en haut.');
+ essentiel.id='faq-essentiel';pistes.id='faq-pistes';all.id='faq-toutes';
  const tb=tabs([['top','Les plus demandées'],['recent','Récentes'],['open','Sans réponse']],draw);
  const ch=chips(draw);
  const status=el('p','bq-q-muted');status.setAttribute('role','status');
@@ -263,7 +272,7 @@ export function mountFaq(host,book){
  let items=[];
  const form=askForm(book,()=>items,load);
  const formWrap=el('div','bq-ask-wrap');formWrap.append(form);
- host.append(hero,essentiel,all,pistes,formWrap);
+ host.append(hero,nav,essentiel,all,pistes,formWrap);
  ask.onclick=e=>{e.preventDefault();form.scrollIntoView({behavior:'smooth',block:'center'});};
 
  function drawPistes(){
@@ -279,7 +288,7 @@ export function mountFaq(host,book){
  }
  async function drawEssentiel(){
   const top=[...items].filter(q=>q.answers>0&&!q.spoiler).sort(byTop).slice(0,5);
-  essentiel.hidden=!top.length;essList.replaceChildren();
+  essentiel.hidden=!top.length;navEss.hidden=!top.length;essList.replaceChildren();
   for(const q of top){
    const d=el('details','bq-faq-item');const s=el('summary');
    s.append(el('span','bq-faq-q',q.text),el('span','bq-faq-n',(q.likeCount||0)+' lecteur'+((q.likeCount||0)>1?'s':'')+' · '+q.answers+' réponse'+(q.answers>1?'s':'')));

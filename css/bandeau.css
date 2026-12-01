@@ -1,0 +1,28 @@
+/* Bandeau Bouquinote : illustrations en fond + encadré au centre (modèle de la page Lecture) */
+.bq-banner{position:relative;isolation:isolate;display:grid;place-items:center;min-height:clamp(340px,34vw,450px);margin:8px 0 clamp(28px,4vw,44px);padding:clamp(36px,5vw,56px) 16px;overflow:hidden;border-radius:14px;background:#f39cc2 repeating-linear-gradient(-8deg,#f39cc2 0 28px,#ec8fb8 28px 31px)}
+.bq-banner-bg{position:absolute;inset:0;z-index:-1;display:flex}
+.bq-banner-bg img{flex:1 1 0;min-width:0;height:100%;object-fit:cover}
+.bq-banner--3 .bq-banner-bg img:nth-child(1){clip-path:polygon(0 0,100% 0,90% 100%,0 100%);margin-right:-4%}
+.bq-banner--3 .bq-banner-bg img:nth-child(2){clip-path:polygon(10% 0,100% 0,90% 100%,0 100%);margin-right:-4%}
+.bq-banner--3 .bq-banner-bg img:nth-child(3){clip-path:polygon(10% 0,100% 0,100% 100%,0 100%)}
+.bq-banner--2 .bq-banner-bg{justify-content:space-between}
+.bq-banner--2 .bq-banner-bg img{flex:0 0 38%}
+.bq-banner--2 .bq-banner-bg img:nth-child(1){clip-path:polygon(0 0,100% 0,84% 100%,0 100%)}
+.bq-banner--2 .bq-banner-bg img:nth-child(2){clip-path:polygon(16% 0,100% 0,100% 100%,0 100%)}
+.bq-banner-card{position:relative;display:grid;justify-items:center;gap:12px;width:min(100%,560px);padding:clamp(24px,3.5vw,38px) clamp(22px,4vw,46px);background:#f6effb;text-align:center;box-shadow:0 16px 36px #3e203440,0 3px 0 #e3d3ea}
+.bq-banner-label{margin:0;padding:4px 12px;background:#2d1f28;color:#ffd6e7;font:800 .76rem Manrope,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.bq-banner-card h1{margin:0!important;font:700 clamp(2.8rem,6vw,4.4rem)/1 Caveat,'Segoe Print',cursive!important;color:#4a1f3d!important;letter-spacing:0!important}
+.bq-banner-card h1 em{font-style:normal;color:#c2457f}
+.bq-banner-text{margin:0;max-width:40ch;color:#3e2034;font:600 1.02rem/1.5 Manrope,system-ui,sans-serif}
+.bq-banner-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:4px}
+.bq-banner--bleu{background:#a9d3ea repeating-linear-gradient(-8deg,#a9d3ea 0 28px,#9bc9e2 28px 31px)}
+.bq-banner--bleu .bq-banner-card{background:#eef7fc;box-shadow:0 16px 36px #1f3a4a40,0 3px 0 #cfe3ee}
+@media (max-width:700px){
+ .bq-banner{min-height:0;padding:150px 14px 22px}
+ .bq-banner-bg{height:190px;bottom:auto}
+ .bq-banner--3 .bq-banner-bg img:nth-child(3){display:none}
+ .bq-banner--3 .bq-banner-bg img:nth-child(2){clip-path:polygon(10% 0,100% 0,100% 100%,0 100%);margin-right:0}
+ .bq-banner--2 .bq-banner-bg img{flex-basis:50%}
+ .bq-banner-card{padding:22px 18px}
+}
+.bq-banner-actions .btn{display:inline-flex;align-items:center;gap:6px}.bq-banner-actions .bq-ico{width:1em;height:1em}
