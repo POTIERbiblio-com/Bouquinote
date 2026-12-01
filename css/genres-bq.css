@@ -1,28 +1,25 @@
 /* Page Genres aux couleurs de Bouquinote : en-tête illustré, raccourcis, grille aérée */
 .page-genres .site-main{max-width:1240px;margin:0 auto;padding-inline:clamp(14px,3vw,32px)!important;position:relative}
-.page-genres .catalogue-drawer{background:none!important;border:0!important;box-shadow:none!important;padding:0!important;margin:0!important;max-width:none!important;width:auto!important;position:relative}
-.page-genres .catalogue-drawer::before,.page-genres .catalogue-drawer::after{display:none!important}
-.page-genres .drawer-spines{display:none!important}
+.page-genres .catalogue-drawer{position:relative;max-width:none!important;width:auto!important}
 
-/* En-tête illustré */
-.genres-hero{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);align-items:center;gap:clamp(16px,4vw,48px);min-height:clamp(320px,34vw,430px);margin:6px calc(50% - 50vw) 0;padding:clamp(24px,4vw,48px) max(5vw,20px);background:radial-gradient(ellipse at 30% 40%,#fdf3f8 0,#f6dce9 60%,#efcfe0);overflow:hidden}
-.genres-hero-text{position:relative;z-index:2;max-width:520px}
-.genres-ruban{display:inline-block;margin:0 0 10px;padding:.3rem 1rem .35rem;font:700 clamp(1.15rem,2.2vw,1.4rem)/1.1 Caveat,'Segoe Print',cursive;color:#6b2c55;background:repeating-linear-gradient(-45deg,#fbd3e5 0 10px,#fde4ef 10px 20px);border-radius:4px;rotate:-2.5deg;box-shadow:0 3px 8px #5f2c4b1f}
-.page-genres .genres-hero h1{margin:0!important;font-size:clamp(3rem,8vw,5.6rem)!important;line-height:.95!important;color:#4a1f3d!important}
-.genres-accroche{margin:.7rem 0 0;font:700 clamp(1.4rem,2.8vw,1.9rem)/1.2 Caveat,'Segoe Print',cursive;color:#4a1f3d;text-wrap:balance}
+/* En-tête : l'ancienne étiquette « L'index des genres », aérée */
+.page-genres .catalogue-drawer{background:#f2e8f7 url("../images/atelier/tache-papier.svg") center/cover!important;border-radius:28px!important;padding:clamp(22px,5vw,56px)!important;margin:8px 0 0!important;box-shadow:0 14px 34px #5f2c4b14!important}
+.page-genres .drawer-label{display:flex!important;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 32px;padding:clamp(20px,3.5vw,36px) clamp(20px,4vw,44px)!important;background:#fff8fb!important;border:0!important;border-radius:24px!important;rotate:-1deg;transform:none!important;box-shadow:0 10px 24px #5f2c4b17!important;position:relative}
+.page-genres .drawer-label::before{display:block!important;content:""!important;position:absolute;top:-12px;left:50%;width:140px;height:26px;translate:-50% 0;rotate:2deg;background:repeating-linear-gradient(45deg,#f4b3d1d9 0 10px,#fbd5e6d9 10px 20px)!important;border-radius:3px}
+.page-genres .drawer-label h1{margin:.2rem 0 0!important;font-size:clamp(2.6rem,6.5vw,4.6rem)!important;line-height:1!important;color:#4a1f3d!important}
+.page-genres .drawer-label h1 .artist-word{font:inherit!important;color:inherit!important;transform:none!important}
+.genres-ruban{display:inline-block;margin:0 0 6px;padding:.3rem 1rem .35rem;font:700 clamp(1.1rem,2vw,1.35rem)/1.1 Caveat,'Segoe Print',cursive;color:#6b2c55;background:repeating-linear-gradient(-45deg,#fbd3e5 0 10px,#fde4ef 10px 20px);border-radius:4px;rotate:-2.5deg}
+.genres-accroche{margin:.6rem 0 0;font:700 clamp(1.3rem,2.5vw,1.7rem)/1.2 Caveat,'Segoe Print',cursive;color:#4a1f3d}
 .genres-accroche mark{color:inherit;background:linear-gradient(100deg,#ffe36e00 2%,#ffe36ecc 6%,#ffd84d 60%,#ffe36e99 96%,#ffe36e00) no-repeat 0 72%/100% 46%;border-radius:4px}
-.genres-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:clamp(18px,3vw,28px)}
-.page-genres .genres-actions .edition-button{display:inline-flex!important;align-items:center;gap:.5em;min-height:48px;padding:0 1.4em!important;background:#7a3560!important;color:#fff!important;font-weight:800;text-decoration:none;border-radius:999px!important}
-.page-genres .genres-actions .bq-soft-btn{display:inline-flex!important;align-items:center;min-height:46px;padding:0 1.25em!important;border-radius:999px!important;background:#fff8fbee!important;color:#7a3560!important;border:2px solid #e6b9cf!important;font-weight:800!important;text-decoration:none!important;box-shadow:0 5px 0 #efcadb,0 8px 16px #5f2c4b1a!important}
-.page-genres .genres-actions .bq-soft-btn::before,.page-genres .genres-actions .bq-soft-btn::after{display:none!important}
-.genres-art{position:relative;margin:0;height:100%;min-height:300px}
-.genres-art img{position:absolute;display:block}
-.ga-shelf{right:2%;top:4%;width:62%;height:80%;object-fit:cover;border-radius:46% 46% 18px 18px;box-shadow:0 18px 36px #5f2c4b2e}
-.ga-room{left:0;bottom:2%;width:46%;height:58%;object-fit:cover;border:10px solid #fff;border-bottom-width:34px;rotate:-5deg;box-shadow:0 14px 30px #5f2c4b33}
-.ga-reader{left:34%;bottom:-4%;height:86%;width:auto;filter:drop-shadow(0 10px 14px #5f2c4b33)}
-.ga-books{right:0;bottom:0;width:30%}
-.ga-st{width:clamp(34px,4vw,54px);filter:drop-shadow(0 4px 6px #5f2c4b26)}
-.ga-st1{left:6%;top:4%}.ga-st2{right:4%;top:2%}.ga-st3{left:44%;top:0}.ga-st4{right:64%;bottom:62%}
+.page-genres .drawer-search{display:flex!important;flex-direction:column;align-items:stretch;gap:12px;margin:0!important}
+.page-genres .drawer-search a{display:inline-flex!important;align-items:center;justify-content:center;gap:.5em;min-height:48px;padding:0 1.4em!important;border-radius:999px!important;font-weight:800!important;text-decoration:none!important;white-space:nowrap}
+.page-genres .drawer-search a:first-child{background:#7a3560!important;color:#fff!important;border:0!important;box-shadow:inset 0 -4px 0 #00000026,0 8px 18px #5f2c4b33!important}
+.page-genres .drawer-search a.bq-soft-btn{background:#fff!important;color:#7a3560!important;border:2px solid #e6b9cf!important;box-shadow:0 5px 0 #efcadb!important}
+.page-genres .drawer-search a::before,.page-genres .drawer-search a::after{display:none!important}
+.page-genres .drawer-spines{display:block!important;position:absolute!important;left:-34px;top:clamp(190px,22vw,260px);width:64px!important;height:auto!important;margin:0!important;rotate:-4deg;transform:none!important;opacity:1!important;filter:drop-shadow(0 8px 10px #5f2c4b26);z-index:2}
+@media (max-width:1000px){.page-genres .drawer-spines{display:none!important}}
+@media (prefers-reduced-motion:no-preference){.genres-accroche mark{background-size:0% 46%;animation:bq-highlight .9s 1s cubic-bezier(.6,0,.3,1) forwards}}
+@media (max-width:760px){.page-genres .drawer-label{flex-direction:column;align-items:stretch;text-align:center;rotate:0deg}.page-genres .drawer-search{flex-direction:row;flex-wrap:wrap;justify-content:center}}
 
 /* Raccourcis */
 .genres-jump{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:clamp(22px,4vw,34px) auto 0;max-width:1000px}
@@ -56,17 +53,8 @@
 .page-genres .catalogue-drawer>p:last-child,.page-genres .drawer-note{font:700 1.4rem Caveat,cursive;color:#a24b78;text-align:center;margin-top:40px}
 
 @media (prefers-reduced-motion:no-preference){
- .ga-st{animation:bq-float 5.5s ease-in-out infinite}.ga-st2{animation-delay:-2s}.ga-st3{animation-delay:-3.5s}.ga-st4{animation-delay:-1s}
- .ga-reader{animation:bq-sway 6s ease-in-out infinite}
- .genres-accroche mark{background-size:0% 46%;animation:bq-highlight .9s 1s cubic-bezier(.6,0,.3,1) forwards}
 }
 @media (max-width:760px){
- .genres-hero{grid-template-columns:minmax(0,1fr);text-align:center;padding-bottom:0}
- .genres-hero-text{margin:0 auto}
- .genres-actions{justify-content:center}
- .genres-art{min-height:240px;margin:0 -20px}
- .ga-shelf{right:4%;width:56%;height:84%}
- .ga-room{width:44%;height:62%;left:2%}
  .genres-jump{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;padding:4px 2px 10px;scrollbar-width:none;margin-inline:-14px;padding-inline:14px}
  .genres-jump::-webkit-scrollbar{display:none}
  .genres-jump a{flex:none}
@@ -78,3 +66,4 @@
  .page-genres .tile.genre-plate .plate-label strong{flex:1;min-width:0}
  .page-genres .tile.genre-plate .plate-arrow{width:28px;height:28px}
 }
+@media (min-width:1000px){.page-genres .ticket-index:has(>li:nth-child(4):last-child){grid-template-columns:repeat(4,minmax(0,1fr))!important}.page-genres .ticket-index:has(>li:nth-child(3):last-child){grid-template-columns:repeat(3,minmax(0,1fr))!important}}
