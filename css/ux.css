@@ -170,3 +170,8 @@ body.ux-immersive .ux-help{display:none}
 body.page-accueil .cover-lettering h1#cover-title{white-space:nowrap!important}
 @media(max-width:600px){body.page-accueil .cover-lettering h1#cover-title{font-size:11.2vw!important;letter-spacing:-.01em!important}}
 @media(min-width:601px){body.page-accueil .cover-lettering h1#cover-title{font-size:clamp(3rem,6vw,5.8rem)!important}}
+/* Accueil : illustration pleine largeur, sans encadré ni ovale */
+.page-accueil{overflow-x:clip}
+.page-accueil .cover-affiche{width:100vw;max-width:none;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);border:0!important;border-radius:0!important;box-shadow:none!important}
+.page-accueil .cover-affiche::before{display:none}
+.page-accueil .cover-promise{display:block;margin:.6rem auto .4rem;padding:0;background:none;box-shadow:none;border-radius:0;font-size:clamp(1.05rem,2.3vw,1.35rem);font-weight:700;color:#4a1f3d;text-shadow:0 0 12px #fff,0 0 4px #fff,0 0 2px #fff}
