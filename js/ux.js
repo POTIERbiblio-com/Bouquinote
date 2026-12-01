@@ -76,7 +76,7 @@
 
 
   // 7. Repères pour les nouveaux visiteurs
-  const hints={'index.html':'Page d’accueil','genres.html':'Parcourir les livres par genre et sous-genre','lecture.html':'Ouvrir un livre et retrouver tes outils de lecture','mes-livres.html':'Rechercher un livre par titre, auteur ou thème','critiques.html':'Lire et écrire des critiques','demander-un-livre.html':'Suggérer un livre qui manque','mon-espace.html':'Tes surlignages, fiches, listes et ton compte'};
+  const hints={'index.html':'Page d’accueil','genres.html':'Parcourir les livres par genre et sous-genre','questions.html':'Les questions des lecteurs sur les livres','lecture.html':'Ouvrir un livre et retrouver tes outils de lecture','mes-livres.html':'Rechercher un livre par titre, auteur ou thème','critiques.html':'Lire et écrire des critiques','demander-un-livre.html':'Suggérer un livre qui manque','mon-espace.html':'Tes surlignages, fiches, listes et ton compte'};
   document.querySelectorAll('.site-nav a').forEach(link=>{const key=(link.getAttribute('href')||'').split(/[?#]/)[0];if(hints[key]&&!link.title)link.title=hints[key];});
   const help=document.createElement('a');
   help.className='ux-help';help.href='ressources.html#tutoriels-du-site';

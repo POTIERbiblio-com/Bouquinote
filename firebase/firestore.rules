@@ -63,6 +63,60 @@ service cloud.firestore {
       allow get: if request.auth != null && request.auth.uid == uid;
       allow list, create, update, delete: if false;
     }
+    // Questions des lecteurs (FAQ par livre) : lecture publique, écriture par les comptes connectés.
+    function signedIn() { return request.auth != null; }
+    function moderator() {
+      return signedIn() && request.auth.token.email == 'quentinmorel1912@gmail.com' && request.auth.token.email_verified == true;
+    }
+    function cleanText(t, minSize, maxSize) { return t is string && t.size() >= minSize && t.size() <= maxSize; }
+    function likeDelta(path) {
+      return request.resource.data.diff(resource.data).affectedKeys().hasOnly(['likeCount']) && (
+        (request.resource.data.likeCount == resource.data.likeCount + 1 &&
+          !exists(path) && existsAfter(path)) ||
+        (request.resource.data.likeCount == resource.data.likeCount - 1 &&
+          exists(path) && !existsAfter(path)));
+    }
+    match /book_questions/{qid} {
+      allow get, list: if true;
+      allow create: if signedIn() &&
+        request.resource.data.keys().hasOnly(['bookId','bookTitle','theme','text','spoiler','authorUid','authorName','likeCount','createdAt']) &&
+        cleanText(request.resource.data.bookId, 1, 120) &&
+        cleanText(request.resource.data.bookTitle, 1, 200) &&
+        request.resource.data.theme in ['comprendre','personnages','idees','fin','style','pratique','contexte','conseils'] &&
+        cleanText(request.resource.data.text, 8, 400) &&
+        request.resource.data.spoiler is bool &&
+        request.resource.data.authorUid == request.auth.uid &&
+        cleanText(request.resource.data.authorName, 1, 80) &&
+        request.resource.data.likeCount == 0 &&
+        request.resource.data.createdAt == request.time;
+      allow update: if signedIn() &&
+        likeDelta(/databases/$(database)/documents/book_questions/$(qid)/likes/$(request.auth.uid));
+      allow delete: if signedIn() && (resource.data.authorUid == request.auth.uid || moderator());
+      match /likes/{uid} {
+        allow get: if signedIn() && request.auth.uid == uid;
+        allow create: if signedIn() && request.auth.uid == uid && getAfter(/databases/$(database)/documents/book_questions/$(qid)).data.likeCount == get(/databases/$(database)/documents/book_questions/$(qid)).data.likeCount + 1;
+        allow delete: if signedIn() && request.auth.uid == uid && getAfter(/databases/$(database)/documents/book_questions/$(qid)).data.likeCount == get(/databases/$(database)/documents/book_questions/$(qid)).data.likeCount - 1;
+      }
+      match /answers/{aid} {
+        allow get, list: if true;
+        allow create: if signedIn() &&
+          exists(/databases/$(database)/documents/book_questions/$(qid)) &&
+          request.resource.data.keys().hasOnly(['text','authorUid','authorName','likeCount','createdAt']) &&
+          cleanText(request.resource.data.text, 2, 1500) &&
+          request.resource.data.authorUid == request.auth.uid &&
+          cleanText(request.resource.data.authorName, 1, 80) &&
+          request.resource.data.likeCount == 0 &&
+          request.resource.data.createdAt == request.time;
+        allow update: if signedIn() &&
+          likeDelta(/databases/$(database)/documents/book_questions/$(qid)/answers/$(aid)/likes/$(request.auth.uid));
+        allow delete: if signedIn() && (resource.data.authorUid == request.auth.uid || moderator());
+        match /likes/{uid} {
+          allow get: if signedIn() && request.auth.uid == uid;
+          allow create: if signedIn() && request.auth.uid == uid && getAfter(/databases/$(database)/documents/book_questions/$(qid)/answers/$(aid)).data.likeCount == get(/databases/$(database)/documents/book_questions/$(qid)/answers/$(aid)).data.likeCount + 1;
+          allow delete: if signedIn() && request.auth.uid == uid && getAfter(/databases/$(database)/documents/book_questions/$(qid)/answers/$(aid)).data.likeCount == get(/databases/$(database)/documents/book_questions/$(qid)/answers/$(aid)).data.likeCount - 1;
+        }
+      }
+    }
     match /{document=**} { allow read, write: if false; }
   }
 }
