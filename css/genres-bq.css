@@ -1,0 +1,80 @@
+/* Page Genres aux couleurs de Bouquinote : en-tête illustré, raccourcis, grille aérée */
+.page-genres .site-main{max-width:1240px;margin:0 auto;padding-inline:clamp(14px,3vw,32px)!important;position:relative}
+.page-genres .catalogue-drawer{background:none!important;border:0!important;box-shadow:none!important;padding:0!important;margin:0!important;max-width:none!important;width:auto!important;position:relative}
+.page-genres .catalogue-drawer::before,.page-genres .catalogue-drawer::after{display:none!important}
+.page-genres .drawer-spines{display:none!important}
+
+/* En-tête illustré */
+.genres-hero{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);align-items:center;gap:clamp(16px,4vw,48px);min-height:clamp(320px,34vw,430px);margin:6px calc(50% - 50vw) 0;padding:clamp(24px,4vw,48px) max(5vw,20px);background:radial-gradient(ellipse at 30% 40%,#fdf3f8 0,#f6dce9 60%,#efcfe0);overflow:hidden}
+.genres-hero-text{position:relative;z-index:2;max-width:520px}
+.genres-ruban{display:inline-block;margin:0 0 10px;padding:.3rem 1rem .35rem;font:700 clamp(1.15rem,2.2vw,1.4rem)/1.1 Caveat,'Segoe Print',cursive;color:#6b2c55;background:repeating-linear-gradient(-45deg,#fbd3e5 0 10px,#fde4ef 10px 20px);border-radius:4px;rotate:-2.5deg;box-shadow:0 3px 8px #5f2c4b1f}
+.page-genres .genres-hero h1{margin:0!important;font-size:clamp(3rem,8vw,5.6rem)!important;line-height:.95!important;color:#4a1f3d!important}
+.genres-accroche{margin:.7rem 0 0;font:700 clamp(1.4rem,2.8vw,1.9rem)/1.2 Caveat,'Segoe Print',cursive;color:#4a1f3d;text-wrap:balance}
+.genres-accroche mark{color:inherit;background:linear-gradient(100deg,#ffe36e00 2%,#ffe36ecc 6%,#ffd84d 60%,#ffe36e99 96%,#ffe36e00) no-repeat 0 72%/100% 46%;border-radius:4px}
+.genres-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:clamp(18px,3vw,28px)}
+.page-genres .genres-actions .edition-button{display:inline-flex!important;align-items:center;gap:.5em;min-height:48px;padding:0 1.4em!important;background:#7a3560!important;color:#fff!important;font-weight:800;text-decoration:none;border-radius:999px!important}
+.page-genres .genres-actions .bq-soft-btn{display:inline-flex!important;align-items:center;min-height:46px;padding:0 1.25em!important;border-radius:999px!important;background:#fff8fbee!important;color:#7a3560!important;border:2px solid #e6b9cf!important;font-weight:800!important;text-decoration:none!important;box-shadow:0 5px 0 #efcadb,0 8px 16px #5f2c4b1a!important}
+.page-genres .genres-actions .bq-soft-btn::before,.page-genres .genres-actions .bq-soft-btn::after{display:none!important}
+.genres-art{position:relative;margin:0;height:100%;min-height:300px}
+.genres-art img{position:absolute;display:block}
+.ga-shelf{right:2%;top:4%;width:62%;height:80%;object-fit:cover;border-radius:46% 46% 18px 18px;box-shadow:0 18px 36px #5f2c4b2e}
+.ga-room{left:0;bottom:2%;width:46%;height:58%;object-fit:cover;border:10px solid #fff;border-bottom-width:34px;rotate:-5deg;box-shadow:0 14px 30px #5f2c4b33}
+.ga-reader{left:34%;bottom:-4%;height:86%;width:auto;filter:drop-shadow(0 10px 14px #5f2c4b33)}
+.ga-books{right:0;bottom:0;width:30%}
+.ga-st{width:clamp(34px,4vw,54px);filter:drop-shadow(0 4px 6px #5f2c4b26)}
+.ga-st1{left:6%;top:4%}.ga-st2{right:4%;top:2%}.ga-st3{left:44%;top:0}.ga-st4{right:64%;bottom:62%}
+
+/* Raccourcis */
+.genres-jump{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:clamp(22px,4vw,34px) auto 0;max-width:1000px}
+.genres-jump a{display:inline-flex;align-items:center;min-height:42px;padding:0 16px;border-radius:999px;background:#fff8fb;border:2px solid #f1d6e3;color:#5f2c4b;font-weight:800;font-size:.95rem;text-decoration:none;transition:transform .25s cubic-bezier(.3,1.6,.5,1),border-color .2s,background .2s}
+.genres-jump a:hover,.genres-jump a:focus-visible{transform:translateY(-3px) rotate(-1deg);border-color:#e0478a;background:#ffd6e7}
+
+/* Familles et grille */
+.page-genres .genre-family{position:relative;margin:clamp(40px,7vw,72px) 0 0!important;padding:0!important;background:none!important;border:0!important}
+.page-genres .genre-family h2{display:flex;align-items:center;gap:12px;margin:0 0 18px!important;font-family:Caveat,'Segoe Print',cursive!important;font-weight:700!important;font-size:clamp(2rem,4.4vw,2.8rem)!important;letter-spacing:0!important;color:#5f2c4b!important}
+.page-genres .genre-family h2::after{content:"";flex:1;height:2px;background:repeating-linear-gradient(90deg,#e6b9cf 0 10px,transparent 10px 18px);border-radius:2px}
+.page-genres .ticket-index{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(min(250px,100%),1fr))!important;gap:clamp(18px,3vw,30px)!important;margin:0!important;padding:0!important;list-style:none}
+.page-genres .index-ticket{margin:0!important;width:auto!important;max-width:none!important;transform:none!important;rotate:0deg;grid-column:auto!important}
+.page-genres .index-ticket:nth-child(3n+1){rotate:-1.2deg}.page-genres .index-ticket:nth-child(3n+2){rotate:1deg}.page-genres .index-ticket:nth-child(3n){rotate:-.4deg}
+.page-genres .index-ticket::before,.page-genres .index-ticket::after{display:none!important}
+.page-genres .tile.genre-plate{position:relative;display:block!important;aspect-ratio:4/3.4;padding:12px 12px 56px!important;border-radius:22px!important;background:#fff!important;border:0!important;box-shadow:0 12px 26px #5f2c4b1f!important;overflow:visible!important;text-decoration:none!important;transition:transform .3s cubic-bezier(.3,1.6,.5,1),box-shadow .3s}
+.page-genres .tile.genre-plate::before{content:"";position:absolute;top:-10px;left:50%;width:110px;height:24px;translate:-50% 0;rotate:-3deg;background:repeating-linear-gradient(45deg,#f4b3d1d9 0 10px,#fbd5e6d9 10px 20px);border-radius:3px;z-index:3}
+.page-genres .tile.genre-plate::after{display:none!important}
+.page-genres .tile.genre-plate>img{display:block;width:100%!important;height:100%!important;max-height:none!important;object-fit:cover;border-radius:14px!important;margin:0!important;border:0!important;box-shadow:none!important;transform:none!important}
+.page-genres .tile.genre-plate .plate-label{position:absolute!important;left:16px;right:16px;bottom:12px;top:auto!important;display:flex!important;align-items:center;justify-content:space-between;gap:8px;margin:0!important;padding:0!important;background:none!important;transform:none!important}
+.page-genres .tile.genre-plate .plate-label strong,.page-genres .tile.genre-plate .white-highlight{font:700 1.15rem/1.15 'DynaPuff',system-ui,sans-serif!important;color:#4a1f3d!important;background:none!important;box-shadow:none!important;padding:0!important;text-transform:none!important;letter-spacing:-.01em!important}
+.page-genres .tile.genre-plate .plate-arrow{display:grid!important;place-items:center;flex:none;width:34px;height:34px;border-radius:50%;background:#7a3560;color:#fff!important;font-size:0!important}
+.page-genres .tile.genre-plate .plate-arrow::before{content:"";width:14px;height:14px;background:#fff;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12h13M13 6l6 6-6 6' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12h13M13 6l6 6-6 6' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat}
+.page-genres .tile.genre-plate:hover,.page-genres .tile.genre-plate:focus-visible{transform:translateY(-6px) rotate(1deg);box-shadow:0 20px 34px #5f2c4b33!important}
+.page-genres .tile.genre-plate .genre-count,.page-genres .tile.genre-plate [class*="count"]{z-index:4}
+
+/* Décor de fond autour de la page */
+.page-genres .catalogue-drawer>.genre-family:nth-of-type(1)::before,.page-genres .catalogue-drawer>.genre-family:nth-of-type(2)::before,.page-genres .catalogue-drawer>.genre-family:nth-of-type(3)::before{content:"";position:absolute;width:clamp(40px,5vw,70px);aspect-ratio:1;background:center/contain no-repeat;pointer-events:none;opacity:.9}
+.page-genres .catalogue-drawer>.genre-family:nth-of-type(1)::before{background-image:url(../images/carnet-illustre/sticker-livre.svg);right:-6px;top:-18px;rotate:12deg}
+.page-genres .catalogue-drawer>.genre-family:nth-of-type(2)::before{background-image:url(../images/carnet-illustre/sticker-loupe.svg);right:-6px;top:-18px;rotate:-10deg}
+.page-genres .catalogue-drawer>.genre-family:nth-of-type(3)::before{background-image:url(../images/carnet-illustre/sticker-boussole.svg);right:-6px;top:-18px;rotate:8deg}
+.page-genres .catalogue-drawer>p:last-child,.page-genres .drawer-note{font:700 1.4rem Caveat,cursive;color:#a24b78;text-align:center;margin-top:40px}
+
+@media (prefers-reduced-motion:no-preference){
+ .ga-st{animation:bq-float 5.5s ease-in-out infinite}.ga-st2{animation-delay:-2s}.ga-st3{animation-delay:-3.5s}.ga-st4{animation-delay:-1s}
+ .ga-reader{animation:bq-sway 6s ease-in-out infinite}
+ .genres-accroche mark{background-size:0% 46%;animation:bq-highlight .9s 1s cubic-bezier(.6,0,.3,1) forwards}
+}
+@media (max-width:760px){
+ .genres-hero{grid-template-columns:minmax(0,1fr);text-align:center;padding-bottom:0}
+ .genres-hero-text{margin:0 auto}
+ .genres-actions{justify-content:center}
+ .genres-art{min-height:240px;margin:0 -20px}
+ .ga-shelf{right:4%;width:56%;height:84%}
+ .ga-room{width:44%;height:62%;left:2%}
+ .genres-jump{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;padding:4px 2px 10px;scrollbar-width:none;margin-inline:-14px;padding-inline:14px}
+ .genres-jump::-webkit-scrollbar{display:none}
+ .genres-jump a{flex:none}
+ .page-genres .ticket-index{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:16px 12px!important}
+ .page-genres .tile.genre-plate{padding:8px 8px 52px!important;aspect-ratio:auto}
+ .page-genres .tile.genre-plate>img{aspect-ratio:1/1;height:auto!important}
+ .page-genres .tile.genre-plate .plate-label{left:10px;right:8px;bottom:8px}
+ .page-genres .tile.genre-plate .plate-label strong,.page-genres .tile.genre-plate .white-highlight{font-size:.88rem!important;overflow-wrap:anywhere}
+ .page-genres .tile.genre-plate .plate-label strong{flex:1;min-width:0}
+ .page-genres .tile.genre-plate .plate-arrow{width:28px;height:28px}
+}
