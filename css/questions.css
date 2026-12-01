@@ -213,3 +213,78 @@
  .bq-near{margin-top:-10px}
  .bq-teaser .bq-banner-label{justify-self:center}.bq-teaser-more{justify-content:center}
 }
+
+/* ---- v7 : pages séparées + illustrations autour ---- */
+.bq-block{position:relative}
+.bq-deco{position:absolute;margin:0;pointer-events:none;z-index:2}
+.bq-deco img{display:block;width:100%;height:auto}
+.bq-deco-rond{top:-34px;right:clamp(12px,3vw,32px);width:clamp(86px,10vw,120px);aspect-ratio:1}
+.bq-deco-rond img{width:100%;height:100%;object-fit:cover;border-radius:50%;border:5px solid #fff;box-shadow:0 10px 22px #5f2c4b2e;outline:3px solid #f7b5cf;outline-offset:3px}
+.bq-deco-cut{top:-58px;right:clamp(4px,2vw,24px);width:clamp(110px,12vw,150px)}
+.bq-deco-cut::before{content:"";position:absolute;left:8%;right:8%;bottom:6%;aspect-ratio:1;border-radius:50%;background:#ffd84d;z-index:-1}
+.bq-essentiel .bq-block-sub,.bq-all .bq-block-sub,.bq-pistes .bq-block-sub,.bq-answers-block .bq-block-sub{padding-right:clamp(90px,12vw,150px)}
+.bq-cta{display:flex;align-items:center;gap:clamp(18px,4vw,40px);background:#fdeaf2;overflow:visible}
+.bq-deco-cta{position:static;flex:none;width:clamp(110px,14vw,170px);aspect-ratio:1}
+.bq-deco-cta img{width:100%;height:100%;object-fit:cover;border-radius:50%;border:6px solid #fff;box-shadow:0 12px 26px #5f2c4b2e}
+.bq-cta-text{display:grid;gap:8px;justify-items:start}
+.bq-cta-title{margin:0!important;font:700 clamp(1.8rem,3.5vw,2.4rem)/1.05 Caveat,'Segoe Print',cursive!important;color:#2d1f28!important}
+.bq-cta-text p{margin:0;color:#5a3550}
+/* liste des questions (liens vers leur page) */
+.bq-qlink-list{display:grid;gap:12px}
+.bq-qlink{position:relative;padding:16px 18px;background:#fff;border-radius:12px;box-shadow:0 2px 0 #eadbd2,0 8px 18px #5f2c4b10;transition:transform .2s,box-shadow .2s}
+.bq-qlink:hover{transform:translateY(-2px);box-shadow:0 2px 0 #eadbd2,0 14px 26px #5f2c4b1c}
+.bq-qlink-a{color:#3e2034;text-decoration:none}
+.bq-qlink-a::after{content:"";position:absolute;inset:0;border-radius:12px}
+.bq-qlink .bq-like{position:relative;z-index:1}
+.bq-qlink.has-spoiler .bq-qlink-a{color:#a0285f}
+.bq-qlink-foot{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:10px}
+.bq-qlink-n{color:#7b5a6d;font-weight:700;font-size:.86rem}
+.bq-qlink-go{margin-left:auto;color:#7a3560;font-weight:800;font-size:.88rem}
+/* pages question et poser */
+.bq-back{display:inline-flex;align-items:center;min-height:38px;margin:6px 0 14px;padding:0 14px;border-radius:999px;background:#fff;color:#4a1f3d;font:800 .88rem Manrope,system-ui,sans-serif;text-decoration:none;box-shadow:inset 0 0 0 2px #cfe3ee}
+.bq-page-head{position:relative;margin:0 0 22px;padding:clamp(22px,3vw,34px);background:#cfe6f2;border-radius:16px;overflow:hidden}
+.bq-page-head::after{content:"";position:absolute;right:-70px;bottom:-110px;width:260px;aspect-ratio:1;border-radius:50%;background:#f7b5cf}
+.bq-page-head>*{position:relative;z-index:1}
+.bq-page-title{margin:10px 0 6px!important;font:700 clamp(2.6rem,6vw,3.8rem)/1 Caveat,'Segoe Print',cursive!important;color:#2d1f28!important}
+.bq-page-sub{margin:0;max-width:52ch;color:#2d3f4f}
+.bq-banner-label{display:inline-block}
+.bq-ask-grid{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:clamp(18px,3vw,32px);align-items:start}
+.bq-ask-panel{background:#fdeaf2}
+.bq-ask-panel .bq-ask{padding:0;background:none;box-shadow:none}
+.bq-login-note{margin:0 0 14px;padding:10px 14px;background:#fff;border-radius:10px;font-weight:600}
+.bq-login-note a{color:#7a3560;font-weight:800}
+.bq-ask-aside{display:grid;gap:18px;justify-items:center}
+.bq-deco-big{position:static;width:220px;aspect-ratio:1}
+.bq-deco-big img{width:100%;height:100%;object-fit:cover;border-radius:50%;border:8px solid #fff;box-shadow:0 14px 30px #5f2c4b2e;outline:3px solid #f7b5cf;outline-offset:4px}
+.bq-tips{padding:18px 20px;background:#fffdf9;border-radius:14px;box-shadow:0 8px 20px #5f2c4b12}
+.bq-tips h2{margin:0 0 8px!important;font:700 1.7rem/1 Caveat,'Segoe Print',cursive!important;color:#2d1f28!important}
+.bq-tips ul{margin:0;padding-left:18px;display:grid;gap:6px;color:#4a3346}
+.bq-qpage-head{position:relative;display:grid;grid-template-columns:1fr clamp(150px,18vw,220px);align-items:end;gap:20px;margin:0 0 clamp(26px,4vw,40px);padding:clamp(22px,3.5vw,38px) clamp(22px,4vw,40px) 0;background:#cfe6f2;border-radius:16px;overflow:hidden}
+.bq-qpage-text{padding-bottom:clamp(22px,3.5vw,36px);display:grid;gap:10px;justify-items:start}
+.bq-qpage-title{margin:0!important;font:800 clamp(1.5rem,3.2vw,2.2rem)/1.25 Manrope,system-ui,sans-serif!important;color:#2d1f28!important;letter-spacing:-.01em!important}
+.bq-qpage-head.has-spoiler .bq-qpage-title{filter:blur(7px);user-select:none}
+.bq-deco-head{position:relative;align-self:end;width:100%}
+.bq-deco-head::before{content:"";position:absolute;left:4%;right:4%;bottom:0;aspect-ratio:1;border-radius:50%;background:#f7b5cf;z-index:-1}
+.bq-answers-page{margin:0;padding:0;border:0;gap:12px}
+.bq-answers-page .bq-answer{padding:16px 18px;border-radius:12px;box-shadow:0 2px 0 #eadbd2}
+.bq-answers-page .bq-answer-form{margin-top:10px;padding:16px;background:#fdeaf2;border-radius:12px}
+.bq-answers-block{background:#fffdf9}
+.bq-more{background:#eef7fc}
+.bq-more .btn{margin-top:16px}
+@media (max-width:760px){
+ .bq-ask-grid{grid-template-columns:1fr}
+ .bq-ask-aside{order:-1;grid-template-columns:110px 1fr;align-items:center;justify-items:start}
+ .bq-deco-big{width:110px}
+ .bq-qpage-head{grid-template-columns:1fr 110px}
+ .bq-deco-rond{width:70px;top:-26px}.bq-deco-cut{width:96px;top:-40px}
+ .bq-essentiel .bq-block-sub,.bq-all .bq-block-sub,.bq-pistes .bq-block-sub,.bq-answers-block .bq-block-sub{padding-right:0}
+ .bq-block-title{padding-right:80px}
+ .bq-cta{flex-direction:column;text-align:center}.bq-cta-text{justify-items:center}
+}
+.bq-like{white-space:nowrap}
+@media (max-width:760px){
+ .bq-qpage-head{grid-template-columns:1fr;padding-top:22px}
+ .bq-deco-head{position:absolute;top:14px;right:10px;width:84px}
+ .bq-qpage-text>.bq-banner-label{margin-right:90px}
+ .bq-qpage-title{padding-right:70px}
+}
