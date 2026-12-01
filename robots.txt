@@ -1,4 +1,4 @@
 User-agent: *
-Allow: /Bouquinote/
-Sitemap: https://potierbiblio-com.github.io/Bouquinote/sitemap.xml
-Sitemap: https://potierbiblio-com.github.io/Bouquinote/sitemap.txt
+Allow: /Lecture-Entre-Les-Lignes/
+Sitemap: https://potierbiblio-com.github.io/Lecture-Entre-Les-Lignes/sitemap.xml
+Sitemap: https://potierbiblio-com.github.io/Lecture-Entre-Les-Lignes/sitemap.txt
