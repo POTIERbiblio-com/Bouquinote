@@ -4008,5 +4008,57 @@
     "pendingPdf": true,
     "plannedAccessLevel": 2,
     "pdfSha256": "ede7869ae1483725f32f2e79aaa20752c543722e3184178ed0f1e1cd6abde24e"
+  },
+  {
+    "id": "dec2026-stephen-king-si-ca-saigne",
+    "title": "Si ça saigne",
+    "author": "Stephen King",
+    "genre": "fiction",
+    "sub": 7,
+    "year": "2020",
+    "summary": "Quatre nouvelles abordent à leur manière le prix d’un désir et ce qui continue de vivre après une mort. Un garçon téléphone à un ami défunt, un inconnu salue la fin d’un monde, Holly Gibney enquête sur un journaliste et un écrivain en panne d’inspiration accepte un marché inquiétant.",
+    "presentation": "Quatre nouvelles abordent à leur manière le prix d’un désir et ce qui continue de vivre après une mort. Un garçon téléphone à un ami défunt, un inconnu salue la fin d’un monde, Holly Gibney enquête sur un journaliste et un écrivain en panne d’inspiration accepte un marché inquiétant.",
+    "edition": {
+      "language": "Français",
+      "publisher": "Albin Michel",
+      "year": "2021",
+      "original": "If It Bleeds · 2020"
+    },
+    "pdfPages": 660,
+    "chapterUnit": "Nouvelles et actes",
+    "chapters": [
+      {
+        "title": "Le téléphone de M. Harrigan",
+        "summary": "Craig lit pour son voisin fortuné, M. Harrigan, puis lui offre un téléphone. Après la mort du vieil homme, il continue de l’appeler. Les réponses et les malheurs qui frappent des personnes dont Craig s’est plaint l’obligent à regarder en face le pouvoir qu’il a peut-être déclenché."
+      },
+      {
+        "title": "La vie de Chuck — Acte III · Merci, Chuck !",
+        "summary": "Alors que les réseaux et les services cessent de fonctionner, le professeur Marty Anderson voit partout des messages de remerciement adressés à Charles Krantz. À l’approche de la fin, il tente de joindre son ex-femme Felicia et se demande quel rapport un inconnu peut avoir avec la disparition du monde."
+      },
+      {
+        "title": "La vie de Chuck — Acte II · Artistes de rue",
+        "summary": "Des années auparavant, Chuck entend une batteuse jouer dans la rue. Il se met à danser et une passante le rejoint. Cet instant spontané révèle une facette de l’homme que les messages de l’acte précédent réduisaient à un nom."
+      },
+      {
+        "title": "La vie de Chuck — Acte I · Je contiens des multitudes",
+        "summary": "Orphelin, Chuck grandit chez ses grands-parents, apprend à danser et découvre la singularité d’une pièce interdite au dernier étage. Le récit relie son souvenir de cette pièce, sa propre fin et le monde qui disparaît au premier acte lu."
+      },
+      {
+        "title": "Si ça saigne",
+        "summary": "Après l’attentat contre une école, Holly Gibney remarque que le journaliste Chet Ondowsky arrive inhabituellement tôt sur les lieux. Des archives de catastrophes font apparaître un motif qui lui rappelle L’Outsider. Son enquête l’amène à affronter un être susceptible de se nourrir du chagrin qu’il commente à l’antenne."
+      },
+      {
+        "title": "Rat",
+        "summary": "Drew Larson se retire dans un chalet pour écrire le western qu’il n’a jamais réussi à mener au bout. Une tempête et la maladie l’isolent. Un rat lui propose d’achever son livre en échange de la vie d’un proche, révélant jusqu’où Drew est capable de rationaliser son ambition."
+      }
+    ],
+    "cover": "images/couvertures/dec2026-hd/stephen-king-si-ca-saigne.webp",
+    "review_links": [
+      "https://stephenkingfrance.fr/2021/02/si-ca-saigne-avis-critiques-connexions-multivers/"
+    ],
+    "publishedAt": "2026-12-02T20:08:49Z",
+    "pendingPdf": true,
+    "plannedAccessLevel": 0,
+    "pdfSha256": "58a4d892c1517619c6b969edd468fdc5e62ab32f2f8380f7e93784c7e6f3f0c2"
   }
 ]
