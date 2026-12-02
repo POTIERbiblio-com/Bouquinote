@@ -3621,5 +3621,210 @@
     "pendingPdf": true,
     "plannedAccessLevel": 1,
     "pdfSha256": "f2142abf416b9ac2b651efc3bd9abfa151b7c079efb848e0a80ad14a3da1e7ec"
+  },
+  {
+    "id": "dec2026-brume-stephen-king",
+    "title": "Brume",
+    "author": "Stephen King",
+    "genre": "fiction",
+    "sub": 8,
+    "shelves": [
+      {
+        "genre": "fiction",
+        "sub": "7"
+      }
+    ],
+    "summary": "Un orage s’abat sur Bridgton, dans le Maine. Le lendemain, David Drayton et son fils Billy se retrouvent coincés dans un supermarché encerclé par une brume peuplée de créatures. À l’intérieur, la peur divise les survivants. Autour de cette longue nouvelle, le recueil réunit d’autres récits et deux poèmes, avec pour points de départ un jouet d’enfant, un détour en voiture, un trajet vers Mars ou un chenal gelé.",
+    "presentation": "Dans ce recueil de Stephen King paru en français en 1987, l’horreur s’installe dans des lieux familiers avant de gagner les personnages eux-mêmes. La nouvelle titre suit un père qui tente de protéger son fils entre les créatures du brouillard et les décisions d’un groupe pris au piège. Les autres textes explorent aussi la science-fiction, la paranoïa et les liens familiaux, de « Le singe » à « Le Chenal ».",
+    "pdfPages": 807,
+    "edition": {
+      "publisher": "Albin Michel (première parution française du recueil)",
+      "year": "1987",
+      "language": "Français",
+      "translator": "Michèle Presse et Serge Quadruppani",
+      "original": "Skeleton Crew (1985)"
+    },
+    "chapterUnit": "Chapitres de Brume et autres textes",
+    "chapters": [
+      {
+        "page": 2,
+        "title": "Introduction",
+        "summary": "Stephen King revient sur la composition du recueil, dont les textes s’étendent sur dix-sept ans. À partir d’une conversation sur ce que rapporte une nouvelle, il explique ce qui le pousse à continuer d’écrire des récits courts et évoque la relation qu’il cherche à nouer avec ses lecteurs."
+      },
+      {
+        "page": 11,
+        "title": "1. L’orage",
+        "summary": "Une chaleur écrasante précède un violent orage sur le lac. David Drayton, sa femme Steff et leur fils Billy se réfugient dans la maison tandis que le vent et les arbres menacent les bâtiments. Cette nuit de tempête donne à David une première image du brouillard qui sera au cœur du récit."
+      },
+      {
+        "page": 20,
+        "title": "2. Après l’orage",
+        "summary": "Au matin, David et Billy découvrent les dégâts autour de la maison et une masse blanche qui se tient au loin sur le lac. David emmène Billy et leur voisin Brent Norton au supermarché de Bridgton, tandis que Steff reste chez eux. Le téléphone coupé l’empêche ensuite de joindre sa femme."
+      },
+      {
+        "page": 54,
+        "title": "3. L’avancée de la brume",
+        "summary": "Un homme ensanglanté entre dans le magasin et prévient les clients que quelque chose se trouve dans la brume. La visibilité disparaît et les réactions divergent. Une femme sort pour retrouver ses enfants et demande à être accompagnée, sans que personne se décide à la suivre."
+      },
+      {
+        "page": 72,
+        "title": "4. La réserve",
+        "summary": "L’examen du générateur mène David, Ollie et des employés à la porte de livraison. Malgré les doutes de David, le jeune Norm tente de sortir dégager l’évacuation. Des tentacules l’entraînent au-dehors, laissant les témoins se demander comment prévenir les autres sans déclencher de panique."
+      },
+      {
+        "page": 92,
+        "title": "5. Les témoins et la preuve",
+        "summary": "Norton rejette le récit de David et soupçonne une mauvaise plaisanterie. Ollie confirme pourtant ce qu’ils ont vu. David finit par montrer à Bud Brown le morceau de tentacule resté dans la réserve, une preuve qui oblige le responsable du magasin à prendre le danger au sérieux."
+      },
+      {
+        "page": 108,
+        "title": "6. Les fortifications",
+        "summary": "Les occupants improvisent une protection devant la vitrine. Norton et ses partisans quittent le magasin, convaincus que la menace est exagérée. Une corde attachée à l’un des volontaires revient déchiquetée et tachée de sang après que des cris ont retenti dans la brume."
+      },
+      {
+        "page": 131,
+        "title": "7. La première nuit",
+        "summary": "Des insectes se posent sur les vitres, attirant des créatures ailées. La façade cède par endroits et les occupants repoussent les intrus dans la confusion. Amanda aide David à veiller sur Billy, alors que le magasin apparaît de moins en moins sûr."
+      },
+      {
+        "page": 150,
+        "title": "8. Le sort des soldats",
+        "summary": "Ollie montre à David les corps de deux soldats qui se sont pendus dans la réserve. Leur mort relance les soupçons autour du projet militaire voisin. Avec Dan Miller, David envisage de partir avant que la peur ne donne à Mme Carmody davantage d’autorité."
+      },
+      {
+        "page": 167,
+        "title": "9. L’expédition à la pharmacie",
+        "summary": "David rejoint un groupe qui tente d’atteindre la pharmacie voisine. Des créatures semblables à des araignées attaquent les volontaires et certains ne reviennent pas. Les rescapés regagnent le supermarché, où Billy retrouve son père."
+      },
+      {
+        "page": 183,
+        "title": "10. La confrontation",
+        "summary": "Après l’échec de la sortie, le discours de Mme Carmody rallie davantage d’occupants. Elle réclame un sacrifice et désigne Billy. Ollie abat Mme Carmody, ce qui permet à David et aux personnes qui l’accompagnent de tenter de gagner la voiture."
+      },
+      {
+        "page": 199,
+        "title": "11. La fin",
+        "summary": "La fuite coûte la vie à Ollie. David et les autres passagers qui ont atteint la voiture ne parviennent pas à retrouver Steff et roulent dans une brume dont ils ignorent l’étendue. Un mot capté à la radio laisse entrevoir une destination possible et le récit s’achève sur cette incertitude."
+      },
+      {
+        "page": 212,
+        "title": "En ce lieu, des tigres",
+        "summary": "Charles, intimidé par son institutrice, quitte la classe pour aller aux toilettes et y découvre un tigre. Un camarade puis l’institutrice viennent le chercher. L’apparition renverse les peurs ordinaires de l’école, avant que Charles ne regagne sa place et reprenne sa lecture."
+      },
+      {
+        "page": 219,
+        "title": "Le singe",
+        "summary": "Quand ses fils découvrent un singe mécanique, Hal se rappelle les morts qui accompagnaient le bruit de ses cymbales pendant son enfance. Le jouet revient malgré ses tentatives pour s’en débarrasser. Pour protéger sa famille, Hal doit affronter de nouveau ce qu’il croyait avoir laissé derrière lui."
+      },
+      {
+        "page": 273,
+        "title": "La révolte de Caïn",
+        "summary": "Garrish revient dans sa résidence étudiante après ses examens. Son isolement et la manière dont il perçoit ses camarades prennent un sens inquiétant lorsqu’il s’installe à la fenêtre et tire sur ceux qui traversent le campus."
+      },
+      {
+        "page": 283,
+        "title": "Le raccourci de Mme Todd",
+        "summary": "Phelia Todd cherche sans cesse à raccourcir ses trajets dans le Maine. Homère Buckland l’accompagne un jour sur un itinéraire qui semble échapper aux distances ordinaires. Au fil des récits d’Homère, la liberté que Phelia trouve sur ces routes devient aussi énigmatique que sa disparition."
+      },
+      {
+        "page": 319,
+        "title": "L’Excursion",
+        "summary": "Au moment de partir pour Mars, Mark Oates raconte à ses enfants l’histoire de la téléportation et les raisons de l’anesthésie imposée aux voyageurs. Son fils Ricky contourne cette précaution. Pour lui, le trajet instantané prend une durée que personne ne peut mesurer."
+      },
+      {
+        "page": 355,
+        "title": "Le gala de noces",
+        "summary": "Un musicien âgé se souvient d’avoir joué au mariage de la fille d’un homme lié à la pègre. Il observe l’attachement entre la jeune femme et un homme surnommé Billy-Boy, puis revient sur ce qu’il a appris de leur sort et sur ce qu’il aurait pu faire pour eux."
+      },
+      {
+        "page": 378,
+        "title": "Paranoïa",
+        "summary": "Dans un poème qui prend la forme d’un journal, un homme détaille les signes qu’il interprète comme les preuves d’une surveillance. Il imagine des moyens de faire circuler ses écrits en cas de disparition, tandis que sa peur d’un homme posté devant sa porte l’isole davantage."
+      },
+      {
+        "page": 382,
+        "title": "Le radeau",
+        "summary": "Quatre jeunes gens nagent jusqu’à un radeau sur un lac désert. Une nappe noire se déplace à la surface, les isole et s’attaque à eux dès qu’ils entrent en contact avec l’eau. Les tentatives de rejoindre la rive laissent Randy seul face à la présence qui attend sous le radeau."
+      },
+      {
+        "page": 428,
+        "title": "Machine divine à traitement de texte",
+        "summary": "Richard Hagstrom reçoit une machine construite par son neveu Jon, mort avec ses parents. En l’essayant, il découvre que ses commandes peuvent effacer ou faire apparaître des êtres et des objets dans le monde réel. La machine s’épuise à mesure qu’il s’en sert pour transformer sa vie familiale."
+      },
+      {
+        "page": 457,
+        "title": "L’homme qui refusait de serrer la main",
+        "summary": "Au cours d’une soirée, George Gregson raconte l’histoire de Henry Brower, un homme qui refusait tout contact de la main. Le récit revient à une malédiction liée à son passé. La scène qui encadre son témoignage prolonge le mystère à travers le maître d’hôtel Stevens."
+      },
+      {
+        "page": 484,
+        "title": "Sables",
+        "summary": "Un équipage découvre un paysage de dunes qui paraît réagir à sa présence. La matière prend des formes de plus en plus reconnaissables et les visiteurs tentent de s’enfuir. Le pouvoir du sable se manifeste jusque dans le comportement du capitaine."
+      },
+      {
+        "page": 512,
+        "title": "L’image de la Faucheuse",
+        "summary": "Spangler se rend auprès d’un miroir ancien dont certains regards ont aperçu une silhouette de mort. Les témoignages de disparitions l’intriguent. En dévisageant le miroir à son tour, il prend la place de ceux dont il voulait vérifier le récit."
+      },
+      {
+        "page": 523,
+        "title": "Nona",
+        "summary": "Dans sa cellule, un homme raconte la rencontre nocturne avec Nona qui a précédé ses meurtres. La fascination qu’il éprouve pour elle se mêle à sa façon de raconter les crimes. Sa version laisse ouverte la question de ce qu’il a réellement vu et de ce qu’il cherche à expliquer."
+      },
+      {
+        "page": 574,
+        "title": "Pour Owen",
+        "summary": "Un père accompagne son fils à l’école sous les arbres d’automne. L’enfant imagine les élèves sous les traits de fruits. Le père prolonge silencieusement le jeu, entre tendresse pour son fils et conscience du temps qui passe."
+      },
+      {
+        "page": 576,
+        "title": "Le goût de vivre",
+        "summary": "Richard Pin, un chirurgien naufragé sur un îlot presque stérile, consigne ses efforts pour trouver de la nourriture et rester en vie. Ses connaissances médicales et la drogue qu’il transporte lui permettent de pousser ses décisions toujours plus loin. La forme du journal rend visible la dégradation de son état."
+      },
+      {
+        "page": 604,
+        "title": "Le camion d’oncle Otto",
+        "summary": "Le narrateur revient sur la mort d’un associé d’Otto et sur le vieux camion qui est resté dans un champ. Otto est persuadé que le véhicule se rapproche pour lui faire payer ce qui s’est passé. Ce que son neveu découvre dans la maison donne un poids nouveau à cette crainte."
+      },
+      {
+        "page": 628,
+        "title": "Livraisons matinales",
+        "summary": "Au cours d’une tournée apparemment ordinaire, le laitier Spike Milligan dépose des bouteilles dont le contenu se révèle inquiétant. Le calme des rues au lever du jour contraste avec les dangers laissés au seuil des maisons."
+      },
+      {
+        "page": 635,
+        "title": "Grandes roues",
+        "summary": "Après le travail, Rocky et Léo boivent en voiture et cherchent notamment à faire contrôler leur véhicule. Leur virée prend un tour plus sombre en croisant Spike Milligan. Le récit relie leurs imprudences à la menace installée dans la première histoire du laitier."
+      },
+      {
+        "page": 657,
+        "title": "Mémé",
+        "summary": "George reste seul à la maison avec sa grand-mère, gravement malade. Des souvenirs et des conversations lui font reconsidérer ce qu’il sait des pouvoirs attribués à la vieille femme. La nuit auprès d’elle transforme une obligation familiale en épreuve de survie."
+      },
+      {
+        "page": 701,
+        "title": "La ballade de la balle élastique",
+        "summary": "Un éditeur raconte comment un manuscrit l’a mis en relation avec l’écrivain Reg Thorpe. Thorpe croyait que des êtres cachés dans les machines à écrire inspiraient les auteurs. L’éditeur revient sur le moment où il a commencé à partager cette conviction et sur ce qui lui a permis d’en sortir."
+      },
+      {
+        "page": 771,
+        "title": "Le Chenal",
+        "summary": "Stella Flanders, née sur une île du Maine, a vécu sans traverser jusqu’au continent. Quand l’hiver lui permet de marcher sur la glace, elle s’engage sur le chenal et retrouve des figures de son passé. Son fils revient ensuite sur cette ultime traversée et sur le lien entre les vivants et les morts."
+      },
+      {
+        "page": 799,
+        "title": "Notes de Stephen King",
+        "summary": "King commente la genèse et la première publication de plusieurs textes. Il raconte notamment comment un orage lui a donné le point de départ de Brume et comment une anecdote de la côte du Maine a nourri Le Chenal."
+      }
+    ],
+    "publishedAt": "2026-12-02T20:09:33.172Z",
+    "pendingPdf": true,
+    "plannedAccessLevel": 1,
+    "cover": "images/couvertures/brume-stephen-king.jpg",
+    "pdfSha256": "39cc548309a31db1f24711eaf1590c44b259945c64ab84a8ea161fb1360fe219",
+    "review_links": [
+      "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/critiques_romans_310.pdf#page=4",
+      "https://www.fnac.com/a190099/Serge-Quadruppani-Brume"
+    ]
   }
 ]
