@@ -2557,5 +2557,191 @@
         "answer": "Le recueil commence par les civilisations disparues, puis aborde les phénomènes associés aux extraterrestres et les créatures inhabituelles. La dernière partie réunit des phénomènes fortéens, dont le dossier de Borley."
       }
     ]
+  },
+  {
+    "id": "dec2026-carrie-stephen-king",
+    "title": "Carrie",
+    "author": "Stephen King",
+    "genre": "fiction",
+    "sub": 8,
+    "presentation": "À Chamberlain, Carrie White subit les humiliations de ses camarades et le contrôle religieux de sa mère. Quand ses pouvoirs de télékinésie se réveillent, elle commence à prendre des décisions pour elle-même. Une invitation au bal lui donne l’espoir d’être enfin acceptée, mais une vengeance se prépare. Le roman mêle le récit des événements à des témoignages et des documents rédigés après le drame.",
+    "summary": "À Chamberlain, Carrie White subit les humiliations de ses camarades et le contrôle religieux de sa mère. Quand ses pouvoirs de télékinésie se réveillent, elle commence à prendre des décisions pour elle-même. Une invitation au bal lui donne l’espoir d’être enfin acceptée, mais une vengeance se prépare. Le roman mêle le récit des événements à des témoignages et des documents rédigés après le drame.",
+    "edition": {
+      "publisher": "J’ai lu (mention intérieure du fichier)",
+      "original": "1974",
+      "translator": "Henri Robillot",
+      "language": "Français"
+    },
+    "pdfPages": 266,
+    "chapterUnit": "Parties",
+    "chapters": [
+      {
+        "title": "Première partie · Le Jeu du sang",
+        "page": 4,
+        "summary": "Au lycée de Chamberlain, Carrie White est humiliée dans les vestiaires lorsqu’elle a ses premières règles. Sue Snell, qui a participé aux moqueries, demande à Tommy Ross d’inviter Carrie au bal. Chris Hargensen, punie après l’incident, prépare sa revanche avec Billy Nolan. À la maison, Carrie commence à exercer sa télékinésie et ose s’opposer à sa mère."
+      },
+      {
+        "title": "Deuxième partie · Le Bal",
+        "page": 129,
+        "summary": "Carrie passe une partie de la soirée à danser et à se sentir acceptée. Après l’élection truquée du couple royal, Chris et Billy font tomber du sang de porc sur Carrie et Tommy. Un seau frappe Tommy. Carrie utilise alors son pouvoir contre les élèves et la ville. Rentrée chez elle, elle est poignardée par sa mère, qu’elle tue en arrêtant son cœur. Sue la retrouve en train de mourir."
+      },
+      {
+        "title": "Troisième partie · Épaves",
+        "page": 258,
+        "summary": "Rapport de décès, conclusions officielles et témoignages reviennent sur la catastrophe et sur ce qu’il reste à Chamberlain. Le roman se termine par une lettre évoquant une enfant qui semble capable de déplacer des objets à distance, comme Carrie."
+      }
+    ],
+    "cover": "images/couvertures/dec2026-hd/carrie-stephen-king.webp",
+    "pendingPdf": true,
+    "plannedAccessLevel": 1,
+    "review_links": [
+      "https://booknode.com/carrie_0103",
+      "https://www.stephen-king.fr/livre-carrie/"
+    ],
+    "pdfSha256": "109f1d448fd3d961ef894225e11fb1e597f20678944f2cd83ebbf9c2df3d91a3"
+  },
+  {
+    "id": "dec2026-salem-stephen-king",
+    "title": "Salem",
+    "author": "Stephen King",
+    "genre": "fiction",
+    "sub": 8,
+    "presentation": "Ben Mears revient à Jerusalem’s Lot pour écrire sur la maison Marsten, qui l’effraie depuis l’enfance. Peu après l’arrivée de deux nouveaux occupants, un garçon disparaît et plusieurs habitants meurent dans des circonstances troublantes. Avec Susan Norton, un professeur et un jeune passionné d’épouvante, Ben tente de comprendre ce qui arrive à la ville avant qu’elle ne se vide.",
+    "summary": "Ben Mears revient à Jerusalem’s Lot pour écrire sur la maison Marsten, qui l’effraie depuis l’enfance. Peu après l’arrivée de deux nouveaux occupants, un garçon disparaît et plusieurs habitants meurent dans des circonstances troublantes. Avec Susan Norton, un professeur et un jeune passionné d’épouvante, Ben tente de comprendre ce qui arrive à la ville avant qu’elle ne se vide.",
+    "edition": {
+      "publisher": "Jean-Claude Lattès (traduction révisée et augmentée)",
+      "year": "2006",
+      "original": "1975",
+      "isbn": "9782253124993",
+      "translator": "Christiane Thiollier et Joan Bernard, révision de Dominique Defert",
+      "language": "Français"
+    },
+    "pdfPages": 855,
+    "chapterUnit": "Chapitres et compléments",
+    "chapters": [
+      {
+        "title": "Préface",
+        "page": 3,
+        "summary": "Stephen King retrace la naissance du roman, de sa lecture de Dracula aux récits de vampires américains. Il revient sur les choix qui lui ont permis de transposer une figure gothique dans la vie quotidienne d’une petite ville du Maine."
+      },
+      {
+        "title": "Note de l’auteur",
+        "page": 9,
+        "summary": "King remercie les personnes qui ont accompagné l’écriture du roman et la préparation de cette édition."
+      },
+      {
+        "title": "Prologue",
+        "page": 10,
+        "summary": "Un homme et un garçon traversent les États-Unis avant de gagner le Mexique. L’homme cherche dans la presse des nouvelles de Jerusalem’s Lot et finit par apprendre que la ville s’est vidée. Leur façon d’éviter le sujet laisse deviner qu’ils ont échappé à ce qui s’y est passé."
+      },
+      {
+        "title": "1. Ben (I)",
+        "page": 24,
+        "summary": "Après vingt-cinq ans d’absence, l’écrivain Ben Mears revient dans la ville où il a passé une partie de son enfance. Il souhaite écrire sur la maison Marsten, qui le hante encore. Il apprend qu’elle a été vendue et prend une chambre en ville."
+      },
+      {
+        "title": "2. Susan (I)",
+        "page": 31,
+        "summary": "Ben rencontre Susan Norton, une lectrice qui reconnaît son livre. Il lui raconte le défi qui l’a fait entrer enfant dans la maison Marsten et l’apparition qu’il y a vue. En observant la maison, ils aperçoivent de la lumière à l’étage."
+      },
+      {
+        "title": "3. Salem (I)",
+        "page": 74,
+        "summary": "Une journée ordinaire fait connaître les habitants de la ville, dont Mark Pétrie, qui tient tête à un garçon plus âgé. Le récit remonte à la transaction conclue par Larry Crockett avec Richard Straker et Kurt Barlow. Les deux hommes ont acquis la maison Marsten et un local commercial."
+      },
+      {
+        "title": "4. Danny Glick et les autres",
+        "page": 136,
+        "summary": "Danny et Ralphie Glick partent voir Mark. Danny réapparaît sans son frère et se souvient mal de ce qui leur est arrivé. Les recherches ne retrouvent pas Ralphie. Le chapitre suit aussi ceux qui, en pleine nuit, transportent une caisse jusqu’à la maison Marsten."
+      },
+      {
+        "title": "5. Ben (II)",
+        "page": 186,
+        "summary": "Ben essaie de poursuivre son roman tout en se rapprochant de Susan. Le passé de la maison et la disparition de Ralphie changent le regard que les habitants portent sur lui. Sa rencontre avec la famille Norton fait ressortir les tensions que suscite sa relation avec Susan."
+      },
+      {
+        "title": "6. Salem (II)",
+        "page": 217,
+        "summary": "Après la mort de Danny Glick, Mike Ryerson, chargé de sa tombe, est pris d’un malaise qui s’aggrave. Plusieurs scènes du quotidien montrent une ville qui continue à vivre alors que des événements inexpliqués se multiplient."
+      },
+      {
+        "title": "7. Matt",
+        "page": 262,
+        "summary": "Le professeur Matt Burke recueille Mike Ryerson, dont la faiblesse et les blessures l’inquiètent. Pendant la nuit, il entend Mike inviter quelqu’un à entrer, puis des bruits dans sa chambre. Il appelle Ben, qui pourrait croire son récit."
+      },
+      {
+        "title": "8. Ben (III)",
+        "page": 287,
+        "summary": "Ben et Matt trouvent Mike mort dans la chambre où Matt l’a hébergé. Leur découverte rend de plus en plus plausible le lien entre le sort de Mike et celui de Danny Glick. Ben confie ses soupçons à Susan, au risque de lui paraître délirant."
+      },
+      {
+        "title": "9. Susan (II)",
+        "page": 316,
+        "summary": "Susan hésite à prendre au sérieux l’hypothèse des vampires. Pendant ce temps, Matt revoit Mike et subit une crise cardiaque. Chez Mark, Danny apparaît à la fenêtre et tente de se faire inviter. Le garçon le repousse avec une croix de sa maquette."
+      },
+      {
+        "title": "10. Salem (III)",
+        "page": 348,
+        "summary": "Les attaques atteignent plusieurs foyers et la ville continue à donner des explications ordinaires aux absences et aux morts. À l’hôpital, Matt expose sa théorie. Susan, encore partagée entre doute et inquiétude, décide d’aller voir la maison Marsten elle-même."
+      },
+      {
+        "title": "11. Ben (IV)",
+        "page": 402,
+        "summary": "Ben et le médecin Jimmy Cody veillent auprès du corps de Marjorie Glick pour vérifier ce qui arrive aux morts de Salem. Quand elle se réveille, sa réaction au crucifix donne à leur enquête une preuve que les explications médicales ne suffisent plus."
+      },
+      {
+        "title": "12. Mark",
+        "page": 454,
+        "summary": "Mark et Susan entrent ensemble dans la maison Marsten. Straker les surprend et les sépare. Mark parvient à se libérer et s’échappe, mais il n’a pas pu sauver Susan. Le soir, elle vient à sa fenêtre pour tenter d’entrer."
+      },
+      {
+        "title": "13. Le père Callahan",
+        "page": 485,
+        "summary": "Matt présente au père Callahan les faits qui l’ont convaincu. Les décès et les absences que le prêtre a lui-même remarqués l’incitent à écouter. Il doit décider si sa foi peut s’exercer face au danger concret dont Matt lui parle."
+      },
+      {
+        "title": "14. Salem (IV)",
+        "page": 505,
+        "summary": "Le groupe découvre le sort de Susan. Barlow tue les parents de Mark et met la foi de Callahan à l’épreuve. Après la mort de Jimmy et celle de Matt, Ben et Mark restent seuls à chercher le vampire. Ils retrouvent son cercueil et Ben le détruit à la tombée du jour."
+      },
+      {
+        "title": "15. Ben et Mark",
+        "page": 672,
+        "summary": "Après leur affrontement avec Barlow, Ben et Mark quittent Salem. La peur et le deuil les rapprochent, tandis que le danger qui demeure dans la ville les oblige à réfléchir à ce qu’ils feront ensuite."
+      },
+      {
+        "title": "Épilogue",
+        "page": 679,
+        "summary": "Les coupures de presse suivies par Ben signalent encore des morts, des disparitions et des départs. Ben et Mark reviennent et allument un incendie pour forcer les vampires à quitter leurs refuges."
+      },
+      {
+        "title": "Un dernier pour la route",
+        "page": 690,
+        "summary": "Pendant une tempête de neige, un homme entre dans un bar pour demander de l’aide. Sa femme et sa fille sont restées dans une voiture immobilisée près de Salem. Deux habitués l’accompagnent et découvrent que la tempête n’est pas le seul danger."
+      },
+      {
+        "title": "Jerusalem’s Lot",
+        "page": 716,
+        "summary": "Au XIXᵉ siècle, Charles Boone s’installe avec son domestique dans la demeure familiale de Chapelwaite. Des lettres racontent comment les bruits de la maison les conduisent à un village abandonné, à une église et à des découvertes sur les ancêtres de Charles."
+      },
+      {
+        "title": "Scènes coupées",
+        "page": 769,
+        "summary": "L’édition rassemble plusieurs passages écartés du roman et les replace dans l’intrigue. Ces variantes montrent des dialogues, des scènes et des choix de narration qui ont changé au cours de l’écriture."
+      },
+      {
+        "title": "Postface",
+        "page": 846,
+        "summary": "King revient sur sa découverte de Dracula, sur les relectures qui l’ont poussé à écrire Salem et sur le rôle de la croyance dans une histoire de vampires."
+      }
+    ],
+    "cover": "images/couvertures/dec2026-hd/salem-stephen-king.webp",
+    "pendingPdf": true,
+    "plannedAccessLevel": 2,
+    "review_links": [
+      "https://www.livraddict.com/biblio/livre/salem.html",
+      "https://www.fnac.com/Salem/a2513733/avis"
+    ],
+    "pdfSha256": "9a265ff85e3d0c0577aaf44bdee4d2fd6c1afac7bcdfa7dbfe53bdaa909092d0"
   }
 ]
