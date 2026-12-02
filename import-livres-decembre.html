@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Import des livres · Bouquinote</title><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/carnet-pastel.css"><link rel="stylesheet" href="css/admin-editorial.css"><link rel="stylesheet" href="css/publication-simple.css"></head>
+<body class="atelier-page"><header class="site-header"><a class="brand" href="index.html">Bouquinote</a><nav class="site-nav"><a href="publier-livre.html">Publier un livre</a><a href="mes-livres.html">Catalogue</a></nav></header>
+<main class="ae-shell"><h1>Importer les livres préparés</h1><p id="status" role="status">Vérification du compte…</p>
+<section id="batch" class="panel" hidden><p>Choisis le dossier ZIP Bouquinote_10_livres.zip. Les PDF sont envoyés dans le stockage protégé, puis les fiches sont publiées avec leurs couvertures et leurs résumés.</p><label>Archive ZIP <input type="file" id="archive" accept=".zip,application/zip"></label><p id="preview" role="status"></p><div id="rows"></div><label><input id="rights" type="checkbox"> Je confirme que je dispose des droits de diffusion des PDF et couvertures sélectionnés.</label><p><button id="go" class="btn" disabled>Publier les livres sélectionnés</button></p><p id="progress" role="status" aria-live="polite"></p><p><a href="mes-livres.html">Voir le catalogue</a></p></section></main>
+<script type="module">
+import {watchAdministration} from './js/admin-session.js';
+import {auth,requestService} from './js/request-service.js';
+import {uploadCataloguePdf} from './js/catalogue-access.js';
+const $=id=>document.getElementById(id);
+const project='https://cezgcoaokwuobipwfffa.supabase.co',key='sb_publishable_rT-YdocnvHDGqRpwF1Zvkg_EGs_bjj3';
+const levels={'manipuler-seduire':2,'arretez-oublier':1,'personnalites-difficiles':1};
+const ids=['neuro-trading','trois-intelligences','espionnage-mahl','arretez-oublier','services-secrets-france','personnalites-difficiles','science-ideologie','communication-digitale','sexisme-affaire-hommes','manipuler-seduire'];
+let account=null,records=[],busy=false;
+const refresh=()=>{$('go').disabled=busy||!account||!$('rights').checked||!records.some(r=>r.checkbox.checked&&!r.done);};
+watchAdministration({status:$('status'),onClosed(){account=null;$('batch').hidden=true;refresh();},onReady(a){account=a;$('batch').hidden=false;$('status').textContent='Compte administrateur vérifié.';refresh();}});
+$('rights').onchange=refresh;
+async function unzip(file){
+ if(file.size>35*1024*1024)throw Error('Archive supérieure à 35 Mo.');
+ const bytes=new Uint8Array(await file.arrayBuffer()),v=new DataView(bytes.buffer);
+ let end=bytes.length-22;
+ while(end>=Math.max(0,bytes.length-65557)&&v.getUint32(end,true)!==0x06054b50)end--;
+ if(end<0||v.getUint32(end,true)!==0x06054b50)throw Error('Archive ZIP invalide.');
+ const count=v.getUint16(end+10,true);let offset=v.getUint32(end+16,true);
+ if(count>30)throw Error('Archive inattendue.');
+ const entries=new Map();let total=0;
+ for(let i=0;i<count;i++){
+  if(v.getUint32(offset,true)!==0x02014b50)throw Error('Index ZIP invalide.');
+  const method=v.getUint16(offset+10,true),flags=v.getUint16(offset+8,true),compressed=v.getUint32(offset+20,true),size=v.getUint32(offset+24,true),n=v.getUint16(offset+28,true),extra=v.getUint16(offset+30,true),comment=v.getUint16(offset+32,true),local=v.getUint32(offset+42,true);
+  const name=new TextDecoder().decode(bytes.slice(offset+46,offset+46+n));
+  offset+=46+n+extra+comment;total+=size;
+  if((flags&1)||size>15*1024*1024||total>45*1024*1024||entries.has(name))throw Error('Archive non prise en charge.');
+  if(v.getUint32(local,true)!==0x04034b50)throw Error('Entrée ZIP invalide.');
+  const start=local+30+v.getUint16(local+26,true)+v.getUint16(local+28,true);
+  if(start+compressed>bytes.length)throw Error('Entrée ZIP tronquée.');
+  entries.set(name,async()=>{const blob=new Blob([bytes.subarray(start,start+compressed)]);let out;
+   if(method===0)out=blob;else if(method===8)out=await new Response(blob.stream().pipeThrough(new DecompressionStream('deflate-raw'))).blob();else throw Error('Compression ZIP non prise en charge.');
+   if(out.size!==size)throw Error('Taille incorrecte : '+name);return out;});
+ }
+ return entries;
+}
+const digest=async blob=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',await blob.arrayBuffer())),n=>n.toString(16).padStart(2,'0')).join('');
+async function bookId(slug){const hash=await digest(new Blob(['bouquinote-lot-20261202:'+slug]));return 'edition-'+hash.slice(0,8)+'-'+hash.slice(8,12)+'-'+hash.slice(12,16)+'-'+hash.slice(16,20)+'-'+hash.slice(20,32);}
+$('archive').onchange=async()=>{
+ records=[];$('rows').replaceChildren();refresh();const file=$('archive').files[0];if(!file)return;
+ $('preview').textContent='Vérification de l’archive…';
+ try{
+  const entries=await unzip(file),catalogue=JSON.parse(await (await entries.get('catalogue.json')()).text());
+  if(!Array.isArray(catalogue)||catalogue.length!==10||new Set(catalogue.map(x=>x.slug)).size!==10||catalogue.some(x=>!ids.includes(x.slug)))throw Error('Ce n’est pas le lot de dix livres attendu.');
+  const pending=[];
+  for(const book of catalogue){
+   if(!book.title||!book.author||!Array.isArray(book.chapters)||book.chapters.length>100||book.chapters.some(c=>!c.title||!c.summary||c.page<1||c.page>book.pdfPages))throw Error('Fiche invalide : '+book.title);
+   const pdf=await entries.get('pdf/'+book.slug+'.pdf')(),cover=await entries.get('couvertures/'+book.slug+'.jpg')();
+   if(await pdf.slice(0,5).text()!=='%PDF-'||await digest(pdf)!==book.sha256)throw Error('PDF modifié : '+book.title);
+   const checkbox=document.createElement('input');checkbox.type='checkbox';checkbox.checked=book.complete!==false;
+   const label=document.createElement('label');label.style.display='block';
+   const level=levels[book.slug]||0;
+   label.append(checkbox,' '+book.title+' — '+['Gratuit','Découverte (jaune)','Passion (orange)'][level]+(book.complete===false?' — extrait incomplet, non sélectionné par défaut':''));
+   const state=document.createElement('small');state.style.display='block';label.append(state);$('rows').append(label);checkbox.onchange=refresh;
+   pending.push({book,pdf,cover,checkbox,state,level,id:await bookId(book.slug),done:false});
+  }
+  records=pending;$('preview').textContent='10 fichiers PDF et couvertures vérifiés. Ne sélectionne l’extrait incomplet que si tu souhaites le publier comme extrait.';refresh();
+ }catch(e){records=[];$('rows').replaceChildren();$('preview').textContent=e.message;refresh();}
+};
+$('go').onclick=async()=>{
+ if(!account||!$('rights').checked||busy)return;
+ const a=account;busy=true;$('archive').disabled=true;$('rights').disabled=true;refresh();
+ let ok=0,failed=0;
+ try{
+  const {createClient}=await import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm');
+  const storage=createClient(project,key,{auth:{persistSession:false}}).storage;
+  for(const r of records.filter(r=>r.checkbox.checked&&!r.done)){
+   if(auth.currentUser?.uid!==a.uid)throw Error('Le compte a changé.');
+   const b=r.book;r.state.textContent='Vérification…';
+   try{
+    const response=await fetch(project+'/rest/v1/catalogue_editorial_books?select=id&id=eq.'+encodeURIComponent(r.id),{headers:{apikey:key},cache:'no-store'});
+    if(!response.ok)throw Error('Impossible de vérifier les doublons.');
+    if((await response.json()).length){r.done=true;r.state.textContent='Déjà publié.';ok++;continue;}
+    const coverType='image/jpeg';
+    r.state.textContent='Envoi de la couverture…';
+    const {path,token}=await requestService('editorial-cover-upload',{bookId:r.id,coverType},a);
+    const {error}=await storage.from('book-covers').uploadToSignedUrl(path,token,r.cover,{contentType:coverType});if(error)throw error;
+    r.state.textContent='Envoi sécurisé du PDF…';
+    await uploadCataloguePdf(r.id,r.pdf,a);
+    const incomplete=b.complete===false,notice=incomplete?'Extrait incomplet : seules les sections présentes dans le PDF fourni sont résumées. ':'';
+    const secondary=b.shelves?.[0]||{};
+    r.state.textContent='Publication de la fiche…';
+    const {id}=await requestService('editorial-publish',{bookId:r.id,coverType,title:b.title,author:b.author,genre:b.genre,sub:String(b.sub),secondaryGenre:secondary.genre||'',secondarySub:String(secondary.sub??''),level:String(r.level),presentation:notice+b.presentation,summary:notice+b.summary,edition:{publisher:String(b.publisher??''),year:String(b.year??''),isbn:String(b.isbn??''),language:'Français',pages:String(b.pdfPages),note:incomplete?'Extrait incomplet — PDF fourni de 69 pages':''},chapters:b.chapters},a);
+    if(id!==r.id)throw Error('Identifiant de publication inattendu.');
+    r.done=true;r.checkbox.disabled=true;r.state.replaceChildren('Publié · ');const link=document.createElement('a');link.href='livre.html?id='+encodeURIComponent(id);link.textContent='Voir la fiche';r.state.append(link);ok++;
+   }catch(e){failed++;r.state.textContent='Échec : '+e.message+' — relance possible.';}
+   $('progress').textContent=ok+' publiés ou déjà présents · '+failed+' en échec.';
+  }
+ }catch(e){$('progress').textContent=e.message;}
+ finally{busy=false;$('archive').disabled=false;$('rights').disabled=false;refresh();}
+};
+</script></body></html>
