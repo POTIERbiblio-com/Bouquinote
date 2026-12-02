@@ -5335,5 +5335,128 @@
         "answer": "Non. L’enquête d’Anne Beddingfeld se lit indépendamment. Le colonel Race reparaît dans d’autres romans."
       }
     ]
+  },
+  {
+    "id": "dec2026-christie-les-quatre",
+    "title": "Les Quatre",
+    "author": "Agatha Christie",
+    "genre": "fiction",
+    "sub": 2,
+    "shelves": [
+      {
+        "genre": "fiction",
+        "sub": 9
+      }
+    ],
+    "summary": "Un inconnu s’effondre chez Hercule Poirot après avoir griffonné le chiffre quatre. Avec le capitaine Hastings, le détective suit la piste d’une organisation qui agit de Londres à Paris et jusque dans les montagnes du Tyrol. Un savant disparu, une partie d’échecs fatale et un criminel passé maître dans l’art du déguisement jalonnent leur enquête.",
+    "presentation": "Un inconnu s’effondre chez Hercule Poirot après avoir griffonné le chiffre quatre. Avec le capitaine Hastings, le détective suit la piste d’une organisation qui agit de Londres à Paris et jusque dans les montagnes du Tyrol. Un savant disparu, une partie d’échecs fatale et un criminel passé maître dans l’art du déguisement jalonnent leur enquête.",
+    "edition": {
+      "publisher": "Librairie des Champs-Élysées · Le Masque",
+      "translator": "Xavier Roux",
+      "language": "Français",
+      "original": "The Big Four · 1927"
+    },
+    "cover": "images/couvertures/dec2026-hd/christie-les-quatre.webp",
+    "pdfPath": "pdf/christie-les-quatre.pdf",
+    "pdfPages": 212,
+    "chapterUnit": "Chapitres",
+    "chapters": [
+      {
+        "title": "1. Le visiteur inattendu",
+        "page": 4,
+        "summary": "De retour d’Argentine, Hastings surprend Poirot sur le point de partir pour Rio. Un homme épuisé s’écroule dans l’appartement, griffonne le chiffre quatre et laisse échapper quelques mots sur une organisation internationale. Dans le train, Poirot comprend que son départ arrange ses adversaires et décide de revenir à Londres."
+      },
+      {
+        "title": "2. Le gardien de l’asile d’aliénés",
+        "page": 15,
+        "summary": "Poirot et Hastings découvrent le visiteur mort. Japp reconnaît Mayerling, un agent du renseignement disparu depuis des années. Les fenêtres ouvertes et une pendule arrêtée sur quatre conduisent Poirot à soupçonner un meurtre et à démasquer le prétendu gardien de l’asile comme le Numéro Quatre."
+      },
+      {
+        "title": "3. Des précisions sur Li Chang-Yen",
+        "page": 22,
+        "summary": "John Ingles confie à Poirot ses soupçons sur Li Chang-Yen et lui raconte le sort de plusieurs personnes qui s’étaient intéressées à lui. La lettre d’un certain Whalley les mène dans le Devon, où l’homme vient d’être assassiné. La police accuse son domestique, mais Whalley redoutait déjà une attaque des Quatre."
+      },
+      {
+        "title": "4. De l’importance d’un gigot",
+        "page": 34,
+        "summary": "Dans le bungalow de Whalley, Poirot remarque un gigot encore gelé. La livraison a eu lieu un jour où le boucher du village ne fait pas sa tournée habituelle. Cet indice lui permet de comprendre comment un faux livreur a approché la victime et d’innocenter Robert Grant."
+      },
+      {
+        "title": "5. Disparition d’un savant",
+        "page": 44,
+        "summary": "Après l’acquittement de Grant, Japp signale la disparition de John Halliday, un savant parti travailler à Paris. Poirot interroge sa femme. Le récit du dernier rendez-vous scientifique d’Halliday, rapproché de ce qu’il sait des Quatre, lui fait poursuivre ses recherches en France."
+      },
+      {
+        "title": "6. La femme dans l’escalier",
+        "page": 53,
+        "summary": "À Paris, les traces relevées près d’une villa orientent Poirot vers le lieu où Halliday est retenu. Une femme rencontrée dans l’escalier propose de rendre le savant en échange de sa liberté. Halliday réapparaît, et un billet signé I. V. laisse Poirot s’interroger sur le lien entre la comtesse et le chiffre quatre."
+      },
+      {
+        "title": "7. Les voleurs de radium",
+        "page": 64,
+        "summary": "Poirot croit pouvoir protéger le radium conservé par la savante Mme Olivier et surveille sa villa avec Hastings. Sur place, il découvre que Mme Olivier est elle-même le Numéro Trois. Les deux hommes s’échappent, mais Poirot comprend qu’il a été attiré dans un piège et qu’il lui manque des preuves pour la dénoncer."
+      },
+      {
+        "title": "8. Dans la maison de l’ennemi",
+        "page": 78,
+        "summary": "Hastings se fait engager comme secrétaire d’Abe Ryland pour l’observer de près. Une lettre marquée d’un quatre le conduit de nuit à une carrière où il manque d’être tué. La police arrête celui qu’il croit être Ryland, mais la découverte d’une doublure révèle comment le Numéro Quatre protège le financier."
+      },
+      {
+        "title": "9. Le mystère du jasmin jaune",
+        "page": 92,
+        "summary": "Paynter est retrouvé mort, le visage brûlé, après avoir craint que son dîner soit empoisonné. Deux mots sur le jasmin jaune et des traits à l’encre près du corps intriguent Japp et Poirot. Hastings examine les suspects autour du curry tandis que Poirot se demande si les traits étaient le début d’un chiffre quatre."
+      },
+      {
+        "title": "10. Nos recherches à Croftlands",
+        "page": 99,
+        "summary": "À Croftlands, Poirot comprend que le jasmin jaune désigne le poison qui a tué Paynter. Les brûlures ont détourné l’attention de la cause du décès. L’enquête remonte au faux docteur Quentin, qui a profité d’un remplacement médical pour approcher Paynter, puis disparaît avant son arrestation."
+      },
+      {
+        "title": "11. Un problème d’échecs",
+        "page": 109,
+        "summary": "Le joueur d’échecs Wilson meurt pendant une partie contre le docteur Savaronoff. Poirot inspecte l’échiquier et comprend qu’une pièce et la table ont servi à provoquer l’électrocution. Il reconnaît dans le prétendu Savaronoff le Numéro Quatre, qui réussit encore à s’enfuir."
+      },
+      {
+        "title": "12. La trappe",
+        "page": 128,
+        "summary": "Un télégramme annonce à Hastings que sa femme a disparu en Argentine. Attiré dans une maison par un billet signé d’un quatre, il est sommé d’écrire un message qui livrerait Poirot au réseau. Il refuse, même lorsqu’on menace de le précipiter par une trappe dans la rivière."
+      },
+      {
+        "title": "13. En route vers le piège",
+        "page": 138,
+        "summary": "Persuadé que sa femme est en danger, Hastings finit par écrire la lettre dictée par ses ravisseurs. Il tente d’avertir Poirot à son arrivée, mais le détective avait prévu le piège et fait intervenir Japp. Poirot lui révèle ensuite qu’il avait déjà mis sa femme à l’abri."
+      },
+      {
+        "title": "14. La blonde oxygénée",
+        "page": 147,
+        "summary": "L’enquête sur l’identité du Numéro Quatre mène les deux amis à Claud Darrell, un acteur dont Flossie Monro décrit un tic de table. Elle est mortellement renversée avant qu’ils puissent exploiter son témoignage. Dans son logement, la photographie de Darrell a déjà été retirée de son cadre."
+      },
+      {
+        "title": "15. La terrible catastrophe",
+        "page": 162,
+        "summary": "Poirot glisse à Hastings qu’il aurait un frère jumeau nommé Achille. Une enquête chez les Templeton lui permet ensuite de reconnaître chez un jeune homme le tic décrit par Flossie Monro. Peu après cette rencontre, une explosion blesse Hastings, à qui l’on annonce que Poirot est mort."
+      },
+      {
+        "title": "16. L’agonie du chinois",
+        "page": 178,
+        "summary": "Hastings veut poursuivre l’enquête malgré les menaces. Après un enterrement et le récit troublant des derniers mots du domestique de John Ingles, il reçoit une lettre de Poirot qui le pousse à quitter l’Angleterre. Dans les Ardennes, le détective le retrouve et lui avoue avoir simulé sa mort pour préparer la suite."
+      },
+      {
+        "title": "17. Le « Numéro Quatre » gagne une manche !",
+        "page": 191,
+        "summary": "Poirot interprète les mots rapportés par Hastings comme un indice géographique. Avec le service secret, ils se rendent dans le Tyrol italien, près du repaire des Quatre. À la terrasse d’un hôtel, le Numéro Quatre les aborde en touriste et prend l’avantage."
+      },
+      {
+        "title": "18. Le labyrinthe des rochers",
+        "page": 202,
+        "summary": "Les deux hommes sont emmenés dans le repaire du réseau. Poirot se sert de son rôle d’Achille et de l’aide de la comtesse Rossakoff pour déjouer ses adversaires. L’explosion du refuge emporte trois membres du groupe. Poirot apprend ensuite que Li Chang-Yen s’est suicidé après l’échec de son projet de coup d’État."
+      }
+    ],
+    "editorialBadge": "jaune",
+    "publishedAt": "2026-12-02T20:24:35Z",
+    "review_links": [
+      "https://www.senscritique.com/livre/les_quatre/critique/346941025",
+      "https://www.senscritique.com/livre/les_quatre/critique/345309640"
+    ]
   }
 ]
