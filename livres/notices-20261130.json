@@ -3842,134 +3842,164 @@
       "original": "The Dead Zone · 1979"
     },
     "cover": "images/couvertures/dec2026-hd/king-dead-zone.webp",
-    "pdfPages": 466,
+    "pdfPages": 492,
     "chapterUnit": "Chapitres et prologue",
     "chapters": [
       {
         "title": "Prologue",
-        "summary": "Johnny Smith se blesse en patinant et émet un avertissement étrange. Le récit présente en parallèle Greg Stillson, alors vendeur itinérant, dont la cruauté contraste avec le discours qu’il tient à ses clients."
+        "page": 4,
+        "summary": "Enfant, Johnny Smith se cogne la tête en patinant et prononce un avertissement dont il oublie l’origine. En parallèle, la colère d’un jeune vendeur itinérant, Greg Stillson, laisse entrevoir la cruauté qu’il dissimule derrière son ambition."
       },
       {
         "title": "Chapitre 1",
-        "summary": "Johnny et Sarah, deux enseignants du Maine, passent la soirée à la fête foraine. Johnny devine avec une précision troublante où s’arrêtera une roue de jeu."
+        "page": 16,
+        "summary": "Johnny et Sarah, tous deux enseignants, passent la soirée à la fête foraine. À la roue de la fortune, Johnny enchaîne des gains qu’il semble avoir prévus. La soirée les rapproche et donne à Sarah un premier aperçu d’un instinct qui dépasse la chance."
       },
       {
         "title": "Chapitre 2",
-        "summary": "Sarah, souffrante, rentre chez elle. Johnny repart seul et se retrouve pris dans un accident de voiture qui le laisse inconscient."
+        "page": 52,
+        "summary": "Après avoir raccompagné Sarah, Johnny reprend le chemin du retour en taxi. Une collision le laisse grièvement blessé et lui fait perdre connaissance."
       },
       {
         "title": "Chapitre 3",
-        "summary": "Herb, Vera et Sarah apprennent que Johnny est dans le coma. Vera s’accroche à sa foi, tandis que Sarah doit envisager une vie suspendue à un réveil incertain."
+        "page": 60,
+        "summary": "Herb et Vera apprennent l’accident en pleine nuit et se rendent à l’hôpital. Sarah découvre que l’opération ne garantit aucun réveil. Tandis que les visiteurs repartent, elle doit recommencer à vivre avec cette attente."
       },
       {
         "title": "Chapitre 4",
-        "summary": "À Castle Rock, un agresseur se prépare à attaquer Alma Frechette. Son crime inaugure une affaire que la police n’arrive pas à comprendre."
+        "page": 78,
+        "summary": "À Castle Rock, un homme attire une jeune fille à l’écart et la tue. La ville attribue instinctivement le crime à un étranger, ce qui l’empêche d’envisager que le danger puisse venir d’un des siens."
       },
       {
         "title": "Chapitre 5",
-        "summary": "Le coma se prolonge et les soins épuisent les économies des Smith. Sarah reconstruit sa vie, tandis que Stillson s’installe dans les affaires et que le meurtrier de Castle Rock fait d’autres victimes."
+        "page": 83,
+        "summary": "Pendant les années du coma, les soins épuisent les économies des Smith, Vera se tourne vers des prédicateurs et Sarah essaie de refaire sa vie. Stillson s’ancre dans la politique locale pendant que les crimes de Castle Rock reprennent."
       },
       {
         "title": "Chapitre 6",
-        "summary": "Johnny reprend conscience des années après l’accident. Le temps écoulé se lit dans le visage de ses parents et dans les nouvelles qu’il reçoit de Sarah."
+        "page": 106,
+        "summary": "Johnny se réveille pendant une tempête et cherche Sarah du regard. Il aperçoit un danger concernant une infirmière et découvre que ses jambes ne lui obéissent plus. Les visites de ses parents lui font mesurer tout ce qu’il a perdu pendant le coma."
       },
       {
         "title": "Chapitre 7",
-        "summary": "Les médecins constatent des lacunes dans la mémoire visuelle de Johnny. En prenant la main de Weizak, il apprend aussi une information inattendue sur la mère du médecin."
+        "page": 127,
+        "summary": "Les médecins examinent les séquelles de Johnny. En touchant une photographie, il entrevoit ce qui est arrivé à la mère du docteur Weizak pendant la guerre et assure au médecin qu’elle a survécu."
       },
       {
         "title": "Chapitre 8",
-        "summary": "Johnny découvre les événements politiques survenus pendant son coma. Weizak mesure les effets possibles d’une révélation publique des visions de son patient."
+        "page": 136,
+        "summary": "Johnny rattrape une partie de l’actualité et découvre l’ampleur des changements politiques survenus depuis l’accident. Weizak revient le voir pour parler de la piste ouverte par la vision et de la prudence qu’exige ce nouveau pouvoir."
       },
       {
         "title": "Chapitre 9",
-        "summary": "Johnny poursuit ses opérations et sa rééducation. Sarah lui rend visite et lui parle de la famille qu’elle a fondée pendant son absence."
+        "page": 142,
+        "summary": "Johnny subit une opération des jambes. Sarah lui rend visite et lui explique pourquoi elle ne l’a pas attendu. L’emplacement de son alliance perdue, qu’il lui révèle, la confronte à un don qui remet en jeu ce qu’elle croyait avoir laissé derrière elle."
       },
       {
         "title": "Chapitre 10",
-        "summary": "Johnny se dispute avec Vera au sujet de sa foi et de son traitement. Son ancien directeur évoque un retour à l’enseignement, tandis qu’un nouvel épisode attire l’attention sur son don."
+        "page": 160,
+        "summary": "La santé de Vera se dégrade alors que Johnny progresse en rééducation grâce à Eileen. Après une première prédiction qui a permis de sauver l’œil d’un enfant, il intervient de nouveau lorsqu’une vision l’alerte sur un incendie."
       },
       {
         "title": "Chapitre 11",
-        "summary": "Les journalistes viennent voir Johnny. Une vision concernant Dussault transforme la rencontre en esclandre et, le soir même, Herb lui annonce un accident de santé de Vera."
+        "page": 174,
+        "summary": "L’intérêt de la presse pour Johnny mène à une confrontation publique avec un journaliste sceptique, à qui il révèle un détail intime. Johnny regrette d’avoir utilisé son don sous le coup de la colère. Weizak lui apporte ensuite de mauvaises nouvelles de sa mère."
       },
       {
         "title": "Chapitre 12",
-        "summary": "Johnny se rend auprès de sa mère après son attaque. Vera interprète encore son pouvoir comme un signe et lui demande de l’utiliser pour accomplir son devoir."
+        "page": 186,
+        "summary": "Johnny et Herb retrouvent Vera à l’hôpital. Avant de mourir, elle exige de Johnny la promesse de prendre au sérieux la mission qu’elle croit liée à son réveil et de ne pas se détourner de son devoir."
       },
       {
         "title": "Chapitre 13",
-        "summary": "Devenu maire de Ridgeway, Stillson intimide le fils d’un conseiller municipal tout en préservant son crédit auprès du père. Dans une autre scène, Sarah tente de se détacher de ses souvenirs."
+        "page": 192,
+        "summary": "Stillson use de l’intimidation pour s’imposer auprès de jeunes hommes. De son côté, Sarah se dispute avec Walter, qui prend l’affaire Johnny à la légère, et tente de joindre l’hôpital pour reprendre contact."
       },
       {
         "title": "Chapitre 14",
-        "summary": "Installé chez Herb, Johnny reçoit des lettres qui oscillent entre vénération et accusation. Il repousse l’offre du journaliste Richard Dees, tandis que Stillson poursuit son ascension."
+        "page": 203,
+        "summary": "Un représentant de Vue intérieure veut transformer les visions de Johnny en produit médiatique. Johnny refuse. Ailleurs, Stillson utilise des photos compromettantes pour mettre un adversaire sous pression et préparer sa progression politique."
       },
       {
         "title": "Chapitre 15",
-        "summary": "Johnny et Sarah passent une dernière journée ensemble avec le petit Denny. Ils reconnaissent ce qui les lie et conviennent de prendre leurs distances."
+        "page": 229,
+        "summary": "Sarah rend visite à Johnny chez son père avec son fils Dennis. Les retrouvailles leur permettent de vivre l’intimité interrompue par l’accident. Ils se séparent ensuite et restent plusieurs années sans se revoir."
       },
       {
         "title": "Chapitre 16",
-        "summary": "Le shérif Bannerman demande l’aide de Johnny pour résoudre les meurtres de Castle Rock. Les visions de Johnny orientent l’enquête vers Frank Dodd, un homme que la police connaissait bien."
+        "page": 244,
+        "summary": "Johnny finit par aider le shérif Bannerman sur les meurtres de Castle Rock. Les visions conduisent à Frank Dodd, un membre de la police locale. Après le dénouement, Johnny pense avoir accompli le devoir dont Vera lui parlait."
       },
       {
         "title": "Chapitre 17",
-        "summary": "Johnny devient le professeur particulier de Chuck Chatsworth, qui doit progresser en lecture pour rester dans ses équipes sportives. Le garçon lui redonne le goût d’enseigner."
+        "page": 309,
+        "summary": "Pour échapper à la publicité née de l’enquête, Johnny devient le précepteur de Chuck Chatsworth. Il retrouve le plaisir d’enseigner et aide l’adolescent, qui lit avec difficulté, à prendre confiance en ses capacités."
       },
       {
         "title": "Chapitre 18",
-        "summary": "Sonny Elliman use de la menace pour faire taire des personnes au courant des affaires de Stillson et préserver la campagne de son patron."
+        "page": 324,
+        "summary": "Un homme menace Warren Richardson pour lui faire comprendre ce qu’il risque s’il s’oppose à Stillson. Après son départ, Richardson envisage de parler mais laisse finalement à quelqu’un d’autre le soin de dénoncer les faits."
       },
       {
         "title": "Chapitre 19",
-        "summary": "Johnny observe la campagne présidentielle et se rappelle sa rencontre avec Jimmy Carter. À la télévision, la candidature de Stillson au Congrès lui donne une raison de s’intéresser à lui."
+        "page": 330,
+        "summary": "Johnny repense à une rencontre au cours de laquelle il a prédit l’élection de Jimmy Carter. À la télévision, il découvre la campagne de Greg Stillson et s’interroge sur l’attrait que le candidat exerce malgré ses méthodes."
       },
       {
         "title": "Chapitre 20",
-        "summary": "Johnny se rend à un meeting de Stillson et lui serre la main. La vision qui le frappe lui montre un avenir où ce politicien parvient à déclencher une catastrophe."
+        "page": 348,
+        "summary": "Johnny assiste à un rassemblement de Stillson et lui serre la main. Le contact lui montre un avenir où l’ascension du candidat menace bien davantage que sa circonscription. La violence de la vision le fait perdre connaissance."
       },
       {
         "title": "Chapitre 21",
-        "summary": "La police et le FBI questionnent Johnny après le meeting. De retour chez les Chatsworth, il entend Ngo raconter comment des villageois ont piégé un tigre qui les menaçait."
+        "page": 365,
+        "summary": "Après avoir répondu à la police, Johnny cherche à comprendre qui est Stillson. Il examine son passé et discute avec Ngo Phat de ce qu’on peut faire lorsqu’on pressent un danger que les autres refusent de voir."
       },
       {
         "title": "Chapitre 22",
-        "summary": "Au mariage de son père, Johnny interroge un ancien combattant sur la possibilité de prévenir un désastre historique. Toujours préoccupé par Stillson, il pose ensuite la même question à Chuck."
+        "page": 396,
+        "summary": "Herb épouse Charlene. Johnny demande à plusieurs proches ce qu’ils feraient s’ils pouvaient intervenir avant l’arrivée de Hitler au pouvoir. Les réponses contradictoires lui montrent le poids moral de toute décision fondée sur une certitude que personne d’autre ne partage."
       },
       {
         "title": "Chapitre 23",
-        "summary": "Une vision fait pressentir à Johnny un incendie après la remise des diplômes. Chuck et certains camarades changent leurs projets grâce à son avertissement."
+        "page": 404,
+        "summary": "Après la remise des diplômes de Chuck, Johnny entrevoit une catastrophe lors de la fête prévue chez Cathy. Ses avertissements suscitent des réactions diverses. L’incendie éclate malgré eux et le force à reconnaître qu’une intervention incomplète peut laisser se produire le pire."
       },
       {
         "title": "Chapitre 24",
-        "summary": "Des lettres entre Johnny, Roger et Chuck donnent les suites de l’incendie. Roger veut régler les frais médicaux de Johnny et Chuck lui transmet des nouvelles de Stillson."
+        "page": 421,
+        "summary": "Lettres et coupures de presse prolongent le récit après l’incendie. Les Chatsworth cherchent à remercier Johnny, qui s’est éloigné, tandis que d’autres documents montrent Stillson consolider son influence."
       },
       {
         "title": "Chapitre 25",
-        "summary": "Johnny rassemble des informations sur Stillson pendant que sa propre santé décline. L’ascension du politicien réduit le temps dont il dispose pour prendre une décision."
+        "page": 429,
+        "summary": "Installé à l’écart, Johnny consigne l’ascension de Stillson dans ses carnets. Il revient sur les limites de son intervention chez Cathy et examine les moyens d’empêcher la catastrophe annoncée, persuadé à tort qu’il dispose encore de beaucoup de temps."
       },
       {
         "title": "Chapitre 26",
-        "summary": "Johnny quitte son quotidien et se prépare à intervenir contre Stillson. Il écrit à ses proches pour leur laisser une explication."
+        "page": 436,
+        "summary": "L’état de Johnny se détériore. Il retourne en Nouvelle-Angleterre, apprend que Stillson va tenir une réunion dans la région et commence à écrire à son père pour lui expliquer sa décision."
       },
       {
         "title": "Chapitre 27",
-        "summary": "Johnny met son plan à exécution lors d’une réunion publique. La réaction de Stillson, photographié alors qu’il se protège derrière un enfant, modifie le cours de sa carrière."
+        "page": 450,
+        "summary": "Lors de la réunion, Johnny tente d’arrêter Stillson. En prenant un enfant pour bouclier, le politicien révèle publiquement sa lâcheté. Grièvement blessé, Johnny comprend que le futur qu’il redoutait a changé."
       },
       {
         "title": "Chapitre 28",
-        "summary": "Les lettres, commissions et témoignages reviennent sur les motivations de Johnny. Une photographie explique la chute politique de Stillson, et Sarah rend une dernière visite à Johnny après sa mort."
+        "page": 473,
+        "summary": "La dernière partie rassemble la lettre de Johnny, les éléments recueillis après l’événement et le témoignage de Weizak. Le roman s’achève sur une visite de Sarah à la tombe de Johnny, où elle revient sur ce qu’ils ont perdu et sur la décision qu’il a prise."
       }
     ],
     "review_links": [
       "https://www.critiqueslibres.com/livre/10386-dead-zone-king-stephen",
-      "https://club-stephenking.fr/dead-zone-laccident-de-stephen-king"
+      "https://club-stephenking.fr/dead-zone-laccident-de-stephen-king",
+      "https://booknode.com/dead_zone_016726/commentaires?sort=date"
     ],
     "publishedAt": "2026-12-02T20:05:00Z",
     "pendingPdf": true,
     "plannedAccessLevel": 1,
-    "pdfSha256": "4a94cb8d201f29abd8bc26a8f9ecc9aabac319a082004af4d69ff2c52f87d3bd",
+    "pdfSha256": "ee2315f445e05897eeaf2be3540f3bdffa0d516d541d52a38fba3da703d770a8",
     "presentation": "Après plusieurs années dans le coma, Johnny Smith voit parfois l’avenir de ceux qu’il touche. Ce don l’entraîne dans une enquête criminelle puis le place face à un homme politique dont l’ascension pourrait avoir des conséquences désastreuses.",
     "shelves": [
       {
