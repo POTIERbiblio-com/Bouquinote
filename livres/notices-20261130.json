@@ -3027,5 +3027,89 @@
         "answer": "C’est une uchronie : Stephen King s’appuie sur des personnages et événements réels pour imaginer ce qui se passerait si Jake pouvait modifier le passé."
       }
     ]
+  },
+  {
+    "id": "dec2026-king-institut",
+    "title": "L’Institut",
+    "author": "Stephen King",
+    "genre": "fiction",
+    "sub": 2,
+    "shelves": [
+      {
+        "genre": "fiction",
+        "sub": "8"
+      },
+      {
+        "genre": "fiction",
+        "sub": "1"
+      }
+    ],
+    "summary": "Luke Ellis, douze ans, est kidnappé et enfermé avec d’autres enfants doués de capacités psychiques. Dans un lieu où les adultes traitent ces enfants comme du matériel d’expérience, Luke s’appuie sur ses amis pour comprendre ce qu’on leur fait et trouver une issue. En Caroline du Sud, l’ancien policier Tim Jamieson ignore encore que son nouveau poste va croiser le chemin de Luke.",
+    "presentation": "Luke Ellis, douze ans, est kidnappé et enfermé avec d’autres enfants doués de capacités psychiques. Dans un lieu où les adultes traitent ces enfants comme du matériel d’expérience, Luke s’appuie sur ses amis pour comprendre ce qu’on leur fait et trouver une issue. En Caroline du Sud, l’ancien policier Tim Jamieson ignore encore que son nouveau poste va croiser le chemin de Luke.",
+    "year": 2019,
+    "edition": {
+      "publisher": "Albin Michel",
+      "language": "Français",
+      "year": "2020",
+      "isbn": "9782226449481",
+      "translator": "Jean Esch"
+    },
+    "pdfPages": 785,
+    "chapterUnit": "Parties du roman",
+    "chapters": [
+      {
+        "page": 10,
+        "title": "Le veilleur de nuit",
+        "summary": "Tim Jamieson abandonne son voyage vers New York. Arrivé à DuPray, en Caroline du Sud, il trouve un emploi de veilleur de nuit auprès de la police locale."
+      },
+      {
+        "page": 63,
+        "title": "Le gamin intelligent",
+        "summary": "À Minneapolis, Luke Ellis envisage des études universitaires malgré son jeune âge. Son avenir bascule quand des intrus assassinent ses parents, l’enlèvent et le transportent dans une réplique de sa chambre."
+      },
+      {
+        "page": 106,
+        "title": "Pas de piqûres, pas de points",
+        "summary": "Kalisha explique à Luke les usages de l’Avant. Les enfants y subissent des tests, des injections et un système de récompenses qui encourage leur soumission. Ceux qu’on envoie à l’Arrière disparaissent de leur quotidien."
+      },
+      {
+        "page": 161,
+        "title": "Maureen et Avery",
+        "summary": "Luke se rapproche de Maureen, qui travaille à l’Institut, et d’Avery, un garçon dont la télépathie change les possibilités de communication entre les enfants. Les départs vers l’Arrière rendent une évasion plus urgente."
+      },
+      {
+        "page": 271,
+        "title": "Évasion",
+        "summary": "Grâce à Maureen et à Avery, Luke prépare une sortie, retire le dispositif qui sert à le suivre et fuit à travers les bois. Le garçon tente de mettre assez de distance entre lui et ceux qui le recherchent."
+      },
+      {
+        "page": 378,
+        "title": "L’enfer attend",
+        "summary": "L’Institut diligente une chasse à l’homme. Réfugié à DuPray, Luke rencontre Tim et doit convaincre des adultes que son histoire et le danger qui vient de le suivre sont réels."
+      },
+      {
+        "page": 475,
+        "title": "L’enfer est là",
+        "summary": "Les agents de l’Institut cherchent à récupérer Luke. À DuPray, Tim et ses collègues ripostent. À l’Arrière, Avery et les autres captifs essaient de reprendre le contrôle de leurs pouvoirs."
+      },
+      {
+        "page": 631,
+        "title": "Le gros téléphone",
+        "summary": "Les enfants relient leurs esprits à ceux des pensionnaires de l’Arrière. Pendant que Luke et Tim reviennent vers l’Institut, cette action collective transforme la lutte contre le personnel en un combat pour survivre."
+      },
+      {
+        "page": 719,
+        "title": "L’homme au cheveu sur la langue",
+        "summary": "Les survivants tentent de se reconstruire. Un représentant du programme expose à Tim et à Luke la justification invoquée pour les expériences. Luke remet en cause la confiance que le programme accorde à ses prédictions."
+      }
+    ],
+    "publishedAt": "2026-12-02T20:00:00Z",
+    "pendingPdf": true,
+    "plannedAccessLevel": 2,
+    "cover": "images/couvertures/stephen-king/institut.webp",
+    "review_links": [
+      "https://www.theguardian.com/books/2019/sep/15/the-institute-by-stephen-king-review"
+    ],
+    "pdfSha256": "a31fa9d0a3c0e09d2692189883998d4a45df9d529ec722a2211684e972aa5364"
   }
 ]
