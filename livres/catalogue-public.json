@@ -1,6 +1,261 @@
 {
   "books": [
     {
+      "title": "Le crime du golf",
+      "author": "Agatha Christie",
+      "category": "Fiction",
+      "subcategory": "Suspense",
+      "description": "Appelé à l’aide par un homme d’affaires installé sur la côte française, Hercule Poirot arrive à Merlinville après sa mort. Le corps de Paul Renauld repose dans une fosse sur un terrain de golf en construction. Entre une lettre signée Bella et le témoignage de la veuve, Poirot et Hastings doivent reconstituer une nuit dont les indices se contredisent.",
+      "summary": "Paul Renauld est assassiné avant que Poirot puisse répondre à son appel. Sa femme raconte une intrusion nocturne, mais le lieu choisi pour la fosse, un pardessus et une montre déréglée amènent le détective à douter du récit. Tandis que l’inspecteur Giraud s’attache aux traces matérielles, Poirot remonte jusqu’à une affaire criminelle ancienne. La découverte d’un second corps et la rencontre de Hastings avec une jeune femme surnommée Cendrillon compliquent l’enquête.",
+      "publisher": "Le Masque",
+      "publication_year": 1999,
+      "isbn": "9782702422588",
+      "language": "Français",
+      "pdfPages": 272,
+      "edition": {
+        "original": "1923",
+        "translator": "Françoise Bouillot",
+        "collection": "Le Masque",
+        "pages": 219
+      },
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Une compagne de voyage",
+          "page": 4,
+          "page_start": 4,
+          "page_end": 9,
+          "summary": "Dans le train de Paris à Calais, le capitaine Hastings fait la connaissance d’une jeune femme au franc-parler. Il lui raconte comment son ami Hercule Poirot a résolu l’affaire de Styles. Avant de le quitter, la jeune femme lui donne pour seul nom celui de Cendrillon."
+        },
+        {
+          "number": 2,
+          "title": "Un appel au secours",
+          "page": 10,
+          "page_start": 10,
+          "page_end": 18,
+          "summary": "À Londres, Poirot reçoit une lettre urgente de Paul Renauld, qui affirme que sa vie est en danger. Il part avec Hastings pour Merlinville, où ils croisent une jeune femme qui attire leur attention. À l’entrée de la villa Geneviève, un agent leur apprend que Renauld a été assassiné."
+        },
+        {
+          "number": 3,
+          "title": "La villa Geneviève",
+          "page": 19,
+          "page_start": 19,
+          "page_end": 31,
+          "summary": "Le commissaire Bex et le juge Hautet présentent les premiers éléments de l’enquête. Renauld a été découvert dans une fosse sur le futur terrain de golf, et sa femme a été retrouvée ligotée. Poirot s’interroge aussi sur le congé que la victime a accordé à son chauffeur alors qu’elle lui avait promis une voiture."
+        },
+        {
+          "number": 4,
+          "title": "La lettre signée Bella",
+          "page": 32,
+          "page_start": 32,
+          "page_end": 41,
+          "summary": "Une lettre d’amour signée Bella, retrouvée dans la poche du mort, ouvre une piste sentimentale. Le testament et un cheveu trouvé dans un fauteuil retiennent aussi l’attention des enquêteurs. Devant le corps, Poirot remarque que Renauld ne portait que ses sous-vêtements sous un pardessus étonnamment long."
+        },
+        {
+          "number": 5,
+          "title": "Le récit de Mme Renauld",
+          "page": 42,
+          "page_start": 42,
+          "page_end": 53,
+          "summary": "Mme Renauld raconte que deux hommes ont fait irruption dans sa chambre et ont emmené son mari après l’avoir ligotée. Elle reconnaît le poignard comme un cadeau de son fils Jack. Quand on lui montre le corps, sa douleur convainc Poirot de revoir sa première hypothèse."
+        },
+        {
+          "number": 6,
+          "title": "Le théâtre du crime",
+          "page": 54,
+          "page_start": 54,
+          "page_end": 61,
+          "summary": "Poirot examine la fosse et ses abords avec l’inspecteur Giraud. Le terrain est en travaux et Renauld s’était personnellement intéressé au chantier. Là où Giraud voit la preuve que les meurtriers étaient des étrangers, Poirot envisage que la fosse ait été choisie pour être découverte."
+        },
+        {
+          "number": 7,
+          "title": "La mystérieuse Mme Daubreuil",
+          "page": 62,
+          "page_start": 62,
+          "page_end": 75,
+          "summary": "L’enquête conduit à Mme Daubreuil, une voisine que Renauld fréquentait, et à sa fille Marthe. Hastings se laisse séduire par Marthe, tandis que Poirot remarque son inquiétude. Le visage de sa mère lui rappelle un portrait lié à une ancienne affaire de meurtre."
+        },
+        {
+          "number": 8,
+          "title": "Une rencontre inattendue",
+          "page": 76,
+          "page_start": 76,
+          "page_end": 86,
+          "summary": "Hastings retrouve Cendrillon à Merlinville. À sa demande, il lui fait visiter les lieux et lui montre le corps de Renauld dans la remise. Il lui laisse ainsi l’occasion de voir des pièces de l’enquête auxquelles elle n’aurait pas dû avoir accès."
+        },
+        {
+          "number": 9,
+          "title": "Giraud trouve des indices",
+          "page": 87,
+          "page_start": 87,
+          "page_end": 95,
+          "summary": "Giraud se fonde sur un mégot et une allumette pour défendre sa piste. Poirot relève deux détails négligés par son rival : la montre de Mme Renauld avance de deux heures et un massif de fleurs ne porte aucune empreinte. Gabriel Stonor arrive au cours de leur échange."
+        },
+        {
+          "number": 10,
+          "title": "Gabriel Stonor",
+          "page": 96,
+          "page_start": 96,
+          "page_end": 104,
+          "summary": "Stonor, le secrétaire de Renauld, renseigne les enquêteurs sur la famille et les affaires de son employeur. Il défend Mme Renauld contre l’hypothèse d’un drame de la jalousie. À sa surprise, la veuve reconnaît qu’une liaison avec Mme Daubreuil reste possible."
+        },
+        {
+          "number": 11,
+          "title": "Jack Renauld",
+          "page": 105,
+          "page_start": 105,
+          "page_end": 118,
+          "summary": "Jack explique le départ précipité que son père lui avait ordonné. Pendant l’interrogatoire, on découvre que le poignard a disparu, et Hastings doit avouer qu’il a ouvert la remise pour Cendrillon. En quittant la villa, Poirot mesure un pardessus suspendu dans le vestibule."
+        },
+        {
+          "number": 12,
+          "title": "Poirot éclaircit certains points",
+          "page": 119,
+          "page_start": 119,
+          "page_end": 128,
+          "summary": "Poirot revient sur le pardessus, l’avance de la montre et le massif où la terre a été ratissée. Ces détails s’accordent mal avec le récit d’une intrusion improvisée. Hastings en vient à penser que Mme Renauld pourrait chercher à protéger quelqu’un."
+        },
+        {
+          "number": 13,
+          "title": "La fille aux yeux inquiets",
+          "page": 129,
+          "page_start": 129,
+          "page_end": 137,
+          "summary": "Hastings retrouve Marthe et apprend qu’elle s’intéresse de près à ce que sait Poirot. À son retour à la villa, une domestique lui annonce qu’un inconnu a été retrouvé dans la cabane à outils, un poignard fiché dans la poitrine."
+        },
+        {
+          "number": 14,
+          "title": "Le second cadavre",
+          "page": 138,
+          "page_start": 138,
+          "page_end": 146,
+          "summary": "Les enquêteurs examinent l’inconnu découvert près de la première fosse. Giraud voudrait faire coïncider sa mort avec le vol du poignard. Le médecin la situe au moins quarante-huit heures plus tôt, ce qui contredit cette chronologie."
+        },
+        {
+          "number": 15,
+          "title": "Une photographie",
+          "page": 147,
+          "page_start": 147,
+          "page_end": 156,
+          "summary": "Poirot relève que la plaie du second corps a à peine saigné et que les vêtements ne sont pas troués. Il montre ensuite à Hastings une ancienne photographie : la femme qu’ils connaissent comme Mme Daubreuil portait jadis le nom de Mme Beroldy."
+        },
+        {
+          "number": 16,
+          "title": "L’affaire Beroldy",
+          "page": 157,
+          "page_start": 157,
+          "page_end": 162,
+          "summary": "Hastings revient sur le meurtre de M. Beroldy. Son épouse avait d’abord attribué le crime à des intrus, puis mis en cause son amant Georges Conneau. Elle a été acquittée, Conneau a disparu et elle a quitté Paris avec sa fille."
+        },
+        {
+          "number": 17,
+          "title": "Où nous poursuivons nos recherches",
+          "page": 163,
+          "page_start": 163,
+          "page_end": 171,
+          "summary": "Hastings soupçonne Mme Daubreuil à cause des ressemblances entre les deux affaires, mais Poirot refuse d’y voir une preuve. Il envoie Jack vérifier le dépôt d’une valise imaginaire à la gare d’Abbalac afin de pouvoir retourner à la villa sans lui."
+        },
+        {
+          "number": 18,
+          "title": "Giraud passe à l’action",
+          "page": 172,
+          "page_start": 172,
+          "page_end": 178,
+          "summary": "Giraud resserre ses soupçons autour de Jack et l’arrête pour le meurtre de son père. Poirot conteste sa lecture d’un cheveu retrouvé sur le poignard. Profitant de la confusion, il emporte discrètement une photographie trouvée dans la chambre de Jack."
+        },
+        {
+          "number": 19,
+          "title": "Où je fais fonctionner mes cellules grises",
+          "page": 179,
+          "page_start": 179,
+          "page_end": 185,
+          "summary": "Giraud expose les indices qui, selon lui, accablent Jack. Poirot conteste l’idée que Jack ait été le seul à pouvoir mettre la main sur le poignard. En reprenant les faits, Hastings se demande ce qu’est devenu Georges Conneau."
+        },
+        {
+          "number": 20,
+          "title": "Une affirmation stupéfiante",
+          "page": 186,
+          "page_start": 186,
+          "page_end": 198,
+          "summary": "Poirot annonce que Paul Renauld et Georges Conneau étaient le même homme. Le passé de Renauld explique le chantage et les ressemblances avec l’affaire Beroldy. Poirot soutient que Renauld avait organisé lui-même la mise en scène de sa mort."
+        },
+        {
+          "number": 21,
+          "title": "Les déductions d’Hercule Poirot",
+          "page": 199,
+          "page_start": 199,
+          "page_end": 206,
+          "summary": "Poirot explique comment les Renauld comptaient utiliser le corps du chemineau pour simuler l’assassinat de Paul, qui devait disparaître. Il reconstitue la mise en scène à partir des vêtements et du poignard. Une photo dédicacée par Bella trouble Hastings, qui croit reconnaître Cendrillon."
+        },
+        {
+          "number": 22,
+          "title": "Je découvre l’amour",
+          "page": 207,
+          "page_start": 207,
+          "page_end": 218,
+          "summary": "Hastings retrouve Cendrillon en Angleterre et comprend qu’il est amoureux d’elle. Convaincu qu’elle est Bella, il tente de la protéger en assurant à Poirot qu’ils étaient ensemble au moment où la visiteuse de Renauld se trouvait à Merlinville."
+        },
+        {
+          "number": 23,
+          "title": "Des soucis en perspective",
+          "page": 219,
+          "page_start": 219,
+          "page_end": 223,
+          "summary": "L’accusation contre Jack pousse Poirot et Hastings à revenir en France. Hastings craint que les révélations qui pourraient innocenter Jack n’incriminent la jeune femme qu’il aime. Il compte sur Poirot pour éviter les deux issues."
+        },
+        {
+          "number": 24,
+          "title": "Sauvez-le !",
+          "page": 224,
+          "page_start": 224,
+          "page_end": 233,
+          "summary": "Poirot apprend que Jack avait fait fabriquer trois poignards identiques, ce qui réduit la valeur de l’argument fondé sur l’arme. Il expose sa reconstitution à Marthe. Persuadée que Jack est innocent, elle le supplie de le sauver."
+        },
+        {
+          "number": 25,
+          "title": "Un dénouement inattendu",
+          "page": 234,
+          "page_start": 234,
+          "page_end": 238,
+          "summary": "Alors que Jack doit répondre de l’accusation, une jeune femme se présente pour avouer le meurtre. Hastings reconnaît Bella Duveen, la femme du portrait, et comprend qu’il l’avait confondue avec Cendrillon."
+        },
+        {
+          "number": 26,
+          "title": "Je reçois une lettre",
+          "page": 239,
+          "page_start": 239,
+          "page_end": 244,
+          "summary": "Hastings reçoit une lettre de Cendrillon, qui lui révèle son identité et sa relation avec Bella. Sans adresse pour lui répondre et incertain de ses sentiments, il se tourne vers Poirot, qui promet de l’aider à la retrouver."
+        },
+        {
+          "number": 27,
+          "title": "Le récit de Jack Renauld",
+          "page": 245,
+          "page_start": 245,
+          "page_end": 259,
+          "summary": "Jack raconte ce qu’il sait de la nuit du meurtre et pourquoi il a couvert Bella. Poirot retourne à la villa pour empêcher une nouvelle attaque. Dulcie intervient auprès de Mme Renauld, et Marthe Daubreuil, la véritable meurtrière, meurt dans la lutte."
+        },
+        {
+          "number": 28,
+          "title": "La fin du voyage",
+          "page": 260,
+          "page_start": 260,
+          "page_end": 272,
+          "summary": "Poirot récapitule les indices qui désignaient Marthe et explique comment le projet de Renauld s’est retourné contre lui. Jack quitte la France pour reprendre les affaires de son père en Amérique du Sud. Hastings retrouve Dulcie, sa Cendrillon, et lui avoue son amour."
+        }
+      ],
+      "review_links": [
+        "https://www.senscritique.com/livre/le_crime_du_golf/430910/critiques",
+        "https://booknode.com/le_crime_du_golf_065754"
+      ],
+      "published": true,
+      "rights_verified": true,
+      "published_at": "2026-12-02T20:23:36Z",
+      "id": "le-crime-du-golf-agatha-christie",
+      "pdf_path": "livres/le-crime-du-golf-agatha-christie/livre.pdf",
+      "cover_path": "livres/le-crime-du-golf-agatha-christie/couverture.jpg"
+    },
+    {
       "title": "Le Secret de Chimneys",
       "author": "Agatha Christie",
       "category": "Fiction",
