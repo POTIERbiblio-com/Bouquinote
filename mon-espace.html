@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Mon espace · Bouquinote</title><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/carnet-pastel.css"><link rel="stylesheet" href="css/collage.css"><link rel="stylesheet" href="css/reliure.css"><link rel="stylesheet" href="css/carnet-illustre.css">
-<link rel="stylesheet" href="css/atelier.css"><link rel="stylesheet" href="css/objets.css"><link rel="stylesheet" href="css/lecture-atelier.css"><link rel="stylesheet" href="css/roses-carnet.css"><link rel="stylesheet" href="css/edition.css"><link rel="stylesheet" href="css/outils-lecture.css"><link rel="stylesheet" href="css/graphisme.css"><link rel="stylesheet" href="css/comptes.css"><link rel="stylesheet" href="css/mon-espace-refonte.css"><link rel="manifest" href="manifest.webmanifest?v=livre-20261120"><meta name="theme-color" content="#7a3560"><link rel="stylesheet" href="css/cercle-banners.css"><link rel="stylesheet" href="css/favoris-listes.css?v=coeur-20261119-3"><link rel="stylesheet" href="css/propositions-suivi.css"><link rel="stylesheet" href="css/plan-locks.css">
+<link rel="stylesheet" href="css/atelier.css"><link rel="stylesheet" href="css/objets.css"><link rel="stylesheet" href="css/lecture-atelier.css"><link rel="stylesheet" href="css/roses-carnet.css"><link rel="stylesheet" href="css/edition.css"><link rel="stylesheet" href="css/outils-lecture.css"><link rel="stylesheet" href="css/graphisme.css"><link rel="stylesheet" href="css/comptes.css"><link rel="stylesheet" href="css/mon-espace-refonte.css"><link rel="manifest" href="manifest.webmanifest?v=installation-20261202"><meta name="theme-color" content="#7a3560"><link rel="stylesheet" href="css/cercle-banners.css"><link rel="stylesheet" href="css/favoris-listes.css?v=coeur-20261119-3"><link rel="stylesheet" href="css/propositions-suivi.css"><link rel="stylesheet" href="css/plan-locks.css">
 <link rel="icon" type="image/png" sizes="48x48" href="images/favicon-48.png"><link rel="icon" type="image/png" sizes="192x192" href="images/raccourci-192.png?v=livre-20261120"><link rel="apple-touch-icon" sizes="180x180" href="images/raccourci-apple.png?v=livre-20261120">
 <link rel="stylesheet" href="css/catalogue-recherche.css">
 <link rel="stylesheet" href="css/review-discussions.css"><link rel="stylesheet" href="css/ux.css?v=6"><link rel="stylesheet" href="css/doudou.css?v=16">
@@ -45,7 +45,7 @@
 </div><button class="btn secondary" type="reset">Effacer les filtres</button></form><p id="recent-reviews-status" role="status"></p><div id="recent-reviews-list"></div><button type="button" class="btn secondary" id="mark-review-notifications" hidden>Marquer les critiques comme lues</button> <button type="button" class="btn secondary" id="recent-reviews-more" hidden>Afficher plus</button></section></section>
 <section class="admin-shortcut" id="admin-proposals-shortcut" hidden style="margin:20px 0;padding:18px 25px;background:#e9daf6;border:1px solid #c5a6d6;border-radius:14px"><strong>✦ Atelier des propositions</strong> <a class="btn" href="admin-propositions.html">Gérer les propositions ↗</a> <a class="btn secondary" href="publier-livre.html">Ajouter un livre au catalogue ↗</a> <span id="proposals-count" role="status"></span></section>
 <section aria-labelledby="pocket-title"><header class="desk-opening">
-  <div class="desk-heading"><h1 id="pocket-title">Mon <em>espace</em></h1><div class="banner-actions"><a href="#mes-traces">Ouvrir mon carnet <span aria-hidden="true">↓</span></a></div></div>
+  <div class="desk-heading"><h1 id="pocket-title">Mon <em>espace</em></h1><div class="banner-actions"><a href="#mes-traces">Ouvrir mon carnet <span aria-hidden="true">↓</span></a><span hidden><button type="button" class="btn secondary" data-install-app aria-controls="app-install-help">Installer Bouquinote</button></span></div><p id="app-install-help" data-install-status hidden role="status">Sur Android, ouvre le menu de Chrome, puis « Ajouter à l’écran d’accueil » et « Installer » si cette option est proposée. Recherche ensuite « Bouquinote » dans la liste de tes applis. Si Chrome propose « Créer un raccourci », l’icône apparaît sur l’écran d’accueil. Sur iPhone, ouvre le menu Partager de Safari, puis « Sur l’écran d’accueil ».</p></div>
   <figure class="desk-composition" aria-hidden="true">
     <img class="desk-photo" src="images/atelier/carnets-sous-les-pieds.jpg" alt="">
     <img class="desk-detail" src="images/carnet-illustre/lecture-rose.jpg" alt="" loading="lazy" decoding="async">
@@ -53,7 +53,7 @@
     <img class="desk-shelf" src="images/collage/etagere-etoilee.jpg" alt="" loading="lazy" decoding="async">
   </figure>
 </header>
-<script src="js/quentin-workspace.js?v=acces-quentin-3" type="module"></script>
+<script src="js/quentin-workspace.js?v=acces-quentin-4" type="module"></script>
 <section id="firebase-account" class="bq-account" aria-label="Mon compte"><h2 class="bq-sr">Mon compte</h2><p id="firebase-status" role="status">Vérification de ta connexion…</p><div id="firebase-logged" hidden><a id="firebase-admin-link" href="admin-catalogue.html" hidden style="display:none;margin:0 12px 12px 0;padding:13px 19px;background:#86486d;color:white;border-radius:24px;text-decoration:none;font-weight:700">✦ Administration du catalogue</a><button id="firebase-logout" type="button">Changer de compte / Me déconnecter</button></div><div id="firebase-guest" hidden><a class="btn" href="connexion-firebase.html">Se connecter ou créer un compte</a></div></section>
  <div class="tool-groups desk-index bq-desk" id="mes-traces" tabindex="-1">
 <section class="tool-group">
@@ -101,7 +101,8 @@ onAuthStateChanged(auth,async user=>{const link=$f('firebase-admin-link'),premiu
 $f('firebase-logout').onclick=async()=>{try{await signOut(auth);location.assign('connexion-firebase.html');}catch(e){$f('firebase-status').textContent='Déconnexion impossible : '+(e.code||'erreur inconnue');}};
 </script>
 
-<script>if("serviceWorker" in navigator)window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));</script><script type="module" src="js/propositions-compte.js?v=decisions-20261119"></script><script src="js/quentin-nav.js?v=1" type="module"></script>
+<script>if("serviceWorker" in navigator)window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));</script><script type="module" src="js/propositions-compte.js?v=decisions-20261119"></script>
 <script src="js/ux.js?v=7" defer></script>
+<script src="js/install-app.js?v=20261202" defer></script>
 </body>
 </html>

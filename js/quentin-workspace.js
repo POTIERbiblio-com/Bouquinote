@@ -22,39 +22,12 @@ async function renderWorkspace(account){
   footer?.remove();
   footer=null;
   if(!isQuentinAccount(account))return;
+  if(account.emailVerified)showShortcuts();
   try{
     const quentin=await hasQuentinAccess(account);
     if(request!==generation)return;
     if(!quentin)throw Error('Compte non confirmé.');
-
-    const heading=document.createElement('h2');
-    heading.textContent='Espace Quentin';
-    const navigation=document.createElement('nav');
-    navigation.className='banner-actions';
-    navigation.setAttribute('aria-label','Espace Quentin');
-    const library=document.createElement('a');
-    library.className='btn';
-    library.href='bibliotheque-privee.html';
-    library.textContent='Ma bibliothèque privée';
-    const reviews=document.createElement('a');
-    reviews.className='btn secondary';
-    reviews.href='critiques-recentes.html';
-    reviews.textContent='Critiques récentes';
-    const count=document.createElement('span');
-    count.dataset.unread='';
-    count.textContent=unread?' ('+unread+')':'';
-    reviews.append(count);
-    const addBook=document.createElement('a');
-    addBook.className='btn secondary';
-    addBook.href='publier-livre.html?selection=privee';
-    addBook.textContent='Ajouter un livre privé';
-    const ready=document.createElement('a');
-    ready.className='btn secondary';
-    ready.href='import-prive.html';
-    ready.textContent='Livres prêts à ajouter (11)';
-    navigation.append(library,ready,addBook,reviews);
-    workspace.append(heading,navigation);
-    workspace.hidden=false;
+    if(workspace.hidden)showShortcuts();
     inbox.hidden=false;
     if(!document.querySelector('script[data-quentin-catalogue]')){
       const catalogue=document.createElement('script');
@@ -86,5 +59,35 @@ async function renderWorkspace(account){
     workspace.append(retry);
     workspace.hidden=false;
   }
+}
+function showShortcuts(){
+  const heading=document.createElement('h2');
+  heading.textContent='Espace Quentin';
+  const navigation=document.createElement('nav');
+  navigation.className='banner-actions';
+  navigation.setAttribute('aria-label','Espace Quentin');
+  const library=document.createElement('a');
+  library.className='btn';
+  library.href='bibliotheque-privee.html';
+  library.textContent='Ma bibliothèque privée';
+  const reviews=document.createElement('a');
+  reviews.className='btn secondary';
+  reviews.href='critiques-recentes.html';
+  reviews.textContent='Toutes les critiques';
+  const count=document.createElement('span');
+  count.dataset.unread='';
+  count.textContent=unread?' ('+unread+')':'';
+  reviews.append(count);
+  const addBook=document.createElement('a');
+  addBook.className='btn secondary';
+  addBook.href='publier-livre.html?selection=privee';
+  addBook.textContent='Ajouter un livre privé';
+  const ready=document.createElement('a');
+  ready.className='btn secondary';
+  ready.href='import-prive.html';
+  ready.textContent='Livres prêts à ajouter (11)';
+  navigation.append(library,ready,addBook,reviews);
+  workspace.append(heading,navigation);
+  workspace.hidden=false;
 }
 onAccount(renderWorkspace);
