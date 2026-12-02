@@ -2564,8 +2564,8 @@
     "author": "Stephen King",
     "genre": "fiction",
     "sub": 8,
-    "presentation": "À Chamberlain, Carrie White subit les humiliations de ses camarades et le contrôle religieux de sa mère. Quand ses pouvoirs de télékinésie se réveillent, elle commence à prendre des décisions pour elle-même. Une invitation au bal lui donne l’espoir d’être enfin acceptée, mais une vengeance se prépare. Le roman mêle le récit des événements à des témoignages et des documents rédigés après le drame.",
-    "summary": "À Chamberlain, Carrie White subit les humiliations de ses camarades et le contrôle religieux de sa mère. Quand ses pouvoirs de télékinésie se réveillent, elle commence à prendre des décisions pour elle-même. Une invitation au bal lui donne l’espoir d’être enfin acceptée, mais une vengeance se prépare. Le roman mêle le récit des événements à des témoignages et des documents rédigés après le drame.",
+    "presentation": "Carrie White, une lycéenne tenue à l’écart par ses camarades et dominée par sa mère, découvre qu’elle peut déplacer des objets par la pensée. Une invitation au bal lui offre un répit, mais certains élèves lui préparent une nouvelle humiliation.",
+    "summary": "Le premier roman publié de Stephen King reconstitue la tragédie de Chamberlain en mêlant le récit à des témoignages et documents fictifs. L’isolement de Carrie, le fanatisme de sa mère et le harcèlement scolaire donnent à son pouvoir une dimension tragique. Le bal où elle espère être acceptée déclenche la catastrophe que les voix du récit essaient ensuite d’expliquer.",
     "edition": {
       "publisher": "J’ai lu (mention intérieure du fichier)",
       "original": "1974",
@@ -2595,6 +2595,8 @@
     "pendingPdf": true,
     "plannedAccessLevel": 1,
     "review_links": [
+      "https://www.letournepage.com/livre/carrie/",
+      "https://www.newyorker.com/books/page-turner/what-stephen-king-isnt",
       "https://booknode.com/carrie_0103",
       "https://www.stephen-king.fr/livre-carrie/"
     ],
@@ -2606,8 +2608,8 @@
     "author": "Stephen King",
     "genre": "fiction",
     "sub": 8,
-    "presentation": "Ben Mears revient à Jerusalem’s Lot pour écrire sur la maison Marsten, qui l’effraie depuis l’enfance. Peu après l’arrivée de deux nouveaux occupants, un garçon disparaît et plusieurs habitants meurent dans des circonstances troublantes. Avec Susan Norton, un professeur et un jeune passionné d’épouvante, Ben tente de comprendre ce qui arrive à la ville avant qu’elle ne se vide.",
-    "summary": "Ben Mears revient à Jerusalem’s Lot pour écrire sur la maison Marsten, qui l’effraie depuis l’enfance. Peu après l’arrivée de deux nouveaux occupants, un garçon disparaît et plusieurs habitants meurent dans des circonstances troublantes. Avec Susan Norton, un professeur et un jeune passionné d’épouvante, Ben tente de comprendre ce qui arrive à la ville avant qu’elle ne se vide.",
+    "presentation": "Ben Mears revient à Jerusalem’s Lot pour écrire un livre sur la demeure des Marsten. Deux hommes viennent de s’y installer et bientôt des enfants disparaissent. Ben et quelques habitants comprennent que la petite ville est confrontée à une menace qu’elle refuse de voir.",
+    "summary": "Le retour de Ben dans le Maine réveille une peur d’enfance au moment où le vampire Barlow, aidé par Straker, s’implante à Salem. Le récit multiplie les points de vue pour montrer comment une communauté bascule avant de s’apercevoir du danger. Ben, Susan, Mark et leurs alliés cherchent comment résister en mêlant enquête, savoir médical et croyances. L’édition complétée comprend deux nouvelles liées au lieu et des passages du manuscrit.",
     "edition": {
       "publisher": "Jean-Claude Lattès (traduction révisée et augmentée)",
       "year": "2006",
@@ -2739,6 +2741,7 @@
     "pendingPdf": true,
     "plannedAccessLevel": 2,
     "review_links": [
+      "https://actualitte.com/article/132210/chroniques/salem-de-stephen-king-que-l-ecriture-soit",
       "https://www.livraddict.com/biblio/livre/salem.html",
       "https://www.fnac.com/Salem/a2513733/avis"
     ],
@@ -3863,6 +3866,7 @@
       }
     ],
     "review_links": [
+      "https://www.critiqueslibres.com/livre/10386-dead-zone-king-stephen",
       "https://club-stephenking.fr/dead-zone-laccident-de-stephen-king"
     ],
     "publishedAt": "2026-12-02T20:05:00Z",
@@ -3906,6 +3910,9 @@
       }
     ],
     "review_links": [
+      "https://www.telerama.fr/livre/holly-de-stephen-king-une-fable-decapante-sur-la-banalite-du-mal-dans-l-amerique-de-trump_cri-7031330.php",
+      "https://belial.fr/blog/holly",
+      "https://stephenkingfrance.fr/2024/02/holly-avis-critique-nouveau-stephen-king-connexions-multivers/",
       "https://www.lemonde.fr/livres/article/2024/04/11/nos-choix-de-lecture-memoires-d-une-feministe-integrale-holly-un-tombeau-pour-kinne-gaajo_6227105_3260.html"
     ],
     "publishedAt": "2026-12-02T20:05:00Z",
