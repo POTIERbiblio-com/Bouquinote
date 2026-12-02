@@ -1,0 +1,189 @@
+{
+  "title": "Meurtre en Mésopotamie",
+  "author": "Agatha Christie",
+  "category": "Fiction",
+  "subcategory": "Suspense",
+  "published": true,
+  "rights_verified": true,
+  "language": "Français",
+  "publisher": "Librairie des Champs-Élysées (Le Masque)",
+  "isbn": "9782702423677",
+  "shelves": [
+    {
+      "genre": "fiction",
+      "sub": "9"
+    },
+    {
+      "genre": "fiction",
+      "sub": "10"
+    }
+  ],
+  "presentation": "Une enquête d’Hercule Poirot sur un chantier archéologique en Irak, racontée par l’infirmière qui a assisté aux événements.",
+  "summary": "Amy Leatheran rejoint une mission archéologique à Tell Yaminjah pour veiller sur Louise Leidner, l’épouse du responsable des fouilles. Une silhouette à la fenêtre et des lettres qui menacent Louise font bientôt ressurgir le souvenir de son premier mari. Quand Louise est retrouvée morte dans sa chambre, les témoins assurent que personne d’étranger à l’équipe n’est entré. Hercule Poirot confronte leurs récits, les déplacements de chacun et les indices matériels pour comprendre comment le meurtrier a pu agir sans être aperçu.",
+  "pdfPages": 270,
+  "publishedAt": "2026-12-02",
+  "edition": {
+    "publisher": "Librairie des Champs-Élysées (Le Masque)",
+    "original": "1936 en anglais · 1939 en français",
+    "language": "Français",
+    "translator": "Louis Postif",
+    "isbn": "9782702423677"
+  },
+  "chapterUnit": "Chapitre par chapitre · révèle l’intrigue",
+  "chapters": [
+    {
+      "page": 4,
+      "title": "Avant-propos du docteur Giles Reilly",
+      "summary": "Quatre ans après les faits, le docteur Reilly explique pourquoi il a demandé à Amy Leatheran de raconter l’affaire. Témoin direct et étrangère à l’équipe avant son arrivée, elle peut répondre aux rumeurs sans devoir défendre ses anciens collègues."
+    },
+    {
+      "page": 6,
+      "title": "Chapitre 1 · Frontispice",
+      "summary": "À Bagdad, Amy termine une lettre à une amie infirmière à Londres. Le professeur Leidner vient la rencontrer à son hôtel et trouve chez elle l’assurance qu’il recherche pour s’occuper de sa femme."
+    },
+    {
+      "page": 8,
+      "title": "Chapitre 2 · Amy leatheran",
+      "summary": "Amy prend elle-même la parole et revient sur son engagement. Le docteur Reilly lui présente une mission sur un chantier assyrien : accompagner Louise Leidner, en bonne santé physique mais sujette à de violentes terreurs."
+    },
+    {
+      "page": 14,
+      "title": "Chapitre 3 · Bavardages",
+      "summary": "Avant son départ, Amy recueille des avis contradictoires sur la « Belle Louise ». Les conversations des Kelsey et de leurs invités lui apprennent que la femme de l’archéologue divise son entourage et que l’équipe paraît inhabituellement tendue."
+    },
+    {
+      "page": 19,
+      "title": "Chapitre 4 · Mon arrivée à hassanieh",
+      "summary": "À Hassanieh, Amy rencontre Sheila Reilly et le jeune Bill Coleman. Leurs remarques lui donnent un premier aperçu des tensions de l’expédition avant que le trajet jusqu’au chantier la mette enfin face à Louise."
+    },
+    {
+      "page": 29,
+      "title": "Chapitre 5 · Tell yaminjah",
+      "summary": "Louise accueille Amy avec une douceur qui surprend l’infirmière. Au goûter, Amy fait connaissance avec Anne Johnson, les Mercado, le père Lavigny et les autres membres. L’arrivée tardive de Richard Carey fait ressortir la gêne que chacun dissimule derrière sa politesse."
+    },
+    {
+      "page": 34,
+      "title": "Chapitre 6 · Première soirée",
+      "summary": "Louise fait visiter les lieux à Amy puis laisse entrevoir une peur très vive. Les changements d’humeur de sa patiente et la réaction de Mme Mercado obligent Amy à revoir ses premières impressions. L’infirmière remarque aussi la vive émotion de Louise en présence de Carey."
+    },
+    {
+      "page": 48,
+      "title": "Chapitre 7 · L’homme à la fenêtre",
+      "summary": "Au cours des premiers jours, Amy découvre les fouilles et remarque de la cire dans la salle des antiquités. En promenade, Louise se crispe en voyant un homme tenter de regarder par une fenêtre. Son soulagement quand il passe tout près convainc Amy qu’elle redoute une personne précise."
+    },
+    {
+      "page": 58,
+      "title": "Chapitre 8 · Alerte nocturne",
+      "summary": "Plusieurs incidents révèlent les tensions de l’équipe, et Amy apprend qu’on garde de l’acide dans la salle des antiquités. Une nuit, Louise la fait accourir après avoir aperçu une figure à la fenêtre. La réaction d’Éric et celle de sa femme contrastent assez pour troubler l’infirmière."
+    },
+    {
+      "page": 66,
+      "title": "Chapitre 9 · L’histoire de Mrs Leidner",
+      "summary": "Louise confie qu’elle a dénoncé son premier mari, Frederick Bosner, pour espionnage. On l’a cru mort après sa fuite, mais des lettres la menacent chaque fois qu’elle se rapproche d’un autre homme. Une menace survenue en Irak, puis un billet déposé dans sa chambre, lui font craindre que Frederick ou son frère William l’ait retrouvée."
+    },
+    {
+      "page": 76,
+      "title": "Chapitre 10 · Le samedi après-midi",
+      "summary": "Le samedi suivant les confidences de Louise, Éric entre dans sa chambre et en ressort bouleversé. Amy constate que Louise est morte d’un coup à la tête. Le jeune Abdullah, qui lavait des poteries dans la cour, affirme n’avoir vu entrer aucun inconnu."
+    },
+    {
+      "page": 82,
+      "title": "Chapitre 11 · Une drôle d’affaire",
+      "summary": "Le docteur Reilly fixe un premier créneau pour le décès et le capitaine Maitland lance l’enquête. Le récit d’Amy sur les lettres fournit une piste, mais le témoignage d’Éric sur son après-midi rend de plus en plus probable la présence du meurtrier parmi les membres de la mission."
+    },
+    {
+      "page": 89,
+      "title": "Chapitre 12 · « je ne croyais pas… »",
+      "summary": "Éric refuse d’abord l’idée qu’un proche ait tué Louise et se reproche d’avoir pris ses peurs à la légère. Les témoignages fragilisent la piste de l’intrus. Comme Hercule Poirot voyage dans la région, les enquêteurs proposent de lui demander son aide."
+    },
+    {
+      "page": 95,
+      "title": "Chapitre 13 · L’arrivée d’Hercule Poirot",
+      "summary": "Poirot arrive sur le chantier et interroge les témoins sur leurs déplacements. En recoupant les récits de l’infirmière et des membres de l’expédition, il resserre le moment du meurtre autour d’une courte fenêtre de dix minutes."
+    },
+    {
+      "page": 107,
+      "title": "Chapitre 14 · Un de nous ?",
+      "summary": "Poirot continue de reconstituer l’après-midi avec les Mercado et les autres membres du groupe. Il cherche ce qu’ils ont pu voir de la cour sans y prêter attention et s’intéresse aussi à l’origine du jeune Coleman."
+    },
+    {
+      "page": 116,
+      "title": "Chapitre 15 · Poirot suggère une idée",
+      "summary": "Poirot étudie les lettres de menace et compare leur écriture à celle de Louise. Une explication financière lui paraît peu probable. Il envisage que Louise ait écrit les lettres, qu’un tiers les ait fabriquées ou que le premier mari, ou son frère, ait réellement repris contact."
+    },
+    {
+      "page": 125,
+      "title": "Chapitre 16 · Les suspects",
+      "summary": "Si le meurtrier vient du groupe, il faut relire les biographies de tous les membres. Poirot envisage des identités cachées, examine par exemple l’origine de Coleman et s’interroge sur le père Lavigny. Il demande à Amy de l’accompagner pour examiner les lieux."
+    },
+    {
+      "page": 132,
+      "title": "Chapitre 17 · Une tache près de la table de toilette",
+      "summary": "Dans la chambre de Louise, Poirot teste les barreaux des fenêtres et vérifie avec Amy ce qui a changé depuis sa dernière visite. Une tache de sang près de la table de toilette et la position du pot à eau l’incitent à reconstituer le déplacement du corps."
+    },
+    {
+      "page": 141,
+      "title": "Chapitre 18 · Le thé chez le Dr Reilly",
+      "summary": "Chez les Reilly, Poirot compare le portrait de Louise que lui donne Amy à celui de Sheila. Sheila décrit une femme qui savait susciter la rivalité et donne au détective une autre lecture des relations entre Louise, Carey et les jeunes gens du chantier."
+    },
+    {
+      "page": 154,
+      "title": "Chapitre 19 · Un nouveau soupçon",
+      "summary": "La conversation avec le docteur Reilly relance l’hypothèse de lettres écrites pour dramatiser la situation. Au chantier, Amy trouve Carey et Anne Johnson profondément troublés. Le désarroi d’Anne lui fait se demander si celle-ci a joué un rôle dans les menaces."
+    },
+    {
+      "page": 164,
+      "title": "Chapitre 20 · Miss Johnson, Mme Mercado, Mr Reiter",
+      "summary": "Poirot provoque un cri dans la chambre afin de vérifier d’où on peut l’entendre. Il interroge ensuite Anne Johnson, Mme Mercado et Carl Reiter sur Louise et sur les relations au sein de l’équipe. Les entretiens laissent Amy de plus en plus inquiète."
+    },
+    {
+      "page": 178,
+      "title": "Chapitre 21 · M. Mercado, Richard Carey",
+      "summary": "Aux fouilles, Poirot profite d’une égratignure de M. Mercado pour découvrir, avec Amy, des traces de piqûres sur son bras. À l’écart, il interroge Carey sur Louise. L’architecte finit par déclarer qu’il la haïssait, avec une violence qui frappe l’infirmière."
+    },
+    {
+      "page": 187,
+      "title": "Chapitre 22 · David Emmott, le père Lavigny, une découverte",
+      "summary": "Poirot interroge Emmott sur les membres de l’équipe, puis visite la salle des antiquités avec le père Lavigny. Une remarque d’Amy sur la cire débouche sur la découverte d’un masque en plasticine dans une armoire. Le visage qui terrorisait Louise avait donc un support bien réel."
+    },
+    {
+      "page": 200,
+      "title": "Chapitre 23 · Je donne dans les sciences occultes",
+      "summary": "Après les obsèques, Amy se rend dans la chambre de Louise et éprouve elle-même la peur que les lieux lui inspirent. Plus tard, Anne Johnson l’intrigue en laissant entendre, depuis la terrasse, qu’elle a compris comment quelqu’un a pu entrer sans être vu."
+    },
+    {
+      "page": 211,
+      "title": "Chapitre 24 · L’assassinat devient une habitude",
+      "summary": "Amy est réveillée par les cris d’Anne Johnson, qui a avalé de l’acide. Anne réussit à évoquer la fenêtre avant de mourir. Amy rapporte à Poirot ses propos de la veille, et le détective reprend leur place sur la terrasse pour comprendre ce qu’Anne avait découvert."
+    },
+    {
+      "page": 216,
+      "title": "Chapitre 25 · Suicide ou assassinat ?",
+      "summary": "Le capitaine Maitland examine la possibilité d’un suicide, tandis que Reilly défend celle d’un empoisonnement. Les derniers mots d’Anne ramènent l’enquête à la fenêtre de Louise. Maitland présente une lourde pierre tachée à laquelle adhèrent des cheveux et qu’il croit être l’arme du premier meurtre."
+    },
+    {
+      "page": 226,
+      "title": "Chapitre 26 · À mon tour la prochaine fois",
+      "summary": "L’enquête s’accélère après la disparition du père Lavigny. Les témoignages au sujet d’un homme qui louche et l’arrivée d’un télégramme contribuent à éclaircir cette piste. Poirot demande que toute l’équipe se rassemble pour l’écouter."
+    },
+    {
+      "page": 233,
+      "title": "Chapitre 27 · Au début d’un voyage",
+      "summary": "Devant les membres de l’expédition, Poirot repasse en revue les lettres, les mobiles et les témoignages. Il distingue le secret du faux père Lavigny de l’affaire des meurtres et explique comment la mort d’Anne l’a amené à reprendre son raisonnement depuis le début."
+    },
+    {
+      "page": 259,
+      "title": "Chapitre 28 · Terme du voyage",
+      "summary": "Poirot révèle qu’Éric Leidner est Frederick Bosner, le premier mari de Louise. Il explique comment Éric a frappé Louise depuis la terrasse en l’attirant à la fenêtre et pourquoi il a empoisonné Anne après qu’elle a découvert le procédé. Éric reconnaît les deux meurtres."
+    },
+    {
+      "page": 268,
+      "title": "Chapitre 29 · Épilogue",
+      "summary": "Amy évoque le mariage de Sheila et de David Emmott, puis revient sur sa propre vie après l’enquête. Avec le recul, elle admet que l’Irak lui manque parfois et qu’elle éprouve de la pitié pour Éric malgré les crimes qu’il a commis."
+    }
+  ],
+  "review_links": [
+    "https://www.senscritique.com/livre/meurtre_en_mesopotamie/494585",
+    "https://www.goodreads.com/book/show/234829488-murder-in-mesopotamia"
+  ]
+}
