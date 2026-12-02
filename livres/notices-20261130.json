@@ -3826,5 +3826,91 @@
       "https://cnlj.bnf.fr/sites/default/files/revues_document_joint/critiques_romans_310.pdf#page=4",
       "https://www.fnac.com/a190099/Serge-Quadruppani-Brume"
     ]
+  },
+  {
+    "id": "dec2026-king-dead-zone",
+    "title": "Dead Zone",
+    "author": "Stephen King",
+    "genre": "fiction",
+    "sub": 2,
+    "summary": "Après plusieurs années dans le coma, Johnny Smith revient à une vie qui a continué sans lui. Le contact avec certaines personnes lui révèle des événements passés ou futurs. Quand une vision concerne l’ascension politique de Greg Stillson, Johnny doit décider jusqu’où il peut agir sur un avenir que lui seul entrevoit.",
+    "edition": {
+      "publisher": "Jean-Claude Lattès",
+      "year": "1983",
+      "translator": "Richard Matas",
+      "language": "Français",
+      "original": "The Dead Zone · 1979"
+    },
+    "cover": "images/couvertures/dec2026-hd/king-dead-zone.webp",
+    "pdfPages": 466,
+    "chapterUnit": "Prologue et livres",
+    "chapters": [
+      {
+        "title": "Prologue",
+        "summary": "Un accident de patinage ouvre une brève fenêtre sur les facultés de Johnny enfant. En parallèle, la brutalité de Greg Stillson apparaît bien avant que ce dernier ne se lance dans la politique."
+      },
+      {
+        "title": "Livre I",
+        "summary": "Johnny se réveille du coma et découvre que ses proches ont pris de nouvelles directions. Ses visions deviennent publiques et il accepte d’aider la police de Castle Rock, ce qui l’oblige à mesurer le prix personnel de son don."
+      },
+      {
+        "title": "Livre II",
+        "summary": "Johnny tente de retrouver un quotidien plus stable en accompagnant un jeune élève. Il prend ensuite la mesure de la menace représentée par Stillson. Entre la perspective d’une catastrophe future et l’absence de preuves présentes, il s’isole et prépare une intervention."
+      },
+      {
+        "title": "Livre III",
+        "summary": "Des témoignages et des lettres éclairent les conséquences de la confrontation avec Stillson. La place de Sarah dans la vie de Johnny donne à la fin une dimension plus intime que l’interprétation publique de son geste."
+      }
+    ],
+    "review_links": [
+      "https://club-stephenking.fr/dead-zone-laccident-de-stephen-king"
+    ],
+    "publishedAt": "2026-12-02T20:05:00Z",
+    "pendingPdf": true,
+    "plannedAccessLevel": 1,
+    "pdfSha256": "4a94cb8d201f29abd8bc26a8f9ecc9aabac319a082004af4d69ff2c52f87d3bd"
+  },
+  {
+    "id": "dec2026-king-holly",
+    "title": "Holly",
+    "author": "Stephen King",
+    "genre": "fiction",
+    "sub": 2,
+    "summary": "En 2021, Holly Gibney accepte d’enquêter sur la disparition de Bonnie Dahl. En recoupant des absences étalées sur plusieurs années, la détective remonte jusqu’à des suspects que leur âge et leur respectabilité rendent peu visibles. Le roman alterne l’enquête et les faits qui l’ont précédée.",
+    "edition": {
+      "publisher": "Albin Michel",
+      "year": "2024",
+      "isbn": "9782226492746",
+      "language": "Français",
+      "original": "Holly · 2023"
+    },
+    "cover": "images/couvertures/dec2026-hd/king-holly.webp",
+    "pdfPages": 619,
+    "chapterUnit": "Repères dans les chapitres datés",
+    "chapters": [
+      {
+        "title": "2012–2021 · Les disparitions",
+        "summary": "Les retours en arrière présentent plusieurs victimes et montrent la répétition des enlèvements. Emily et Rodney Harris s’appuient sur leur image de couple âgé et respectable pour approcher des personnes isolées."
+      },
+      {
+        "title": "22–24 juillet 2021 · Le début de l’enquête",
+        "summary": "Penny Dahl sollicite Holly après la disparition de sa fille Bonnie. Holly examine les circonstances du départ et le mot retrouvé, alors qu’elle doit aussi faire face à la mort de sa mère."
+      },
+      {
+        "title": "25–27 juillet 2021 · Les rapprochements",
+        "summary": "Les vérifications de Holly font émerger des liens entre des dossiers jusque-là considérés séparément. En parallèle, Barbara Robinson se rapproche de la poétesse Olivia Kingsbury, et sa propre trajectoire rejoint indirectement l’enquête."
+      },
+      {
+        "title": "28 juillet–18 août 2021 · Les conséquences",
+        "summary": "Holly s’approche du lieu où les Harris retiennent leurs victimes et se retrouve elle-même en danger. Les derniers chapitres reviennent sur les répercussions de l’enquête et les choix de Holly après sa confrontation avec le couple."
+      }
+    ],
+    "review_links": [
+      "https://www.lemonde.fr/livres/article/2024/04/11/nos-choix-de-lecture-memoires-d-une-feministe-integrale-holly-un-tombeau-pour-kinne-gaajo_6227105_3260.html"
+    ],
+    "publishedAt": "2026-12-02T20:05:00Z",
+    "pendingPdf": true,
+    "plannedAccessLevel": 1,
+    "pdfSha256": "dcc985d6697549460eaea426396057a77b566e5f18470c2bb132933da32e59a3"
   }
 ]
