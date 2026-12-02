@@ -3912,5 +3912,101 @@
     "pendingPdf": true,
     "plannedAccessLevel": 1,
     "pdfSha256": "dcc985d6697549460eaea426396057a77b566e5f18470c2bb132933da32e59a3"
+  },
+  {
+    "id": "dec2026-outsider-stephen-king",
+    "title": "L’Outsider",
+    "author": "Stephen King",
+    "genre": "fiction",
+    "sub": 8,
+    "shelves": [
+      {
+        "genre": "fiction",
+        "sub": "2"
+      }
+    ],
+    "cover": "images/couvertures/dec2026-hd/outsider-stephen-king.webp",
+    "summary": "Un garçon de onze ans est retrouvé mort à Flint City. Les témoins et les analyses désignent Terry Maitland, un entraîneur de baseball connu dans la ville. Pourtant, d’autres preuves situent Terry à des kilomètres du crime. L’inspecteur Ralph Anderson revient sur son enquête avec Holly Gibney, dont les recherches dans l’Ohio les amènent à envisager ce qui semblait impossible.",
+    "presentation": "Un garçon de onze ans est retrouvé mort à Flint City. Les témoins et les analyses désignent Terry Maitland, un entraîneur de baseball connu dans la ville. Pourtant, d’autres preuves situent Terry à des kilomètres du crime. L’inspecteur Ralph Anderson revient sur son enquête avec Holly Gibney, dont les recherches dans l’Ohio les amènent à envisager ce qui semblait impossible.",
+    "edition": {
+      "publisher": "Albin Michel",
+      "year": "2019",
+      "isbn": "9782226435897",
+      "translator": "Jean Esch",
+      "language": "Français",
+      "original": "The Outsider (2018)"
+    },
+    "pdfPages": 638,
+    "chapterUnit": "Les douze parties du roman · révélations sur l’intrigue",
+    "chapters": [
+      {
+        "title": "L’Arrestation",
+        "summary": "Ralph Anderson fait arrêter Terry Maitland devant la foule d’un match de baseball. Des témoins et des traces l’associent au meurtre de Frank Peterson. L’avocat de Terry apprend que son client se trouvait à un congrès à Cap City, où une caméra l’a filmé. Cette découverte oblige les enquêteurs à examiner deux versions incompatibles de la même journée.",
+        "page": 4
+      },
+      {
+        "title": "Désolé",
+        "summary": "Le dossier se précise dans les deux sens. Les preuves matérielles de Flint City continuent d’accabler Terry, tandis que des témoins, une vidéo et des empreintes confirment sa présence à Cap City. Ralph mesure les conséquences de l’arrestation sur Marcy et ses filles. Il finit par demander lui-même à Terry s’il a tué Frank, et celui-ci maintient son innocence.",
+        "page": 109
+      },
+      {
+        "title": "L’Acte d’accusation",
+        "summary": "Le jour de la première comparution, Ollie Peterson, le frère de Frank, tire sur Terry devant le tribunal. Ralph abat Ollie. Mortellement blessé, Terry affirme une dernière fois son innocence devant le policier, et sa mort prive les deux familles de la possibilité d’un procès.",
+        "page": 194
+      },
+      {
+        "title": "Melon et empreintes de pas",
+        "summary": "Pendant son congé forcé, Ralph revient sur les éléments laissés de côté et présente ses excuses à Marcy. Il apprend qu’une silhouette a rendu visite à sa fille et qu’à Dayton un homme a éraflé Terry lors d’un passage dans une maison de retraite. L’enquête conduit aussi à une grange où des vêtements ont été abandonnés. Jack Hoskins, envoyé sur place, y subit un contact qu’il tente ensuite de s’expliquer.",
+        "page": 216
+      },
+      {
+        "title": "Jaune",
+        "summary": "Ralph et Yunel Sablo comparent les résultats de la grange. Des empreintes déformées et une substance sombre retrouvée sur place compliquent l’hypothèse d’un simple sosie. Pour remonter l’itinéraire du séjour des Maitland dans l’Ohio, Alec Pelley engage Holly Gibney, qui accepte de reprendre les recherches à Dayton.",
+        "page": 295
+      },
+      {
+        "title": "Holly",
+        "summary": "À Dayton, Holly retrouve les étapes du voyage des Maitland et s’intéresse aux personnes passées par l’établissement où vivait le père de Terry. Elle découvre l’affaire des sœurs Howard. Heath Holmes, le suspect, semble à la fois relié au crime et protégé par un alibi. La ressemblance avec le dossier de Flint City l’incite à poursuivre et à rejoindre Alec.",
+        "page": 330
+      },
+      {
+        "title": "Visites",
+        "summary": "Une présence rend visite séparément à Jack Hoskins et à Jeannie Anderson. Jack, dont l’état empire, reçoit des ordres en échange d’une promesse de guérison. Jeannie raconte à Ralph la menace qu’elle a entendue. Tandis qu’ils confrontent leurs observations, l’enquête s’oriente vers Claude Bolton, que le suspect a touché après le meurtre.",
+        "page": 364
+      },
+      {
+        "title": "Torchons et serviettes",
+        "summary": "Holly arrive à Flint City et réunit les enquêteurs chez Howie Gold. À partir du dossier Holmes et d’un vieux film, elle propose de prendre au sérieux la légende d’El Cuco. Selon elle, une créature pourrait emprunter le visage d’une personne, commettre un meurtre sous cette apparence et revenir se nourrir du chagrin. L’équipe décide de suivre Claude jusqu’au Texas. Jack reçoit de nouvelles directives.",
+        "page": 401
+      },
+      {
+        "title": "Un univers infini",
+        "summary": "Avant le départ, Ralph et Holly confrontent leurs doutes. Les traces laissées chez les Anderson donnent un poids matériel au récit de Jeannie. Holly explique ce qu’un contact entre Claude et son double pourrait impliquer. Ralph quitte Flint City après que Jeannie lui a demandé de revenir si la situation devient incontrôlable.",
+        "page": 466
+      },
+      {
+        "title": "Bienvenidos a Tejas",
+        "summary": "Au Texas, Ralph, Holly et leurs compagnons retrouvent Claude chez sa mère, Lovie. Celle-ci leur raconte l’histoire de la grotte de Marysville et du drame qui a conduit à sa fermeture. Holly fait le lien entre ce lieu chargé de deuil et ce que cherche la créature. Jack est déjà dans la région et prépare une embuscade.",
+        "page": 486
+      },
+      {
+        "title": "La Grotte de Marysville",
+        "summary": "À l’entrée de la grotte, l’embuscade de Jack tue Howie et Alec et blesse Yunel. Ralph et Holly parviennent à entrer et trouvent la créature alors qu’elle prend le visage de Claude. Ils la tuent, puis les survivants conviennent d’une version des événements qui pourra être entendue par les autorités et aider à laver le nom de Terry.",
+        "page": 544
+      },
+      {
+        "title": "Flint City",
+        "summary": "Les corps de Howie et d’Alec sont rapatriés. De retour en Oklahoma, Ralph, Holly et Yunel rejoignent leurs proches. Le procureur Bill Samuels annonce que Terry n’est plus considéré comme le meurtrier de Frank. Ralph reprend contact avec Holly, tout en restant marqué par ce qu’ils ont vu et par leur décision de garder une partie des faits pour eux.",
+        "page": 616
+      }
+    ],
+    "review_links": [
+      "https://www.lemonde.fr/culture/article/2019/02/15/l-outsider-de-stephen-king-la-chronique-polar-de-franck-thilliez_5424190_3246.html",
+      "https://belial.fr/blog/l-outsider"
+    ],
+    "publishedAt": "2026-12-02T20:10:40Z",
+    "pendingPdf": true,
+    "plannedAccessLevel": 2,
+    "pdfSha256": "ede7869ae1483725f32f2e79aaa20752c543722e3184178ed0f1e1cd6abde24e"
   }
 ]
