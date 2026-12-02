@@ -4720,5 +4720,116 @@
     "publishedAt": "2026-12-02",
     "pendingPdf": true,
     "plannedAccessLevel": 2
+  },
+  {
+    "id": "dec2026-agatha-christie-maison-du-peril",
+    "title": "La Maison du péril",
+    "author": "Agatha Christie",
+    "genre": "fiction",
+    "sub": 2,
+    "summary": "À St. Loo, sur la côte des Cornouailles, Hercule Poirot et le capitaine Hastings rencontrent Nick Buckley, l’héritière d’une vieille demeure au bord des falaises. Nick ne s’inquiète guère des trois accidents auxquels elle a échappé. Un trou de balle dans son chapeau persuade Poirot qu’elle est en danger. Lors d’un feu d’artifice, c’est pourtant sa cousine Maggie qu’on retrouve morte. Pour comprendre qui pouvait profiter de cette mort, le détective reprend les témoignages et se penche sur deux testaments, la disparition d’un aviateur et les secrets des invités.",
+    "edition": {
+      "publisher": "Le Masque",
+      "year": "2015",
+      "isbn": "9782702442531",
+      "language": "Français",
+      "original": "Peril at End House · 1932"
+    },
+    "chapterUnit": "Chapitre",
+    "chapters": [
+      {
+        "title": "Le Majestic Hotel",
+        "summary": "En vacances à St. Loo avec Hastings, Poirot rencontre Nick Buckley. Elle plaisante sur trois accidents récents. Le détective retrouve une balle et remarque un trou dans le chapeau qu’elle a laissé derrière elle."
+      },
+      {
+        "title": "La maison du péril",
+        "summary": "Poirot montre la balle à Nick. Elle lui raconte la chute d’un tableau, celle d’un rocher et la panne de freins de sa voiture. Quand elle ouvre le tiroir où elle gardait le pistolet de son père, l’arme a disparu."
+      },
+      {
+        "title": "Des accidents",
+        "summary": "Nick prend enfin la menace au sérieux. Poirot l’interroge sur sa famille et ses finances. La maison est hypothéquée et aucun avantage évident ne semble attendre la personne qui hériterait d’elle."
+      },
+      {
+        "title": "Il y a du louche là-dessous",
+        "summary": "Poirot et Hastings examinent les circonstances des accidents et les possibilités d’accès à la propriété. La voiture a bien été sabotée et une personne extérieure peut entrer dans le jardin sans se faire remarquer."
+      },
+      {
+        "title": "Monsieur et Madame Croft",
+        "summary": "Au bal de l’hôtel, Frederica donne une version de ses déplacements qui laisse Poirot sceptique. L’enquête conduit aussi aux Croft, les locataires du pavillon de la propriété, qui lui parlent des rapports entre Nick et son cousin Charles."
+      },
+      {
+        "title": "Une visite à Mr Vyse",
+        "summary": "Le notaire Charles Vyse assure que Nick est profondément attachée à la demeure familiale. Cette version contredit ce qu’elle laisse entendre à Poirot, et Charles ne peut établir où il se trouvait au moment du tir."
+      },
+      {
+        "title": "Une tragédie",
+        "summary": "Nick réunit ses proches pour le feu d’artifice et présente sa cousine Maggie à Poirot. Pendant le dîner, la disparition de l’aviateur Michael Seton revient dans la conversation. Nick s’absente pour répondre au téléphone."
+      },
+      {
+        "title": "Le châle fatal",
+        "summary": "Au moment du feu d’artifice, Maggie emprunte le châle rouge de Nick. On découvre Maggie morte sur la pelouse. Le vêtement amène les enquêteurs à croire que le tir était destiné à Nick, qui est mise à l’abri."
+      },
+      {
+        "title": "De A à J",
+        "summary": "Poirot reprend l’enquête et dresse une liste des personnes qui auraient pu quitter le groupe sans être remarquées. Il réserve la lettre J à une personne encore inconnue. Les explosions du feu d’artifice peuvent avoir couvert les tirs."
+      },
+      {
+        "title": "Le secret de Nick",
+        "summary": "La mort de Seton est annoncée dans la presse. Poirot rapproche cette nouvelle du comportement de Nick, notamment de son deuil et de ses propos après le dîner. Confrontée à ses questions, elle affirme qu’elle était fiancée à l’aviateur."
+      },
+      {
+        "title": "Le mobile",
+        "summary": "Nick explique pourquoi les fiançailles auraient été tenues secrètes du vivant du riche oncle de Seton. La disparition de l’aviateur donne à Poirot une piste financière qui change le poids des dispositions testamentaires de Nick."
+      },
+      {
+        "title": "Ellen",
+        "summary": "Poirot interroge la domestique sur ce qu’elle a vu et entendu pendant le feu d’artifice. Ellen lui parle d’un panneau coulissant qui pourrait dissimuler un compartiment dans la maison."
+      },
+      {
+        "title": "Des lettres",
+        "summary": "La fouille ne livre pas le testament de Nick. Elle met au jour un courrier qui révèle la consommation de drogue de Frederica, puis des lettres d’amour de Seton. Le prénom Magdala devient central pour identifier la bénéficiaire de son testament."
+      },
+      {
+        "title": "La mystérieuse disparition du testament",
+        "summary": "Nick se souvient que Mr Croft l’a aidée à rédiger son testament avant son opération et s’est chargé de l’envoyer à Charles. Charles affirme ne jamais l’avoir reçu. Poirot cherche à vérifier les antécédents des Croft."
+      },
+      {
+        "title": "Attitude étrange de Frederica",
+        "summary": "Le colonel Weston remet à Poirot un fragment de lettre retrouvé sur le terrain, où quelqu’un réclame de l’argent. Les réactions de Frederica et les éléments recueillis sur elle maintiennent plusieurs hypothèses ouvertes."
+      },
+      {
+        "title": "Un entretien avec Mr Whitfield",
+        "summary": "Le notaire de Seton confirme à Poirot que la fortune de son client revient à une certaine Magdala Buckley. L’inspecteur Japp apporte en parallèle des renseignements qui fragilisent la version donnée par les Croft."
+      },
+      {
+        "title": "Une boîte de chocolats",
+        "summary": "Nick survit à un empoisonnement après avoir mangé un chocolat. La carte accompagnant la boîte lui a fait croire au départ qu’elle venait de Poirot. À la maison de santé, celui-ci reconstitue le parcours des colis pour comprendre ce qui a été interverti."
+      },
+      {
+        "title": "Le visage à la fenêtre",
+        "summary": "Avec la complicité du médecin et de la police, Poirot fait courir le bruit que Nick est morte. Le testament qu’on cherchait arrive alors chez Charles. Un courrier des parents de Maggie amène Poirot à reconstituer la chronologie de sa venue."
+      },
+      {
+        "title": "Le metteur en scène",
+        "summary": "Poirot réunit les personnes concernées à la maison. Charles lit le testament récemment reçu, qui désigne Mrs Croft comme héritière. Une séance de spiritisme organisée par le détective permet à Nick, toujours en vie, de réapparaître devant les invités."
+      },
+      {
+        "title": "J.",
+        "summary": "L’intervention de Japp permet de démasquer les faussaires qui ont substitué le testament. L’apparition d’un homme armé à la fenêtre interrompt la réunion. Il s’agit du mari de Frederica, qui la suivait et la blesse avant de mourir."
+      },
+      {
+        "title": "Le personnage K",
+        "summary": "Nick voudrait clore l’affaire après les coups de feu. Poirot ajoute à sa liste un nom qu’il avait omis, celui de Nick elle-même. Japp l’a vue sortir le pistolet de sa cachette et le glisser dans le manteau de Frederica."
+      },
+      {
+        "title": "La fin de l’histoire",
+        "summary": "Poirot révèle que Maggie, également prénommée Magdala, était la fiancée de Seton. Nick a fabriqué les attentats, tué Maggie et mis en scène son propre empoisonnement pour faire croire à un agresseur et s’attribuer l’héritage."
+      }
+    ],
+    "review_links": [
+      "https://www.senscritique.com/livre/la_maison_du_peril/212517"
+    ],
+    "pendingPdf": true,
+    "plannedAccessLevel": 0
   }
 ]
