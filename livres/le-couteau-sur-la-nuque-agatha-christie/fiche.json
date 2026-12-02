@@ -1,0 +1,180 @@
+{
+  "title": "Le Couteau sur la nuque",
+  "author": "Agatha Christie",
+  "category": "Fiction",
+  "subcategory": "Suspense",
+  "description": "Lord Edgware est assassiné peu après que sa femme, une actrice, a demandé à Hercule Poirot de l’aider à obtenir le divorce. Deux témoins disent l’avoir vue chez son mari au moment du meurtre. Les convives d’un dîner affirment qu’elle était avec eux. Pour comprendre comment ces témoignages peuvent coexister, Poirot et Hastings doivent découvrir qui jouait quel rôle ce soir-là.",
+  "summary": "Jane Wilkinson veut quitter Lord Edgware pour épouser le duc de Merton. Son mari assure à Poirot qu’il a déjà consenti au divorce, mais Jane dit n’avoir reçu aucune lettre. Quand Lord Edgware est retrouvé tué, l’inspecteur Japp se heurte à un alibi confirmé par les invités d’un dîner à Chiswick. Poirot, lui, se souvient du talent d’imitation de Carlotta Adams. Une lettre, une paire de lunettes et les détails d’une conversation mondaine l’aident à mettre les témoignages à l’épreuve.",
+  "edition": {
+    "publisher": "Le Masque",
+    "original": "1933 · Lord Edgware Dies",
+    "translator": "Louis Postif",
+    "language": "Français",
+    "isbn": "9782253024996"
+  },
+  "pdfPages": 223,
+  "chapterUnit": "Chapitre par chapitre · révélations sur l’intrigue",
+  "chapters": [
+    {
+      "title": "Une soirée au théâtre",
+      "summary": "Hastings revient sur une enquête dont Poirot a préféré rester dans l’ombre. Au théâtre, ils assistent au spectacle de Carlotta Adams et la voient imiter l’actrice Jane Wilkinson, présente dans la salle avec Bryan Martin. Après la représentation, Jane leur demande de l’aider à se débarrasser de son mari.",
+      "page": 3
+    },
+    {
+      "title": "Le souper",
+      "summary": "Au Savoy, Jane explique que Lord Edgware refuse le divorce. Poirot l’entend déclarer qu’elle pourrait aller le tuer elle-même si nécessaire. Au cours du souper, il observe Carlotta et le capitaine Marsh. Il accepte de rencontrer le mari de Jane, qui souhaite épouser le duc de Merton.",
+      "page": 12
+    },
+    {
+      "title": "L’homme à la dent en or",
+      "summary": "Bryan Martin raconte à Poirot qu’en Amérique, un homme reconnaissable à sa dent en or l’aurait suivi sous plusieurs déguisements. Il se montre également inquiet au sujet de Jane et de son mari. La secrétaire de Lord Edgware appelle ensuite pour avancer le rendez-vous, son employeur devant partir à Paris.",
+      "page": 21
+    },
+    {
+      "title": "Une entrevue",
+      "summary": "À Regent Gate, Lord Edgware affirme qu’il a déjà accepté le divorce et qu’il a écrit à Jane six mois auparavant. Jane soutient n’avoir jamais reçu sa lettre. Poirot passe en revue les explications possibles et s’intéresse surtout à l’hypothèse d’une interception délibérée.",
+      "page": 30
+    },
+    {
+      "title": "L’assassinat",
+      "summary": "L’inspecteur Japp annonce que Lord Edgware a été tué d’un coup à la nuque. Le maître d’hôtel et la secrétaire orientent les soupçons vers Jane, qu’ils disent avoir vue à Regent Gate. Poirot appelle Bryan Martin, dont la réaction laisse entendre qu’il s’attendait à ce que Jane passe à l’acte.",
+      "page": 39
+    },
+    {
+      "title": "La veuve",
+      "summary": "Bryan Martin répète que la menace de Jane lui paraissait sérieuse. Chez l’actrice, les enquêteurs apprennent qu’elle a passé la soirée chez sir Montagu Corner à Chiswick. Jane précise qu’Ellis, sa femme de chambre, l’avait poussée à honorer l’invitation, ce qui donne à Poirot plusieurs témoins à consulter.",
+      "page": 47
+    },
+    {
+      "title": "La secrétaire",
+      "summary": "Japp a vérifié l’alibi de Jane auprès des convives. À Regent Gate, Poirot utilise une rose pour montrer que, depuis le haut de l’escalier, miss Carroll ne pouvait pas voir le visage de la visiteuse. La secrétaire maintient qu’elle a reconnu la voix de Jane.",
+      "page": 57
+    },
+    {
+      "title": "Possibilités",
+      "summary": "Poirot et Hastings comparent les deux témoignages et reviennent sur la difficulté d’identifier la visiteuse. Le souvenir des imitations de Carlotta donne à Poirot une explication à la contradiction. Ils se précipitent à son domicile, de peur qu’elle ait été mise en danger.",
+      "page": 67
+    },
+    {
+      "title": "Le second meurtre",
+      "summary": "La domestique de Carlotta annonce aux enquêteurs que sa maîtresse est morte dans la nuit. Elle retrace son retour, son appel téléphonique manqué et l’envoi d’une lettre à sa sœur aux États-Unis. Poirot estime que la mort est liée au premier meurtre et se promet de découvrir qui l’a provoquée.",
+      "page": 72
+    },
+    {
+      "title": "Jenny driver",
+      "summary": "Le médecin montre à Poirot une boîte en or gravée d’une dédicace signée D. Le détective remarque une paire de lunettes très fortes dans le sac de Carlotta. Jenny Driver lui parle des projets de son amie et de son dévouement à sa sœur, mais la dédicace ne lui évoque personne.",
+      "page": 80
+    },
+    {
+      "title": "Une belle égoïste",
+      "summary": "Poirot et Jenny discutent de ce qu’impliquent la précision du meurtre et les objets trouvés chez Carlotta. Poirot veut retrouver le correspondant qu’elle a essayé d’appeler et obtenir la lettre adressée à sa sœur. Jane, absorbée par son avenir avec le duc, désigne Geraldine lorsqu’il lui demande qui détestait le baron.",
+      "page": 89
+    },
+    {
+      "title": "La fille de lord edgware",
+      "summary": "Geraldine Marsh invite Poirot à Regent Gate. Elle lui dit que son père la terrorisait et qu’elle se sent désormais libre. Miss Carroll essaie de calmer la jeune femme. Hastings reconnaît dans son cousin Ronald l’homme qui accompagnait Carlotta au souper et apprend qu’il a hérité du titre.",
+      "page": 97
+    },
+    {
+      "title": "Le neveu",
+      "summary": "Ronald reconnaît que la mort de son oncle le sauve de la ruine. Miss Carroll décrit le comportement du défunt envers sa fille et les conséquences du départ de sa première femme. Poirot lui demande si le baron envisageait un troisième mariage, qui expliquerait son changement d’avis sur le divorce.",
+      "page": 104
+    },
+    {
+      "title": "Cinq questions",
+      "summary": "Poirot ramène l’enquête à cinq questions. Il revient sur la décision du baron de divorcer, la disparition de sa lettre, l’expression du baron remarquée par Hastings, les lunettes de Carlotta et l’appel passé à Jane pendant le dîner. Il décide d’interroger les témoins de cet appel à Chiswick.",
+      "page": 112
+    },
+    {
+      "title": "Sir montagu corner",
+      "summary": "Sir Montagu Corner reçoit Poirot et Hastings en présence de plusieurs convives du dîner. Le jeune acteur Donald Ross explique comment il a pris l’appel pour Jane. Après la visite, il se rappelle que treize personnes étaient à table et qu’il a été le premier à se lever.",
+      "page": 120
+    },
+    {
+      "title": "Discussions",
+      "summary": "Japp admet que Carlotta a pu jouer le rôle de Jane et s’intéresse à la lettre envoyée en Amérique. Les enquêteurs discutent des mobiles de Geraldine, de Ronald et du duc de Merton. L’inspecteur écarte le duc, qui aurait été à Paris au moment des faits.",
+      "page": 127
+    },
+    {
+      "title": "Le maître d’hôtel",
+      "summary": "Le maître d’hôtel disparaît et Japp regrette de l’avoir laissé échapper. L’inspecteur poursuit ses recherches dans l’entourage de Jane et de Carlotta. Bryan Martin revient voir Poirot pour renoncer à faire éclaircir l’histoire de sa filature, ce qui renforce les soupçons du détective sur son récit.",
+      "page": 131
+    },
+    {
+      "title": "Le prétendant",
+      "summary": "L’enquête officielle conclut provisoirement à une mort accidentelle pour Carlotta. Poirot rend visite au duc de Merton et profite d’un moment d’inattention pour lire une lettre de Jane. Hastings désapprouve la méthode, mais Poirot tient à comprendre les rapports entre le duc et sa cliente.",
+      "page": 136
+    },
+    {
+      "title": "Une grande dame",
+      "summary": "La duchesse de Merton vient parler à Poirot de la future union de son fils avec Jane et affirme soupçonner l’actrice. Japp annonce qu’il a reçu un câble d’Amérique et retrouvé un chauffeur de taxi. Poirot se demande si quelqu’un aurait pu vouloir faire accuser Jane.",
+      "page": 144
+    },
+    {
+      "title": "Le chauffeur de taxi",
+      "summary": "Le chauffeur Jobson raconte qu’il a conduit un homme et une femme de Long Acre à Regent Gate la nuit du meurtre. Le trajet et la lettre de Carlotta, qui évoque une imitation rémunérée, renforcent les soupçons de Japp contre Ronald. Poirot estime que cette solution laisse des faits inexpliqués.",
+      "page": 150
+    },
+    {
+      "title": "Le témoignage de ronald",
+      "summary": "Ronald admet s’être rendu à Regent Gate avec Geraldine. Il affirme être resté dehors pendant qu’elle montait et dit avoir vu entrer un homme qu’il a pris pour Bryan Martin. Il nie avoir proposé dix mille dollars à Carlotta. À la surprise de Hastings, Poirot lui dit qu’il le croit.",
+      "page": 156
+    },
+    {
+      "title": "L’étrange conduite d’hercule poirot",
+      "summary": "Japp poursuit la piste de Ronald et vérifie la version de Geraldine. Poirot revient sur la boîte en or, que ni Jenny ni la domestique de Carlotta ne reconnaissent. Selon lui, l’inscription peut rappeler un événement ancien alors que l’achat est récent. Il demande à Japp de rechercher le bijoutier.",
+      "page": 161
+    },
+    {
+      "title": "La lettre",
+      "summary": "Jenny explique à Poirot pourquoi elle croit que Carlotta avait un faible pour Ronald. Le détective reçoit de sa sœur la lettre originale et constate qu’une moitié de feuillet a été arrachée. Le passage manquant a pu changer le sens de ce que Carlotta disait de la personne qui l’avait engagée.",
+      "page": 167
+    },
+    {
+      "title": "Des nouvelles de paris",
+      "summary": "Geraldine vient chercher l’aide de Poirot pour Ronald, désormais emprisonné. L’enquête à Paris confirme que la boîte a été commandée sous le nom de Constance Ackerley. Une femme d’un certain âge, de petite taille et portant des lunettes, est venue la chercher chez le bijoutier.",
+      "page": 176
+    },
+    {
+      "title": "Un déjeuner mondain",
+      "summary": "Au déjeuner des Widburn, Jane prend une allusion au jugement de Pâris pour une remarque sur la capitale française. Donald Ross remarque sa méprise et souhaite en parler à Poirot. Lorsqu’il l’appelle, la conversation s’interrompt brusquement alors que le combiné reste décroché.",
+      "page": 182
+    },
+    {
+      "title": "Paris ?",
+      "summary": "Poirot et Hastings trouvent Donald Ross mort, frappé à la nuque. Le détective compare les différents moments où le mot Paris est apparu. Son rapprochement entre la conversation du déjeuner et la page déchirée lui fait reprendre l’enquête sur de nouvelles bases.",
+      "page": 187
+    },
+    {
+      "title": "Où il est question des lunettes",
+      "summary": "Poirot interroge miss Carroll sur les voyages du baron à Paris. Il lui fait essayer par ruse les lunettes découvertes dans le sac de Carlotta et constate qu’elles ne lui appartiennent pas. Dans la rue, une remarque entendue à la sortie d’un cinéma le met sur la piste d’Ellis.",
+      "page": 192
+    },
+    {
+      "title": "Poirot pose quelques questions",
+      "summary": "Poirot fait venir Ellis et l’interroge sur sa maîtresse et sur ce qu’elle a fait pour elle. Il échange discrètement ses lunettes avec la paire trouvée parmi les affaires de Carlotta. Ellis repart en les portant sans difficulté, ce qui établit à qui elles appartiennent.",
+      "page": 199
+    },
+    {
+      "title": "Poirot parle",
+      "summary": "Poirot réunit Japp et plusieurs témoins. Il explique comment le récit de Bryan Martin et les soupçons contre Ronald puis miss Carroll ont retardé la solution. L’identification des lunettes relie Ellis au passage chez le bijoutier et ramène l’enquête à Jane Wilkinson.",
+      "page": 204
+    },
+    {
+      "title": "Le récit du crime",
+      "summary": "Poirot reconstitue les trois meurtres. Carlotta a imité Jane au dîner de Chiswick pendant que Jane, munie d’un déguisement, tuait son mari. Jane s’est ensuite débarrassée de Carlotta et a altéré sa lettre pour orienter les soupçons vers Ronald. Elle a enfin tué Ross après avoir compris que sa méprise au déjeuner avait trahi la substitution.",
+      "page": 214
+    },
+    {
+      "title": "Un document",
+      "summary": "Hastings apprend par la presse la condamnation de Jane pendant son séjour en Argentine. Il reproduit la lettre qu’elle a voulu faire remettre à Poirot après sa mort. Jane y revient sur les crimes, se félicite de son sang-froid et s’inquiète encore de la façon dont la postérité la regardera.",
+      "page": 220
+    }
+  ],
+  "review_links": [
+    "https://www.senscritique.com/livre/le_couteau_sur_la_nuque/104526/critiques"
+  ],
+  "published": true,
+  "rights_verified": true,
+  "published_at": "2026-12-02"
+}
