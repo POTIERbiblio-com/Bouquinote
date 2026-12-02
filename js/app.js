@@ -1148,6 +1148,7 @@ function planLock(level){
  return plan?'<span class="plan-lock plan-lock-'+Number(level)+'" aria-label="Abonnement requis à partir de '+plan+'"><span class="plan-lock-icon" aria-hidden="true"></span>Abonnement '+plan+'</span>':'';
 }
 function lockBadge(book){
+ if(book.pendingPdf&&[1,2].includes(Number(book.plannedAccessLevel))){const level=Number(book.plannedAccessLevel);return '<span class="plan-lock plan-lock-'+level+'"><span class="plan-lock-icon" aria-hidden="true"></span>Accès prévu : '+(level===2?'Passion':'Découverte')+' · PDF indisponible</span>';}
  if(book.accessLevel)return planLock(book.accessLevel);
  if(book.editorialBadge==='orange')return '<span class="book-editorial-pick book-editorial-pick-orange">✦ Très recherché · rare</span>';
  if(book.editorialBadge==='jaune')return '<span class="book-editorial-pick book-editorial-pick-jaune">✦ Coup de cœur</span>';
@@ -1232,7 +1233,7 @@ function bindPrivateBookControls(){
   finally{button.disabled=false;}
  });
 }
-function card(b,admin=false,dest='livre'){return '<article data-ell-book-id="'+esc(b.id)+'" class="panel book'+(isHorror(b)?' horror-book':'')+'">'+(b.cover?'<img loading="lazy" decoding="async" src="'+esc(b.cover)+'" alt="Couverture de '+esc(b.title)+'">':'<div class="cover">'+esc(b.title)+'</div>')+'<div><h2>'+esc(b.title)+'</h2>'+lockBadge(b)+''+horrorMark(b)+'<p>'+esc(b.author)+'</p>'+(bookYear(b)?'<p class="book-meta-line">'+esc(bookYear(b))+' · '+esc(b.edition?.publisher ?? b.publisher ?? '')+'</p>':'')+(b.privatePdf?'<p class="book-pdf-label">PDF disponible</p>':b.pdfPath?'<p class="book-pdf-label">PDF inclus · '+b.pdfPages+' pages</p>':'')+'<a class="btn" href="'+bookLink(b,dest)+'">'+(dest==='avis'?'Ma critique':'Présentation du livre')+'</a>'+(b.catalogueSource==='notices'&&!b.pdfPath&&!b.pdf&&!b.privatePdf&&!canOpenEncrypted(b)?'':(b.accessLevel>readerLevel?'<a class="btn secondary card-locked" href="'+bookLink(b,'livre')+'" title="Disponible avec l’abonnement '+(['','Découverte','Passion','Illimité'][Number(b.accessLevel)]||'')+'">🔒 Lire avec '+(['','Découverte','Passion','Illimité'][Number(b.accessLevel)]||'le Cercle')+'</a>':'<a class="btn secondary" href="'+bookLink(b,'lire')+'">Lire</a>'))+(b.quentinOnly?privateBookControls(b):catalogueControls(b))+(admin?'<a class="btn secondary" href="'+bookLink(b,'ajouter-livre')+'">Modifier</a><button class="danger" data-delete-book="'+esc(b.id)+'">Supprimer</button>':'')+'</div></article>';}
+function card(b,admin=false,dest='livre'){return '<article data-ell-book-id="'+esc(b.id)+'" class="panel book'+(isHorror(b)?' horror-book':'')+'">'+(b.cover?'<img loading="lazy" decoding="async" src="'+esc(b.cover)+'" alt="Couverture de '+esc(b.title)+'">':'<div class="cover">'+esc(b.title)+'</div>')+'<div><h2>'+esc(b.title)+'</h2>'+lockBadge(b)+''+horrorMark(b)+'<p>'+esc(b.author)+'</p>'+(bookYear(b)?'<p class="book-meta-line">'+esc(bookYear(b))+' · '+esc(b.edition?.publisher ?? b.publisher ?? '')+'</p>':'')+(b.pendingPdf?'<p class="book-pdf-label">PDF en attente</p>':b.privatePdf?'<p class="book-pdf-label">PDF disponible</p>':b.pdfPath?'<p class="book-pdf-label">PDF inclus · '+b.pdfPages+' pages</p>':'')+'<a class="btn" href="'+bookLink(b,dest)+'">'+(dest==='avis'?'Ma critique':'Présentation du livre')+'</a>'+(b.catalogueSource==='notices'&&!b.pdfPath&&!b.pdf&&!b.privatePdf&&!canOpenEncrypted(b)?'':(b.accessLevel>readerLevel?'<a class="btn secondary card-locked" href="'+bookLink(b,'livre')+'" title="Disponible avec l’abonnement '+(['','Découverte','Passion','Illimité'][Number(b.accessLevel)]||'')+'">🔒 Lire avec '+(['','Découverte','Passion','Illimité'][Number(b.accessLevel)]||'le Cercle')+'</a>':'<a class="btn secondary" href="'+bookLink(b,'lire')+'">Lire</a>'))+(b.quentinOnly?privateBookControls(b):catalogueControls(b))+(admin?'<a class="btn secondary" href="'+bookLink(b,'ajouter-livre')+'">Modifier</a><button class="danger" data-delete-book="'+esc(b.id)+'">Supprimer</button>':'')+'</div></article>';}
 function searchTerms(value) {
   return value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
     .replace(/œ/g, 'oe').replace(/æ/g, 'ae').match(/[\p{L}\p{N}]+/gu) || [];
@@ -1514,6 +1515,7 @@ async function decryptedPdf(book){
  return url;
 }
 function bookFileActions(book, meta) {
+  if(book.pendingPdf)return '<p class="note">Fiche disponible · PDF en attente de transfert. La lecture et le téléchargement ne sont pas encore disponibles.</p>';
   if(book.accessLevel>readerLevel){
     // Livre réservé à un abonnement : on montre les deux boutons, verrouillés, pour comprendre ce qu'on débloque
     const plan=['','Découverte','Passion','Illimité'][Number(book.accessLevel)]||'';
@@ -4482,6 +4484,7 @@ function mergeCatalogueDuplicates(rules){
  const selected=[];
  for(const group of groups.values()){
   const rows=group.map(book=>({book,rule:rules.get(book.id)||rules.get('db-'+book.externalCatalogId)}));
+  if(rows.some(({book})=>!book.pendingPdf&&(book.privatePdf||book.pdfPath||book.pdf||book.encryptedPdf))){for(let i=rows.length-1;i>=0;i--)if(rows[i].book.pendingPdf)rows.splice(i,1);}
   if(rows.some(({rule})=>rule?.deleted||rule?.hidden))continue;
   rows.sort((a,b)=>Number(b.rule?.access_level||0)-Number(a.rule?.access_level||0)
    ||Number(Boolean(b.book.pdfPath||b.book.pdf))-Number(Boolean(a.book.pdfPath||a.book.pdf)));
@@ -4631,7 +4634,7 @@ async function loadPublicCatalogue(){
   return {id:source+'-'+entry.id,title:entry.title,author:entry.author||'',genre:genreSlug,sub:String(subIndex),
    cover:safeCover,pdfPath:safePath,presentation:entry.description||entry.presentation||'',summary:entry.summary||entry.description||'',
    publisher:entry.publisher||'',pdfLanguage:entry.pdfLanguage||entry.language||entry.edition?.language||'',year:entry.publication_year||entry.year||'',isbn:entry.isbn||'',
-   edition:entry.edition,pdfPages:entry.pdfPages,editorialBadge:entry.editorialBadge,chapterUnit:entry.chapterUnit,
+   edition:entry.edition,pdfPages:entry.pdfPages,editorialBadge:entry.editorialBadge,chapterUnit:entry.chapterUnit,pendingPdf:entry.pendingPdf===true,plannedAccessLevel:Number(entry.plannedAccessLevel||0),
    encryptedPdf:/^pdf\/prive\/[a-z0-9-]+\.enc$/.test(entry.encrypted_pdf||'')?entry.encrypted_pdf:'',shelves:entry.shelves,reviewLinks:Array.isArray(entry.review_links)?entry.review_links:[],chapters:Array.isArray(entry.chapters)?entry.chapters:[],
    addedAt:entry.published_at||entry.publishedAt||entry.created_at||entry.createdAt,catalogueSource:source};
  };
