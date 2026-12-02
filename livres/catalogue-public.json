@@ -1,3 +1,321 @@
 {
-  "books": []
+  "books": [
+    {
+      "title": "Le Train bleu",
+      "author": "Agatha Christie",
+      "category": "Fiction",
+      "subcategory": "Suspense",
+      "description": "Un meurtre à bord du Train Bleu, un collier de rubis disparu et des témoins dont les récits se contredisent : Hercule Poirot enquête entre Londres et la Côte d’Azur.",
+      "summary": "Ruth Kettering quitte l’Angleterre pour la Riviera avec les précieux rubis que lui a offerts son père. On la retrouve assassinée dans son compartiment, et son collier a disparu. À bord, Catherine Grey a parlé avec Ruth et aperçu un homme près de sa porte. Hercule Poirot reprend les horaires, les témoignages et la piste des bijoux pour comprendre pourquoi le visage de la victime a été défiguré.",
+      "publisher": "Le Masque",
+      "publication_year": 1928,
+      "language": "Français",
+      "edition": {
+        "publisher": "Le Masque",
+        "language": "Français",
+        "original": "The Mystery of the Blue Train (1928)",
+        "translator": "Louis Postif"
+      },
+      "pdfPages": 289,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "L’homme aux cheveux blancs",
+          "page": 3,
+          "page_start": 3,
+          "page_end": 8,
+          "summary": "À Paris, Boris Krassnine rencontre Olga Demiroff pour remettre un bijou à un acheteur américain lors d’une vente secrète. Olga a caché l’écrin dans la cheminée. Depuis sa fenêtre, elle repère un inconnu aux cheveux blancs qui semble surveiller la transaction."
+        },
+        {
+          "number": 2,
+          "title": "Monsieur le Marquis",
+          "page": 9,
+          "page_start": 9,
+          "page_end": 13,
+          "summary": "L’inconnu, surnommé le Marquis, apprend que l’Américain a mis en fuite les hommes lancés à sa poursuite. Masqué, il rend visite à l’antiquaire Papopoulos pour préparer une transaction. Zia, la fille de l’antiquaire, remarque que ses cheveux blancs pourraient être ceux d’une perruque."
+        },
+        {
+          "number": 3,
+          "title": "« Cœur de Feu »",
+          "page": 14,
+          "page_start": 14,
+          "page_end": 18,
+          "summary": "De retour au Savoy, Rufus Van Aldin montre à son secrétaire, le major Knighton, le collier de rubis qu’il vient d’acquérir. Il compte offrir à sa fille Ruth la pierre célèbre appelée Cœur de Feu et évoque son inquiétude pour le mariage de celle-ci."
+        },
+        {
+          "number": 4,
+          "title": "Curzon Street",
+          "page": 19,
+          "page_start": 19,
+          "page_end": 26,
+          "summary": "Rufus rend visite à Ruth dans Curzon Street. Il lui remet les rubis, lui conseille de quitter Derek et lui recommande de déposer le bijou à la banque avant son départ. Ruth accepte l’idée du divorce avec une facilité qui fait soupçonner à son père qu’elle lui cache quelque chose."
+        },
+        {
+          "number": 5,
+          "title": "Un homme de ressources",
+          "page": 27,
+          "page_start": 27,
+          "page_end": 37,
+          "summary": "Grâce aux renseignements de son enquêteur, M. Goby, Van Aldin confronte Derek au sujet de sa conduite. Derek laisse entendre que Ruth a elle aussi des secrets. Van Aldin découvre ensuite que sa fille a renoué avec le comte de la Roche et tente de l’en détourner."
+        },
+        {
+          "number": 6,
+          "title": "Mireille",
+          "page": 38,
+          "page_start": 38,
+          "page_end": 44,
+          "summary": "Derek confie à la danseuse Mireille que Ruth envisage de divorcer et que sa situation financière est précaire. Mireille évoque l’argent dont il hériterait en cas de mort de sa femme et insinue qu’un accident serait opportun. Révolté, Derek quitte son appartement."
+        },
+        {
+          "number": 7,
+          "title": "Des lettres",
+          "page": 45,
+          "page_start": 45,
+          "page_end": 53,
+          "summary": "Catherine Grey découvre l’ampleur de la fortune que lui a léguée Mrs Harfield, dont elle a été la dame de compagnie pendant dix ans. Des parents éloignés contestent moralement le legs, mais le docteur Harrison la rassure. Catherine décide de voyager et prend congé de son village."
+        },
+        {
+          "number": 8,
+          "title": "La lettre de Lady Tamplin",
+          "page": 54,
+          "page_start": 54,
+          "page_end": 61,
+          "summary": "Lady Tamplin apprend que sa cousine Catherine a hérité et l’invite sur la Riviera. À Londres, Catherine choisit tout de même d’aider les parents de Mrs Harfield et prépare son départ. À l’agence de voyages, elle reconnaît l’homme déjà croisé au Savoy."
+        },
+        {
+          "number": 9,
+          "title": "Une proposition repoussée",
+          "page": 62,
+          "page_start": 62,
+          "page_end": 67,
+          "summary": "Derek fait acheter ses billets par son domestique sous le nom de celui-ci. Knighton lui transmet l’offre de Van Aldin, qui lui propose cent mille livres pour ne pas contester le divorce. Derek refuse et se prépare à partir."
+        },
+        {
+          "number": 10,
+          "title": "Dans le Train Bleu",
+          "page": 68,
+          "page_start": 68,
+          "page_end": 80,
+          "summary": "Ruth prend le train pour la Riviera et se confie à Catherine sur les difficultés de son mariage et sur l’homme qu’elle espère retrouver. Catherine rencontre également Poirot. Peu avant Lyon, elle voit l’homme croisé au Savoy et à l’agence entrer dans ce qu’elle croit être le compartiment de Ruth."
+        },
+        {
+          "number": 11,
+          "title": "Le crime",
+          "page": 81,
+          "page_start": 81,
+          "page_end": 94,
+          "summary": "À Nice, Ruth est découverte étranglée et le visage a été défiguré. Catherine l’identifie grâce à une petite verrue au poignet. Les rubis ont disparu, et Poirot s’interroge sur la raison du coup porté après la mort."
+        },
+        {
+          "number": 12,
+          "title": "La villa Marguerite",
+          "page": 95,
+          "page_start": 95,
+          "page_end": 103,
+          "summary": "À la villa Marguerite, Catherine raconte aux Tamplin ce qu’elle a vu. Elle y retrouve Derek, qui se montre enjoué avant d’être brusquement appelé par la police. Catherine comprend alors mieux le rôle que joue cet homme dans l’affaire."
+        },
+        {
+          "number": 13,
+          "title": "Van Aldin reçoit un télégramme",
+          "page": 104,
+          "page_start": 104,
+          "page_end": 109,
+          "summary": "À Londres, Van Aldin reçoit un télégramme l’informant de la mort de sa fille et s’apprête à rejoindre la France. Goby apprend au millionnaire que Derek voyageait à bord du Train Bleu. Il lui signale que Mireille avait elle aussi pris ce train."
+        },
+        {
+          "number": 14,
+          "title": "La déposition d’Ada Mason",
+          "page": 110,
+          "page_start": 110,
+          "page_end": 116,
+          "summary": "Ada Mason affirme que Ruth l’a laissée à Paris après la visite d’un homme qu’elle a mal aperçu. Van Aldin apprend que sa fille avait emporté les rubis. Le juge lui montre une lettre dans laquelle le comte de la Roche propose à Ruth de le retrouver et évoque les pierres précieuses."
+        },
+        {
+          "number": 15,
+          "title": "Le comte de la Roche",
+          "page": 117,
+          "page_start": 117,
+          "page_end": 124,
+          "summary": "Van Aldin raconte comment il avait déjà éloigné le comte de sa fille et expose les raisons de sa méfiance. Les enquêteurs envisagent de retrouver le comte. Poirot leur révèle qu’il sait déjà où celui-ci loge, dans une villa à Antibes."
+        },
+        {
+          "number": 16,
+          "title": "Poirot discute l’affaire",
+          "page": 125,
+          "page_start": 125,
+          "page_end": 132,
+          "summary": "Van Aldin veut que Poirot enquête pour lui. Ils examinent le projet de divorce, la somme refusée par Derek et l’argent que celui-ci peut désormais toucher. La présence de Mireille sur le même trajet complique toutefois l’hypothèse d’une rencontre entre Derek et Ruth."
+        },
+        {
+          "number": 17,
+          "title": "Un aristocrate",
+          "page": 133,
+          "page_start": 133,
+          "page_end": 143,
+          "summary": "Derek est interrogé sur son voyage et sur ses rapports avec sa femme. Poirot relève que Derek connaissait l’existence des rubis alors qu’ils n’avaient pas été mentionnés dans les journaux. Il cherche qui a pu le renseigner."
+        },
+        {
+          "number": 18,
+          "title": "Le déjeuner de Kettering",
+          "page": 144,
+          "page_start": 144,
+          "page_end": 147,
+          "summary": "Au Negresco, Mireille aborde Derek et le pousse à parler de la mort de Ruth. Derek coupe court à la rencontre en invitant Catherine à déjeuner avec lui. La danseuse comprend qu’il cherche à l’écarter."
+        },
+        {
+          "number": 19,
+          "title": "Une visite inattendue",
+          "page": 148,
+          "page_start": 148,
+          "page_end": 156,
+          "summary": "Mireille rend visite au comte de la Roche et lui apprend que la police le soupçonne. Elle évoque le meurtre et les rubis devant lui. Une fois seul, le comte inspecte ses affaires et constate que quelqu’un a fouillé ses tiroirs."
+        },
+        {
+          "number": 20,
+          "title": "Catherine Grey",
+          "page": 157,
+          "page_start": 157,
+          "page_end": 163,
+          "summary": "Poirot retrouve Catherine et discute avec elle de l’enquête, notamment de l’alibi du comte. Il la conduit auprès de Van Aldin, à qui elle répète sa conversation avec Ruth. Ce témoignage permet au père d’entendre ce que sa fille avait confié à une inconnue."
+        },
+        {
+          "number": 21,
+          "title": "Au tennis",
+          "page": 164,
+          "page_start": 164,
+          "page_end": 174,
+          "summary": "Lors d’un tournoi de tennis, Poirot montre à Catherine et Derek un étui à cigarettes marqué d’un K. Derek nie être entré chez Ruth et affirme que Catherine a dû confondre deux portes. Poirot remarque Papopoulos dans le public et informe Van Aldin de la perquisition chez le comte."
+        },
+        {
+          "number": 22,
+          "title": "Une visite matinale",
+          "page": 175,
+          "page_start": 175,
+          "page_end": 181,
+          "summary": "Poirot interroge Papopoulos et sa fille sur les rubis et sur la copie du bijou. Il évoque un service qu’il a rendu autrefois à l’antiquaire. Un indice le conduit à demander par télégramme à l’inspecteur Japp ce qu’il sait du criminel surnommé le Marquis."
+        },
+        {
+          "number": 23,
+          "title": "Une nouvelle hypothèse",
+          "page": 182,
+          "page_start": 182,
+          "page_end": 186,
+          "summary": "Poirot réinterroge Ada Mason, qui admet que l’homme entrevu aurait pu être Derek. Il explique ensuite à Van Aldin que le collier associé au comte est une imitation assez convaincante pour tromper un profane. Les vrais rubis restent donc à retrouver."
+        },
+        {
+          "number": 24,
+          "title": "Poirot donne son avis",
+          "page": 187,
+          "page_start": 187,
+          "page_end": 193,
+          "summary": "Poirot expose à Van Aldin les raisons de soupçonner Derek et revient sur le témoignage de Mason. Il confronte également Derek, qui s’intéresse de plus en plus à Catherine. Plus tard, un appel de Van Aldin lui confirme qu’il avance dans la bonne direction."
+        },
+        {
+          "number": 25,
+          "title": "Méfiance",
+          "page": 194,
+          "page_start": 194,
+          "page_end": 201,
+          "summary": "Le comte s’en prend à Derek et lui rappelle qu’il a profité financièrement de la mort de Ruth. Derek interroge Mireille sur ses démarches. Elle lui dit l’avoir vu sortir du compartiment de sa femme peu avant Lyon et affirme que Ruth était déjà morte."
+        },
+        {
+          "number": 26,
+          "title": "Un avertissement",
+          "page": 202,
+          "page_start": 202,
+          "page_end": 210,
+          "summary": "Poirot met Catherine en garde au sujet de Derek. Celui-ci lui rend visite et s’explique sur ce que la mort de sa femme change pour lui. Knighton lui déclare ensuite ses sentiments. Restée seule, Catherine éprouve la sensation que Ruth cherche à lui communiquer quelque chose."
+        },
+        {
+          "number": 27,
+          "title": "Mireille",
+          "page": 211,
+          "page_start": 211,
+          "page_end": 223,
+          "summary": "En présence de Knighton, Mireille répète à Poirot qu’elle a vu Derek près du compartiment de Ruth avant l’arrêt à Lyon. Poirot confronte ce récit aux observations de Catherine, puis s’informe sur le Marquis. Il décide aussi de renouer avec une ancienne piste datant de dix-sept ans."
+        },
+        {
+          "number": 28,
+          "title": "Poirot joue à l’écureuil",
+          "page": 224,
+          "page_start": 224,
+          "page_end": 235,
+          "summary": "Poirot rappelle à Zia comment il lui a évité un scandale quand elle était adolescente. Elle décrit le Marquis masqué, dont la voix lui a paru jeune malgré ses cheveux blancs. Elle confirme que les rubis sont arrivés chez son père et qu’une femme les a apportés."
+        },
+        {
+          "number": 29,
+          "title": "Une lettre de St Mary Mad",
+          "page": 236,
+          "page_start": 236,
+          "page_end": 247,
+          "summary": "Une lettre du village rappelle Catherine auprès de Miss Viner, tandis que l’arrestation de Derek alimente les conversations. À Antibes, Poirot obtient des domestiques du comte qu’ils corrigent leur faux témoignage. Il pousse ensuite Mireille à réagir en lui disant qu’elle est elle aussi entrée chez Ruth."
+        },
+        {
+          "number": 30,
+          "title": "Miss Viner donne son avis",
+          "page": 248,
+          "page_start": 248,
+          "page_end": 255,
+          "summary": "À St Mary Mad, Catherine aide Miss Viner et consulte sa collection de coupures de presse. Knighton vient déjeuner et passe l’après-midi avec Catherine. Après son départ, Miss Viner lui confie qu’elle croit le major sincèrement amoureux."
+        },
+        {
+          "number": 31,
+          "title": "Monsieur Aaron déjeune",
+          "page": 256,
+          "page_start": 256,
+          "page_end": 259,
+          "summary": "Poirot interroge Joseph Aaron sur une ancienne artiste de music-hall nommée Kidd et sur ses relations. Aaron lui apprend aussi que Mireille porte un rubis qu’elle appelle Cœur de Feu. Il pense que la pierre est fausse, mais Poirot prend cette information au sérieux."
+        },
+        {
+          "number": 32,
+          "title": "Catherine et Poirot comparent leurs impressions",
+          "page": 260,
+          "page_start": 260,
+          "page_end": 265,
+          "summary": "À Londres, Poirot et Catherine reviennent sur ce qui cadre mal avec la culpabilité de Derek, en particulier le visage défiguré de Ruth. Catherine lui montre une coupure de presse trouvée chez Miss Viner. Elle lui demande de hâter la résolution de l’enquête."
+        },
+        {
+          "number": 33,
+          "title": "Une nouvelle hypothèse",
+          "page": 266,
+          "page_start": 266,
+          "page_end": 269,
+          "summary": "Poirot suggère à Van Aldin et Knighton que Derek pourrait être innocent. Il évoque l’alibi démenti du comte et la possibilité que deux personnes distinctes aient convoité les rubis. Pour vérifier son hypothèse, il persuade Van Aldin de reprendre le Train Bleu."
+        },
+        {
+          "number": 34,
+          "title": "Encore le Train Bleu",
+          "page": 270,
+          "page_start": 270,
+          "page_end": 275,
+          "summary": "Dans deux compartiments communicants, Poirot reconstitue le trajet de Ruth avec Van Aldin et Knighton. Il confronte ce dernier à l’étui à cigarettes perdu pendant son passage dans le train. La police attend à côté quand Poirot identifie Knighton comme le Marquis."
+        },
+        {
+          "number": 35,
+          "title": "Explications",
+          "page": 276,
+          "page_start": 276,
+          "page_end": 286,
+          "summary": "Poirot révèle que Knighton et Ada Mason ont préparé le meurtre ensemble. Mason a revêtu les habits de Ruth pour faire croire au personnel que sa maîtresse était encore en vie après Lyon. Poirot explique comment l’étui à cigarettes et les contradictions du témoignage ont fait tomber cette version."
+        },
+        {
+          "number": 36,
+          "title": "Au bord de la mer",
+          "page": 287,
+          "page_start": 287,
+          "page_end": 289,
+          "summary": "Poirot raconte la fin de l’enquête à Lenox Tamplin. Derek a été libéré et est parti retrouver Catherine dans son village. Lenox reconnaît avoir mal compris les sentiments de Catherine et parle avec Poirot de ce que le voyage a changé pour chacun."
+        }
+      ],
+      "review_links": [
+        "https://www.senscritique.com/livre/Le_Train_bleu/75189"
+      ],
+      "published": true,
+      "rights_verified": true,
+      "published_at": "2026-12-02",
+      "id": "le-train-bleu-agatha-christie",
+      "pdf_path": "livres/le-train-bleu-agatha-christie/livre.pdf",
+      "cover_path": "livres/le-train-bleu-agatha-christie/couverture.jpg"
+    }
+  ]
 }
