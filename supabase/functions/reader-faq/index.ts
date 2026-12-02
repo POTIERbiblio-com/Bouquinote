@@ -33,7 +33,7 @@ Deno.serve(async(req)=>{
    }catch{return json({error:'Session expirée. Reconnecte-toi.'},401);}
   }
   if(['liked','toggle','create','delete'].includes(action)&&!uid)return json({error:'Connecte-toi pour continuer.'},401);
-  const display=(r:any)=>({id:r.id,bookId:r.book_id,bookTitle:r.book_title,theme:r.theme,spoiler:r.spoiler,text:r.body,authorName:r.author_name,authorUid:uid&&r.author_uid===uid?uid:'',likeCount:r.like_count,createdAt:r.created_at});
+  const display=(r:any)=>({id:r.id,bookId:r.book_id,bookTitle:r.book_title,theme:r.theme,spoiler:r.spoiler,isComment:r.is_comment===true,text:r.body,authorName:r.author_name,authorUid:uid&&r.author_uid===uid?uid:'',likeCount:r.like_count,createdAt:r.created_at});
   async function find(id:string){const {data,error}=await db.from('bouquinote_faq_visible').select('*').eq('id',id).maybeSingle();if(error)throw error;return data;}
   if(action==='list'){
    if(b.parentId!=null&&!validId(b.parentId))return json({error:'Question invalide'},400);
@@ -41,6 +41,7 @@ Deno.serve(async(req)=>{
    const max=Math.min(200,Math.max(1,Number.isInteger(b.limit)?b.limit:200));
    let q=db.from('bouquinote_faq_visible').select('*');
    q=b.parentId?q.eq('parent_id',b.parentId):q.is('parent_id',null);
+   if(b.parentId&&b.answersOnly===true)q=q.eq('is_comment',false);
    if(b.bookId)q=q.eq('book_id',b.bookId);
    if(b.order==='likes')q=q.order('like_count',{ascending:false});
    const {data,error}=await q.order('created_at',{ascending:false}).order('id',{ascending:false}).limit(max);
@@ -74,7 +75,7 @@ Deno.serve(async(req)=>{
    }
    const {count,error:rateError}=await db.from('bouquinote_faq_messages').select('id',{head:true,count:'exact'}).eq('author_uid',uid).gte('created_at',new Date(Date.now()-3600000).toISOString());
    if(rateError)throw rateError;if((count||0)>=30)return json({error:'Trop de messages en une heure. Réessaie plus tard.'},429);
-   const {data,error}=await db.from('bouquinote_faq_messages').insert({parent_id:parentId,book_id:bookId,book_title:bookTitle,theme,spoiler,author_uid:uid,author_name:name,body}).select('id').single();
+   const {data,error}=await db.from('bouquinote_faq_messages').insert({parent_id:parentId,book_id:bookId,book_title:bookTitle,theme,spoiler,is_comment:parentId!==null&&b.isComment===true,author_uid:uid,author_name:name,body}).select('id').single();
    if(error)throw error;return json({id:data.id},201);
   }
   if(!validId(b.id))return json({error:'Identifiant invalide'},400);

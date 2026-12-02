@@ -8,7 +8,10 @@ const auth=getAuth(initializeApp(config)), el=id=>document.getElementById(id), m
 const errors={'auth/operation-not-allowed':"Active Adresse e-mail/Mot de passe dans Firebase Authentication.",'auth/unauthorized-domain':"Ajoute potierbiblio-com.github.io aux domaines autorisés dans Firebase Authentication.",'auth/email-already-in-use':"Cette adresse possède déjà un compte Firebase.",'auth/invalid-credential':"Adresse e-mail ou mot de passe incorrect.",'auth/weak-password':"Choisis un mot de passe plus long.",'auth/too-many-requests':"Trop de tentatives. Réessaie plus tard."};
 const run=async fn=>{msg('Un instant…');try{await fn()}catch(e){msg(errors[e.code]||'Erreur de connexion : '+(e.code||'inconnue'))}};
 const requested=new URLSearchParams(location.search).get('retour');
-const destination=['publier-livre.html','admin-propositions.html'].includes(requested)?requested:'mon-espace.html';
+const routes=new Set(['publier-livre.html','admin-propositions.html','import-livres-decembre.html','questions.html','faq-livre.html','poser-question.html','question.html']);
+const route=requested?.split(/[?#]/,1)[0];
+const destination=routes.has(route)?requested:'mon-espace.html';
+if(destination!=='mon-espace.html')el('continue').textContent='Continuer vers Bouquinote';
 const go=()=>location.assign(destination);el('continue').onclick=go;
 onAuthStateChanged(auth,u=>{el('signed').hidden=!u;el('auth-form').hidden=!!u;el('resend').hidden=!u||u.emailVerified;el('who').textContent=u?'Connecté : '+u.email:'';if(u)msg(u.emailVerified?'Session active. Tu peux accéder à ton espace ou changer de compte.':'Session active, mais ton adresse e-mail n’est pas encore vérifiée.');else msg('');});
 el('auth-form').onsubmit=e=>{e.preventDefault();run(async()=>{await signInWithEmailAndPassword(auth,el('email').value.trim(),el('password').value);go()})};

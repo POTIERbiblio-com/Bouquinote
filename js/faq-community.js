@@ -32,7 +32,7 @@ const timestamp=value=>({seconds:Math.floor(new Date(value).getTime()/1000),toDa
 const snapshot=item=>({id:item?.id||'',exists:()=>!!item,data:()=>item?{...item,createdAt:timestamp(item.createdAt)}:undefined});
 function params(filters){
  const args={limit:200};
- for(const f of filters){if(f.kind==='where'&&f.args[0]==='bookId'&&f.args[1]==='==')args.bookId=f.args[2];else if(f.kind==='limit')args.limit=f.args[0];else if(f.kind==='orderBy'&&f.args[0]==='likeCount')args.order='likes';}
+ for(const f of filters){if(f.kind==='where'&&f.args[0]==='bookId'&&f.args[1]==='==')args.bookId=f.args[2];else if(f.kind==='limit')args.limit=f.args[0];else if(f.kind==='orderBy'&&f.args[0]==='likeCount')args.order='likes';else if(f.kind==='where'&&f.args[0]==='isComment'&&f.args[1]==='=='&&f.args[2]===false)args.answersOnly=true;}
  return args;
 }
 const legacyBounded=promise=>new Promise((resolve,reject)=>{const timer=setTimeout(()=>reject(Error('Ancienne base indisponible')),2500);promise.then(v=>{clearTimeout(timer);resolve(v);},e=>{clearTimeout(timer);reject(e);});});
@@ -65,7 +65,7 @@ export async function addDoc(ref,data){
  const p=segments(ref);
  if(p[0]!=='book_questions')return fs.addDoc(ref,data);
  if(p.length===1)return api('create',{bookId:data.bookId,bookTitle:data.bookTitle,theme:data.theme,spoiler:data.spoiler,text:data.text});
- if(p.length===3&&p[2]==='answers'&&isNewFaqId(p[1]))return api('create',{parentId:p[1],text:data.text});
+ if(p.length===3&&p[2]==='answers'&&isNewFaqId(p[1]))return api('create',{parentId:p[1],text:data.text,isComment:data.isComment===true});
  return fs.addDoc(ref,data);
 }
 export async function deleteDoc(ref){

@@ -2,7 +2,7 @@
 // et une page d'accueil (questions.html). Les questions les plus demandées remontent.
 // Nouvelles discussions enregistrées dans la base sécurisée Supabase. Anciennes discussions Firestore conservées.
 import {getApps} from 'https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js';
-import {getFirestore,collection,query,where,orderBy,limit,getDocs,getDoc,addDoc,doc,deleteDoc,runTransaction,serverTimestamp,getCountFromServer,isNewFaqId,faqToggle} from './faq-community.js?v=1';
+import {getFirestore,collection,query,where,orderBy,limit,getDocs,getDoc,addDoc,doc,deleteDoc,runTransaction,serverTimestamp,getCountFromServer,isNewFaqId,faqToggle} from './faq-community.js?v=2';
 import {auth,onAccount,isQuentinAccount} from './request-service.js';
 
 export const THEMES={
@@ -24,7 +24,7 @@ onAccount(user=>{account=user;for(const fn of listeners)fn();});
 function el(tag,cls,text){const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n;}
 const who=()=>account?.displayName?.trim().slice(0,80)||'Membre Bouquinote';
 const isModerator=()=>!!account&&isQuentinAccount(account)&&account.emailVerified;
-const loginHref=()=>'connexion-firebase.html?retour='+encodeURIComponent(location.pathname.split('/').pop()+location.search);
+const loginHref=()=>'connexion-firebase.html?retour='+encodeURIComponent(location.pathname.split('/').pop()+location.search+location.hash);
 const faqHref=(id,hash='')=>'faq-livre.html?id='+encodeURIComponent(id)+hash;
 const qHref=id=>'question.html?q='+encodeURIComponent(id);
 const askHref=(sid,theme='',text='')=>'poser-question.html?id='+encodeURIComponent(sid)+(theme?'&theme='+encodeURIComponent(theme):'')+(text?'&texte='+encodeURIComponent(text):'');
@@ -32,7 +32,7 @@ const when=t=>t?.toDate?dateFormat.format(t.toDate()):'à l’instant';
 function friendly(error){
  const code=String(error?.code||'');
  if(error?.faqMessage)return error.message;
- if(code.includes('permission-denied'))return 'Les discussions communautaires ne sont pas encore autorisées par les règles de la base. Les questions fréquentes restent consultables.';
+ if(code.includes('permission-denied'))return 'Cette discussion ne peut pas être modifiée pour le moment.';
  if(code.includes('unavailable'))return 'Connexion impossible pour le moment. Vérifie ta connexion et réessaie.';
  return 'Une erreur est survenue. Réessaie dans un instant.';
 }
@@ -56,15 +56,16 @@ async function likedBy(path){
 
 function likeButton(path,count,onDone,kind='question'){
  const b=el('button','bq-like');b.type='button';
+ const error=el('span','bq-q-muted');error.setAttribute('role','status');
  let liked=false,n=count;
  const word=kind==='question'?'J’ai la même question':'Utile';
  const draw=()=>{b.replaceChildren(el('span','bq-like-ico',liked?'♥':'♡'),document.createTextNode(' '+word+' '),el('span','bq-like-n',String(n)));b.setAttribute('aria-pressed',String(liked));b.classList.toggle('is-on',liked);};
  likedBy(path).then(v=>{liked=v;draw();});
  b.onclick=async()=>{
   if(!account){location.href=loginHref();return;}
-  b.disabled=true;
-  try{const result=await toggleLike(path);if(typeof result==='object'){liked=result.liked;n=result.count;}else{liked=result;n=Math.max(0,n+(liked?1:-1));}draw();b.classList.remove('pop');void b.offsetWidth;b.classList.add('pop');onDone?.();}
-  catch(e){b.title=friendly(e);}
+  b.disabled=true;error.textContent='';
+  try{const result=await toggleLike(path);if(typeof result==='object'){liked=result.liked;n=result.count;}else{liked=result;n=Math.max(0,n+(liked?1:-1));}draw();b.classList.remove('pop');void b.offsetWidth;b.classList.add('pop');onDone?.(n);}
+  catch(e){error.textContent=friendly(e);b.after(error);}
   finally{b.disabled=false;}
  };
  draw();return b;
@@ -79,43 +80,64 @@ function authorLine(data){
 async function renderAnswers(qid,box,status){
  box.replaceChildren(el('p','bq-q-muted','Chargement des réponses…'));
  let snap;
- try{snap=await getDocs(collection(db,'book_questions',qid,'answers'));}
+ try{snap=await getDocs(query(collection(db,'book_questions',qid,'answers'),orderBy('likeCount','desc'),limit(200)));}
  catch(e){box.replaceChildren(el('p','bq-q-muted',friendly(e)));return;}
- const answers=snap.docs.map(d=>({id:d.id,...d.data()})).sort((a,b)=>(b.likeCount||0)-(a.likeCount||0)||(a.createdAt?.seconds||0)-(b.createdAt?.seconds||0));
+ const answers=snap.docs.map(d=>({id:d.id,...d.data()})).sort(byTop);
  box.replaceChildren();
  if(!answers.length)box.append(el('p','bq-q-muted','Pas encore de réponse. Lance-toi !'));
- answers.forEach((a,i)=>{
-  const item=el('article','bq-answer'+(i===0&&(a.likeCount||0)>0?' is-best':''));
-  if(i===0&&(a.likeCount||0)>0)item.append(el('span','bq-best','✦ Réponse jugée la plus utile'));
-  item.append(authorLine(a),el('p','bq-answer-text',a.text));
+ const contributions=el('div','bq-contributions');
+ box.append(contributions);
+ const rows=new Map();
+ function rank(){
+  const focused=document.activeElement;
+  const keepFocus=contributions.contains(focused);
+  answers.sort(byTop).forEach((a,index)=>{
+   const {item,badge}=rows.get(a.id);
+   const first=index===0&&a.likeCount>0;
+   badge.hidden=!first;
+   item.classList.toggle('is-best',first);
+   contributions.append(item);
+  });
+  if(keepFocus)focused.focus({preventScroll:true});
+ }
+ answers.forEach(a=>{
+  const item=el('article','bq-answer');
+  const badge=el('span','bq-best','✦ La contribution la plus utile');
+  rows.set(a.id,{item,badge});
+  item.append(badge,el('span','bq-theme',a.isComment?'Commentaire':'Réponse'),authorLine(a),el('p','bq-answer-text',a.text));
   const row=el('div','bq-q-actions');
-  row.append(likeButton(['book_questions',qid,'answers',a.id],a.likeCount||0,null,'answer'));
+  row.append(likeButton(['book_questions',qid,'answers',a.id],a.likeCount||0,count=>{a.likeCount=count;rank();},'answer'));
   if(account&&(a.authorUid===account.uid||isModerator())){
    const del=el('button','bq-link','Supprimer');del.type='button';
    del.onclick=async()=>{try{await deleteDoc(doc(db,'book_questions',qid,'answers',a.id));renderAnswers(qid,box,status);status?.();}catch(e){del.textContent=friendly(e);}};
    row.append(del);
   }
-  item.append(row);box.append(item);
+  item.append(row);
  });
- // formulaire de réponse
+ rank();
  if(account){
   const form=el('form','bq-answer-form');
-  const label=el('label','', 'Ta réponse ou ton commentaire');
+  const kindLabel=el('label','','Type de contribution');
+  const kind=el('select');kind.append(new Option('Réponse','answer'),new Option('Commentaire','comment'));kindLabel.append(kind);
+  const label=el('label','', 'Ton message');
   const ta=el('textarea');ta.required=true;ta.maxLength=1500;ta.rows=2;ta.placeholder='Partage ton avis, un passage, une piste…';
   label.append(ta);
-  const send=el('button','btn','Répondre');
+  const send=el('button','btn','Publier la réponse');
+  kind.onchange=()=>{send.textContent=kind.value==='comment'?'Publier le commentaire':'Publier la réponse';};
   const msg=el('p','bq-q-muted');msg.setAttribute('role','status');
+  if(isNewFaqId(qid))form.append(kindLabel);
+  else{label.firstChild.textContent='Ta réponse ou ton commentaire';send.textContent='Publier le message';}
   form.append(label,send,msg);
   form.onsubmit=async e=>{
    e.preventDefault();const text=ta.value.trim();if(text.length<2)return;
    send.disabled=true;
-   try{await addDoc(collection(db,'book_questions',qid,'answers'),{text,authorUid:account.uid,authorName:who(),likeCount:0,createdAt:serverTimestamp()});ta.value='';await renderAnswers(qid,box,status);status?.();}
+   try{await addDoc(collection(db,'book_questions',qid,'answers'),{text,...(kind.value==='comment'?{isComment:true}:{}),authorUid:account.uid,authorName:who(),likeCount:0,createdAt:serverTimestamp()});ta.value='';await renderAnswers(qid,box,status);status?.();}
    catch(err){msg.textContent=friendly(err);}
    finally{send.disabled=false;}
   };
   box.append(form);
  }else{
-  const a=el('a','bq-link','Connecte-toi pour répondre');a.href=loginHref();box.append(a);
+  const a=el('a','bq-link','Connecte-toi avec ton compte gratuit pour répondre ou commenter');a.href=loginHref();box.append(a);
  }
 }
 
@@ -128,7 +150,7 @@ function similar(text,items){
   .filter(x=>x.score>=.5).sort((a,b)=>b.score-a.score).slice(0,3).map(x=>x.q);
 }
 async function answerCount(id){try{return (await getCountFromServer(collection(db,'book_questions',id,'answers'))).data().count;}catch{return 0;}}
-async function bestAnswer(id){try{const s=await getDocs(query(collection(db,'book_questions',id,'answers'),orderBy('likeCount','desc'),limit(1)));return s.docs[0]?{id:s.docs[0].id,...s.docs[0].data()}:null;}catch{return null;}}
+async function bestAnswer(id){try{const answers=collection(db,'book_questions',id,'answers');const ranked=[orderBy('likeCount','desc'),limit(1)];if(isNewFaqId(id))ranked.unshift(where('isComment','==',false));const s=await getDocs(query(answers,...ranked));return s.docs[0]?{id:s.docs[0].id,...s.docs[0].data()}:null;}catch{return null;}}
 
 function questionCard(q,{showBook,onChange}={}){
  const card=el('article','bq-question');card.id='q-'+q.id;
@@ -261,6 +283,7 @@ function askForm(book,getItems,onDone){
  const qLabel=el('label','', 'Ta question');
  const ta=el('textarea');ta.required=true;ta.minLength=8;ta.maxLength=400;ta.rows=3;ta.placeholder='Ex. : Pourquoi le personnage principal finit-il par avouer ?';
  qLabel.append(ta);
+ const draftKey='bouquinote-faq-draft:'+book.id;
  const dup=el('div','bq-dup');dup.hidden=true;dup.setAttribute('aria-live','polite');
  ta.oninput=()=>{
   const m=similar(ta.value,getItems());dup.replaceChildren();dup.hidden=!m.length;if(!m.length)return;
@@ -270,14 +293,16 @@ function askForm(book,getItems,onDone){
  const sp=el('label','bq-check');const cb=el('input');cb.type='checkbox';sp.append(cb,document.createTextNode(' Ma question révèle la fin ou un rebondissement'));
  const send=el('button','btn','Publier ma question');
  const msg=el('p','bq-q-muted');msg.setAttribute('role','status');
+ try{const draft=JSON.parse(sessionStorage.getItem(draftKey));if(draft){sel.value=draft.theme;ta.value=draft.text;cb.checked=draft.spoiler;}}catch{}
  form.append(themeLabel,qLabel,dup,sp,send,msg);
  form.onsubmit=async e=>{
   e.preventDefault();
-  if(!account){location.href=loginHref();return;}
+  if(!account){try{sessionStorage.setItem(draftKey,JSON.stringify({theme:sel.value,text:ta.value,spoiler:cb.checked}));}catch{}location.href=loginHref();return;}
   const text=ta.value.trim();if(text.length<8){msg.textContent='Ta question est un peu courte.';return;}
   send.disabled=true;msg.textContent='';
   try{
    const ref=await addDoc(collection(db,'book_questions'),{bookId:book.id,bookTitle:book.title.slice(0,200),theme:sel.value,text,spoiler:cb.checked,authorUid:account.uid,authorName:who(),likeCount:0,createdAt:serverTimestamp()});
+   try{sessionStorage.removeItem(draftKey);}catch{}
    ta.value='';cb.checked=false;sel.value='';dup.hidden=true;msg.textContent='Merci ! Ta question est publiée ♡';onDone?.(ref.id);
   }catch(err){msg.textContent=friendly(err);}
   finally{send.disabled=false;}
@@ -305,21 +330,21 @@ const byTop=(a,b)=>(b.likeCount||0)-(a.likeCount||0)||(b.createdAt?.seconds||0)-
 const byRecent=(a,b)=>(b.createdAt?.seconds||9e9)-(a.createdAt?.seconds||9e9);
 function section(cls,title,sub){const s=el('section','bq-block '+cls);const h=el('h2','bq-block-title');h.append(el('span','bq-block-n',''),el('span','',title));s.append(h);if(sub)s.append(el('p','bq-block-sub',sub));return s;}
 function emptyCard(text,cta){const d=el('div','bq-empty');d.append(el('p','',text));if(cta)d.append(cta);
- if(/règles de la base/.test(text)&&account&&isQuentinAccount(account)){const a=el('a','btn','Activer les questions (2 min)');a.href='activer-questions.html';d.append(a);}
  return d;}
 function filterRow(label,node){const r=el('div','bq-filter-row');r.append(el('span','bq-filter-l',label),node);return r;}
 const bookCard=b=>{const a=el('a','bq-book-card');a.href=faqHref(b.faqId||b.id);if(b.cover){const i=el('img');i.src=b.cover;i.alt='';i.loading='lazy';a.append(i);}a.append(el('strong','',b.title),el('span','','FAQ du livre →'));return a;};
 
 // ---------- Illustrations autour des sections ----------
 function deco(name,cls=''){const f=el('figure','bq-deco '+cls);f.setAttribute('aria-hidden','true');const i=el('img');i.src='images/stickers-bq/'+name+'.webp';i.alt='';f.append(i);return f;}
-function questionLink(q,{showBook}={}){
+function questionLink(q,{showBook,onVote}={}){
  const c=el('article','bq-qlink'+(q.spoiler?' has-spoiler':''));
+ c.dataset.questionId=q.id;
  const head=el('div','bq-q-head');head.append(el('span','bq-theme',THEMES[q.theme]||'Question'));
  if(showBook&&q.bookTitle)head.append(el('span','bq-q-book',q.bookTitle));
  const h=el('h3','bq-q-text');const a=el('a','bq-qlink-a',q.spoiler?'⚠ Question avec révélations · ouvrir pour la lire':q.text);a.href=qHref(q.id);h.append(a);
  const foot=el('div','bq-qlink-foot');
  const n=typeof q.answers==='number'?q.answers:null;
- foot.append(likeButton(['book_questions',q.id],q.likeCount||0,null,'question'),el('span','bq-qlink-n',n===null?'':n?n+' réponse'+(n>1?'s':''):'Sans réponse'),el('span','bq-qlink-go','Ouvrir la discussion →'));
+ foot.append(likeButton(['book_questions',q.id],q.likeCount||0,count=>{q.likeCount=count;onVote?.();},'question'),el('span','bq-qlink-n',n===null?'':n?n+' contribution'+(n>1?'s':''):'Sans réponse'),el('span','bq-qlink-go','Ouvrir la discussion →'));
  c.append(head,h,authorLine(q),foot);
  return c;
 }
@@ -402,13 +427,23 @@ export function mountFaq(host,s,allBooks){
   essentiel.hidden=!top.length;essList.replaceChildren();renumber();
   for(const q of top){
    const d=el('details','bq-faq-item');const sm=el('summary');
-   sm.append(el('span','bq-faq-q',q.text),el('span','bq-faq-n',(q.likeCount||0)+' lecteur'+((q.likeCount||0)>1?'s':'')+' · '+q.answers+' réponse'+(q.answers>1?'s':'')));
+   sm.append(el('span','bq-faq-q',q.text),el('span','bq-faq-n',(q.likeCount||0)+' lecteur'+((q.likeCount||0)>1?'s':'')+' · '+q.answers+' contribution'+(q.answers>1?'s':'')));
    d.append(sm);const body=el('div','bq-faq-a');d.append(body);essList.append(d);
    d.addEventListener('toggle',async()=>{if(!d.open||body.dataset.done)return;body.dataset.done=1;body.append(el('p','bq-q-muted','…'));const a=await bestAnswer(q.id);body.replaceChildren();
     if(a)body.append(el('p','bq-faq-a-text',a.text),el('p','bq-q-meta','Réponse de '+(a.authorName||'Membre Bouquinote')));
     const more=el('a','bq-link','Voir toute la discussion →');more.href=qHref(q.id);body.append(more);});
   }
   essList.firstChild&&(essList.firstChild.open=true);
+ }
+ function rerankQuestions(){
+  if(tb.value==='recent')return;
+  const focused=document.activeElement;
+  const moveFocus=list.contains(focused);
+  const questions=new Map(items.map(q=>[q.id,q]));
+  const cards=[...list.children].sort((a,b)=>byTop(questions.get(a.dataset.questionId),questions.get(b.dataset.questionId)));
+  list.append(...cards);
+  if(moveFocus)focused.focus({preventScroll:true});
+  drawEssentiel();
  }
  function draw(){
   list.replaceChildren();status.replaceChildren();
@@ -417,21 +452,23 @@ export function mountFaq(host,s,allBooks){
   shown.sort(tb.value==='recent'?byRecent:byTop);
   if(loadError){status.append(emptyCard(loadError));return;}
   if(!items.length){const b=el('a','btn','Poser la première question');b.href=askHref(s.id);status.append(emptyCard('Aucune question pour l’instant. Lance une piste de discussion ou pose la première question !',b));}
-  else if(!shown.length)status.append(emptyCard(tb.value==='open'?'Toutes les questions ont au moins une réponse ✦':'Aucune question dans ce thème pour l’instant.'));
-  for(const q of shown)list.append(questionLink(q));
+  else if(!shown.length)status.append(emptyCard(tb.value==='open'?'Toutes les questions ont au moins une contribution':'Aucune question dans ce thème pour l’instant.'));
+  for(const q of shown)list.append(questionLink(q,{onVote:rerankQuestions}));
  }
  async function load(){
   try{
-   const snap=await getDocs(query(collection(db,'book_questions'),where('bookId','==',s.id),limit(200)));
-   items=snap.docs.map(d=>({id:d.id,...d.data()}));loadError='';
+   const ref=collection(db,'book_questions');
+   const scope=where('bookId','==',s.id);
+   const [ranked,recent]=await Promise.all([getDocs(query(ref,scope,orderBy('likeCount','desc'),limit(200))),getDocs(query(ref,scope,limit(200)))]);
+   items=[...new Map([...ranked.docs,...recent.docs].map(d=>[d.id,{id:d.id,...d.data()}])).values()];loadError='';
    await Promise.all(items.map(async q=>{q.answers=await answerCount(q.id);}));
    const nA=items.reduce((t,q)=>t+q.answers,0);
-   stats.textContent=items.length?items.length+' question'+(items.length>1?'s':'')+' · '+nA+' réponse'+(nA>1?'s':''):'Pas encore de question : à toi de lancer la discussion.';
+   stats.textContent=items.length?items.length+' question'+(items.length>1?'s':'')+' · '+nA+' contribution'+(nA>1?'s':''):'Pas encore de question : à toi de lancer la discussion.';
    draw();drawPistes();drawEssentiel();
   }catch(e){loadError=friendly(e);stats.textContent='';draw();drawPistes();}
   if(related){
    try{
-    const ids=new Set(s.books.map(b=>b.id));
+    const ids=new Set(s.books.flatMap(b=>[b.id,b.faqId||b.id]));
     const snap=await getDocs(query(collection(db,'book_questions'),orderBy('likeCount','desc'),limit(200)));
     const rel=snap.docs.map(d=>({id:d.id,...d.data()})).filter(q=>ids.has(q.bookId)).slice(0,8);
     relList.replaceChildren();for(const q of rel)relList.append(mini(q,'♥ '+(q.likeCount||0)+' ont la même question'));
@@ -492,10 +529,10 @@ export async function mountQuestion(host,qid,books){
  if(account&&(q.authorUid===account.uid||isModerator())){const del=el('button','bq-link','Supprimer la question');del.type='button';del.onclick=async()=>{if(!confirmInline(del))return;try{await deleteDoc(doc(db,'book_questions',q.id));location.href=faqHref(s.id);}catch(e){del.textContent=friendly(e);}};acts.append(del);}
  txt.append(acts);
  head.append(txt,deco('lectrice-curieuse','bq-deco-head'));
- const answers=section('bq-answers-block','Les réponses','Les plus utiles en premier. Vote « Utile » pour faire remonter une bonne réponse.');
+ const answers=section('bq-answers-block','Les réponses et commentaires','Les plus utiles en premier. Vote « Utile » pour faire remonter une bonne réponse.');
  answers.prepend(deco('rond-confidences','bq-deco-rond'));
  const box=el('div','bq-answers bq-answers-page');answers.append(box);
- const count=()=>answerCount(q.id).then(n=>{cnt.textContent=n?n+' réponse'+(n>1?'s':''):'Pas encore de réponse';});
+ const count=()=>answerCount(q.id).then(n=>{cnt.textContent=n?n+' contribution'+(n>1?'s':''):'Pas encore de réponse ni de commentaire';});
  const more=section('bq-more','Autres questions sur '+s.title);
  const mList=el('div','bq-hot-list');more.append(mList);more.hidden=true;
  const all=el('a','btn secondary','Voir toute la '+KIND[s.kind]);all.href=faqHref(s.id);more.append(all);
@@ -554,6 +591,8 @@ export function mountHub(host,books){
  const slot=document.getElementById('bq-hero-find');
  const search=faqSearch(books);
  if(slot)slot.append(search);
+ const join=el('p','bq-q-muted','La FAQ se lit librement. Un compte gratuit suffit pour poser une question, répondre, commenter ou voter.');
+ if(slot)slot.append(join);else host.append(join);
  // Par genre
  const byGenre=section('bq-bygenre','FAQ par genre','Les questions générales sur un genre ou un rayon : par où commencer, quoi lire ensuite…');
  const gl=el('div','bq-genre-links');
