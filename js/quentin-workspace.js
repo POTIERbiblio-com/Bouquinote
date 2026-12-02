@@ -55,7 +55,7 @@ async function renderWorkspace(account){
     retry.type='button';
     retry.className='btn secondary';
     retry.textContent='Revérifier mon accès';
-    retry.onclick=()=>void renderWorkspace(account);
+    retry.addEventListener('click',()=>void renderWorkspace(account));
     workspace.append(retry);
     workspace.hidden=false;
   }
@@ -85,8 +85,8 @@ function showShortcuts(){
   const ready=document.createElement('a');
   ready.className='btn secondary';
   ready.href='import-prive.html';
-  ready.textContent='Livres prêts à ajouter (11)';
-  navigation.append(library,ready,addBook,reviews);
+  ready.textContent='Livres prêts à ajouter';
+  navigation.append(library,reviews,addBook,ready);
   workspace.append(heading,navigation);
   workspace.hidden=false;
 }
