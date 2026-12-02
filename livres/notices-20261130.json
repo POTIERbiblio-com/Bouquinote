@@ -4850,5 +4850,198 @@
     ],
     "pendingPdf": true,
     "plannedAccessLevel": 0
+  },
+  {
+    "id": "dec2026-cartes-sur-table-agatha-christie",
+    "title": "Cartes sur table",
+    "author": "Agatha Christie",
+    "genre": "fiction",
+    "sub": 2,
+    "presentation": "Un collectionneur invite Hercule Poirot et sept autres convives à dîner. Pendant le bridge, leur hôte est poignardé dans son fauteuil. Les quatre joueurs restés dans le salon avaient tous l’occasion de le tuer.",
+    "summary": "Shaitana réunit quatre personnes habituées à enquêter et quatre convives dont il soupçonne qu’ils ont échappé à la justice. Quand il est retrouvé mort, Poirot, Battle, le colonel Race et la romancière Ariane Oliver examinent le passé des suspects. Poirot se tourne aussi vers les feuilles de marque du bridge pour comprendre ce que chacun faisait, voyait et pouvait remarquer au moment du meurtre.",
+    "edition": {
+      "publisher": "Librairie des Champs-Élysées",
+      "original": "1936 · Cards on the Table",
+      "translator": "Louis Postif",
+      "collection": "Le Masque",
+      "language": "Français"
+    },
+    "pdfPath": "pdf/cartes-sur-table-agatha-christie.pdf",
+    "pdfPages": 262,
+    "cover": "images/couvertures/dec2026-hd/cartes-sur-table-agatha-christie.jpg",
+    "chapterUnit": "Chapitre par chapitre · contient des révélations",
+    "chapters": [
+      {
+        "title": "",
+        "page": 5,
+        "summary": "À une exposition, Shaitana aborde Hercule Poirot et lui parle de meurtriers qui auraient échappé à la justice. Il lui propose de rencontrer quelques-uns de ces « spécimens » lors d’un dîner. Malgré le malaise que lui inspire cette invitation, Poirot accepte."
+      },
+      {
+        "title": "",
+        "page": 12,
+        "summary": "Shaitana réunit quatre personnes habituées aux enquêtes et quatre autres invités. Poirot fait notamment la connaissance d’Ariane Oliver, romancière policière. Au dîner, l’hôte multiplie les allusions aux meurtres qui pourraient être pris pour des accidents."
+      },
+      {
+        "title": "",
+        "page": 22,
+        "summary": "Les invités jouent au bridge à deux tables, dans des pièces distinctes. Shaitana reste assis près du feu, dans le salon des quatre suspects. À la fin du jeu, Poirot et ses compagnons découvrent qu’il a été poignardé. Battle retient les invités et Poirot examine les feuilles de marque."
+      },
+      {
+        "title": "",
+        "page": 32,
+        "summary": "Le docteur Roberts reconnaît s’être levé plusieurs fois pendant la partie, comme les autres joueurs. Il dit avoir cru Shaitana endormi. Tandis que Battle cherche à situer ses déplacements, Poirot s’interroge sur le moment où le meurtrier a pu remarquer l’arme."
+      },
+      {
+        "title": "",
+        "page": 44,
+        "summary": "Mme Lorrimer répond avec calme et précision. Elle dit être allée parler à Shaitana près de la cheminée et l’avoir cru assoupi. Les enquêteurs testent aussi ses souvenirs du poignard, mais son récit ne leur permet pas de désigner un coupable."
+      },
+      {
+        "title": "",
+        "page": 50,
+        "summary": "Anne Meredith avoue que Shaitana lui faisait peur. Ses souvenirs sur ses déplacements restent hésitants et l’idée d’être soupçonnée la panique. Poirot prête attention à ce qu’elle retient de la soirée et du jeu."
+      },
+      {
+        "title": "",
+        "page": 57,
+        "summary": "Le major Despard dit avoir rencontré Shaitana à l’étranger et ne cache pas son aversion pour lui. Il confirme s’être déplacé dans le salon au cours de la soirée. Battle demande ensuite à ses collègues ce qu’ils pensent des quatre dépositions."
+      },
+      {
+        "title": "",
+        "page": 61,
+        "summary": "Les enquêteurs discutent des mobiles et du tempérament des suspects. Mme Oliver propose de se répartir les quatre personnes. Poirot tient à fouiller les affaires anciennes évoquées par Shaitana et à comprendre comment chacun s’est comporté pendant la partie."
+      },
+      {
+        "title": "",
+        "page": 74,
+        "summary": "Battle examine la carrière, les papiers et les finances du docteur. En interrogeant sa secrétaire, il découvre des rumeurs autour des Craddock. Le mari est mort après avoir été soigné par Roberts, et Mme Craddock est morte en Égypte."
+      },
+      {
+        "title": "",
+        "page": 87,
+        "summary": "Battle expose ses soupçons à Poirot. Le détective se rend à son tour chez Roberts et lui montre les feuilles de marque. Le docteur se rappelle notamment la désapprobation de Mme Lorrimer devant ses annonces, mais retrouve peu de détails sur les levées."
+      },
+      {
+        "title": "",
+        "page": 97,
+        "summary": "Chez Mme Lorrimer, Poirot obtient une reconstitution très précise des manches et des habitudes de jeu de chacun. Elle se souvient beaucoup mieux des cartes que du mobilier. Cette différence donne au détective une raison de poursuivre l’étude des feuilles de marque."
+      },
+      {
+        "title": "",
+        "page": 105,
+        "summary": "Mme Oliver surprend Anne chez elle, où elle vit avec Rhoda Dawes. La romancière lui annonce qu’elle compte faire sa propre enquête et lui demande de revenir sur les propos de Shaitana au dîner. Le major Despard arrive au cours de la visite."
+      },
+      {
+        "title": "",
+        "page": 113,
+        "summary": "Despard avertit Anne que Battle va bientôt l’interroger et lui recommande de consulter son avocat. Les deux amies discutent ensuite de cette attention et des intentions de Mme Oliver. À la différence d’Anne, Rhoda aborde l’enquête avec curiosité."
+      },
+      {
+        "title": "",
+        "page": 124,
+        "summary": "Battle se renseigne sur les deux jeunes femmes à Wallingford, puis interroge Anne sur ses emplois et ses relations avec Shaitana. Certains éléments de son récit lui paraissent incomplets. Une chanson entendue à la radio souligne ironiquement ses doutes."
+      },
+      {
+        "title": "",
+        "page": 134,
+        "summary": "Poirot rejoint Despard dans un autobus. Le major se sait suivi et accepte de parler du jeu et de ses souvenirs du salon. Il se montre moins bavard que Mme Lorrimer sur les annonces et les levées. Poirot réfléchit à ce que ces écarts révèlent de leur attention."
+      },
+      {
+        "title": "",
+        "page": 142,
+        "summary": "Le sergent O’Connor fait parler Elsie Batt, qui travaillait chez les Craddock. Elle se rappelle une dispute au cours de laquelle M. Craddock s’en est pris au docteur. Son récit aide la police à reconstituer la visite de Roberts et la maladie qui a précédé la mort du mari."
+      },
+      {
+        "title": "",
+        "page": 149,
+        "summary": "Rhoda rend visite à Mme Oliver. Elle lui raconte qu’une ancienne employeuse d’Anne est morte en buvant par erreur un produit toxique. La romancière comprend que cette confidence pourrait éclairer les allusions de Shaitana."
+      },
+      {
+        "title": "",
+        "page": 158,
+        "summary": "Mme Lorrimer rencontre Rhoda par hasard en sortant d’un rendez-vous et prend le thé avec elle. La conversation revient sur Anne. Rhoda retrouve ensuite son amie après la consultation chez l’avocat et les deux jeunes femmes repartent ensemble."
+      },
+      {
+        "title": "",
+        "page": 165,
+        "summary": "Poirot, Battle et Race mettent en commun les renseignements sur les suspects. Ils comparent les décès anciens, les sous-entendus du dîner et le comportement de chaque joueur. La mort du professeur Luxmore en Amérique du Sud devient une piste à vérifier auprès de sa veuve."
+      },
+      {
+        "title": "",
+        "page": 182,
+        "summary": "La veuve de Luxmore confie à Poirot que son mari est mort d’un coup de feu pendant l’expédition, bien que sa mort ait été attribuée à la fièvre. Elle présente Despard comme un homme épris d’elle et donne à l’événement une explication romanesque."
+      },
+      {
+        "title": "",
+        "page": 190,
+        "summary": "Après un achat inhabituel de dix-neuf paires de bas de soie, Poirot reçoit Despard. Le major explique que son tir a été dévié lorsque Mme Luxmore lui a saisi le bras. Poirot le croit et comprend comment Shaitana a pu donner un autre sens à l’accident."
+      },
+      {
+        "title": "",
+        "page": 196,
+        "summary": "Battle retourne sur les lieux où Mme Benson a pris du vernis à chapeaux à la place de son sirop. Il interroge notamment le médecin et vérifie la question de l’héritage. Il repart persuadé qu’Anne a déplacé les flacons, sans avoir établi son mobile."
+      },
+      {
+        "title": "",
+        "page": 200,
+        "summary": "Poirot reçoit Anne et Rhoda. Il interroge Anne sur les objets qu’elle a remarqués chez Shaitana, notamment les bijoux et les fleurs. Il la laisse ensuite seule devant un lot de bas de soie sous prétexte de lui en offrir quelques paires."
+      },
+      {
+        "title": "",
+        "page": 207,
+        "summary": "Poirot indique à Battle que deux paires ont disparu. Il suppose qu’Anne a tué Mme Benson par peur d’être dénoncée pour vol. Battle et lui reprennent les pistes Roberts et Despard, puis Mme Lorrimer demande à voir Poirot de toute urgence."
+      },
+      {
+        "title": "",
+        "page": 213,
+        "summary": "Mme Lorrimer reçoit Poirot. Il lui explique qu’elle aurait eu le sang-froid de préparer un crime, mais que l’attaque contre Shaitana lui paraît avoir été improvisée. Elle affirme pourtant être celle qui l’a tué."
+      },
+      {
+        "title": "",
+        "page": 218,
+        "summary": "Poirot met en doute les aveux de Mme Lorrimer. Au cours de la conversation, elle admet avoir autrefois tué son mari. Elle finit par affirmer qu’elle a vu Anne se pencher sur Shaitana et qu’elle l’a crue coupable."
+      },
+      {
+        "title": "",
+        "page": 227,
+        "summary": "Mme Lorrimer explique pourquoi elle a voulu protéger Anne. Poirot refuse d’écarter le danger que représente la jeune femme et demande à Battle d’aller le voir le lendemain matin. Le témoignage de Mme Lorrimer lui pose encore un problème."
+      },
+      {
+        "title": "",
+        "page": 231,
+        "summary": "Mme Lorrimer est retrouvée morte après l’envoi de trois lettres qui ressemblent à des aveux. Roberts dit avoir tenté de la ranimer. Les domestiques n’ont pas vu passer ces lettres et Poirot apprend qu’Anne a rendu visite à la défunte. Il s’inquiète pour Rhoda."
+      },
+      {
+        "title": "",
+        "page": 241,
+        "summary": "Anne et Rhoda sortent en barque alors que Despard les cherche. Les deux jeunes femmes tombent à l’eau. Le major parvient à ramener Rhoda, qui ne sait pas nager, mais Anne se noie. Rhoda commence à se demander si sa chute a été provoquée."
+      },
+      {
+        "title": "",
+        "page": 249,
+        "summary": "Poirot et Battle exposent leurs soupçons à Rhoda. Un homme présenté comme un laveur de carreaux affirme avoir vu Roberts injecter un produit à Mme Lorrimer. Confronté à ce témoignage et aux indices de la partie, le docteur se trahit et est arrêté."
+      },
+      {
+        "title": "",
+        "page": 256,
+        "summary": "Poirot révèle que le grand chelem a absorbé l’attention des joueurs au moment où Roberts pouvait s’éloigner de la table. Mme Lorrimer avait vu Anne découvrir le corps. Roberts a ensuite mis en scène le suicide de Mme Lorrimer. Le prétendu témoin était un comédien engagé pour le démasquer."
+      }
+    ],
+    "review_links": [
+      "https://www.senscritique.com/livre/cartes_sur_table/90219/critiques",
+      "https://booknode.com/cartes_sur_table_03052/commentaires?sort=date",
+      "https://www.critiqueslibres.com/livre/19139-cartes-sur-table-christie-agatha"
+    ],
+    "faq": [
+      {
+        "question": "Qui enquête dans Cartes sur table ?",
+        "answer": "Hercule Poirot travaille avec le chef de police Battle, le colonel Race et la romancière Ariane Oliver."
+      },
+      {
+        "question": "Faut-il connaître les règles du bridge ?",
+        "answer": "Le bridge fournit plusieurs indices, notamment les feuilles de marque et la concentration des joueurs. Le récit explique les éléments du jeu utilisés par Poirot pour résoudre l’enquête."
+      }
+    ],
+    "publishedAt": "2026-12-02T20:23:04Z"
   }
 ]
