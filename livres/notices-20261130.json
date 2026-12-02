@@ -4620,5 +4620,105 @@
     "pendingPdf": true,
     "plannedAccessLevel": 0,
     "pdfSha256": "58a4d892c1517619c6b969edd468fdc5e62ab32f2f8380f7e93784c7e6f3f0c2"
+  },
+  {
+    "id": "dec2026-ils-etaient-dix",
+    "title": "Ils étaient dix",
+    "author": "Agatha Christie",
+    "genre": "fiction",
+    "sub": 2,
+    "year": 1939,
+    "summary": "Dix personnes qui ne se connaissent pas sont conviées sur une île au large du Devon. Leur hôte reste introuvable. Après le dîner, une voix enregistrée reproche à chacun d’avoir causé une mort. Lorsqu’un invité succombe et qu’une figurine disparaît, la comptine affichée dans les chambres prend un sens inquiétant. Le bateau ne revient pas et les survivants commencent à se soupçonner les uns les autres.",
+    "presentation": "Dans ce roman policier à huis clos, Agatha Christie enferme dix inconnus sur une île et fait d’une comptine le fil conducteur d’une série de morts. Chaque invité a quelque chose à cacher et la disparition des figurines rythme l’enquête.",
+    "edition": {
+      "publisher": "Le Masque",
+      "year": "2020",
+      "isbn": "9782702449547",
+      "pages": 228,
+      "language": "Français",
+      "original": "1939 · And Then There Were None"
+    },
+    "chapterUnit": "Chapitres",
+    "chapters": [
+      {
+        "title": "Chapitre 1",
+        "summary": "Des invitations aux motifs différents attirent plusieurs voyageurs vers la même île. Vera Claythorne croit y prendre un poste de secrétaire, tandis que le juge Wargrave pense répondre à une ancienne connaissance."
+      },
+      {
+        "title": "Chapitre 2",
+        "summary": "Les voyageurs traversent jusqu’à l’île et sont accueillis par les Rogers. Leurs hôtes sont absents. Dans sa chambre, Vera découvre une comptine qui compte à rebours."
+      },
+      {
+        "title": "Chapitre 3",
+        "summary": "Une voix enregistrée accuse les dix personnes réunies d’avoir causé des morts. En comparant leurs invitations, elles comprennent que leur hôte a dissimulé son identité derrière le nom d’Owen."
+      },
+      {
+        "title": "Chapitre 4",
+        "summary": "Chacun donne sa version des faits évoqués par l’enregistrement. Alors que le groupe envisage de repartir le lendemain, Anthony Marston s’effondre après avoir bu."
+      },
+      {
+        "title": "Chapitre 5",
+        "summary": "Le docteur Armstrong identifie un empoisonnement. Rogers remarque qu’une des dix figurines a disparu de la table, et Vera rapproche la mort de Marston du premier couplet."
+      },
+      {
+        "title": "Chapitre 6",
+        "summary": "Au matin, Mme Rogers est retrouvée morte dans son lit. Le bateau du retour ne vient pas. Une deuxième figurine manque, tandis que les invités se demandent si sa mort a été provoquée."
+      },
+      {
+        "title": "Chapitre 7",
+        "summary": "Emily Brent livre à Vera sa version du sort de Beatrice Taylor. De leur côté, Armstrong et Lombard envisagent qu’un inconnu se cache sur l’île."
+      },
+      {
+        "title": "Chapitre 8",
+        "summary": "Armstrong, Lombard et Blore fouillent l’île, y compris les grottes. Vera trouve le général Macarthur à l’écart, convaincu qu’aucun des invités ne repartira."
+      },
+      {
+        "title": "Chapitre 9",
+        "summary": "Armstrong découvre le corps du général. Puisque la fouille n’a révélé aucun intrus, Wargrave conclut que le meurtrier se trouve parmi les survivants."
+      },
+      {
+        "title": "Chapitre 10",
+        "summary": "Lombard et Vera confrontent leurs soupçons, et Blore cherche à déterminer qui aurait pu s’approcher du général. Pour empêcher une nouvelle disparition de figurine, Rogers ferme la salle à manger à clé."
+      },
+      {
+        "title": "Chapitre 11",
+        "summary": "Une figurine manque tout de même. Rogers est retrouvé mort près du bois qu’il était allé couper. La comptine devient pour les survivants une menace immédiate."
+      },
+      {
+        "title": "Chapitre 12",
+        "summary": "Emily Brent est retrouvée morte. Quand les survivants tentent de mettre les armes et les médicaments sous clé, ils découvrent que le revolver de Lombard a disparu."
+      },
+      {
+        "title": "Chapitre 13",
+        "summary": "Un morceau d’algue suspendu dans sa chambre terrifie Vera. Ses cris font accourir les autres. Quand ils redescendent, Wargrave paraît avoir été abattu."
+      },
+      {
+        "title": "Chapitre 14",
+        "summary": "Lombard retrouve son revolver. Dans la nuit, Armstrong disparaît. Blore, Vera et Lombard cherchent le médecin et constatent qu’il ne reste que trois figurines."
+      },
+      {
+        "title": "Chapitre 15",
+        "summary": "Les trois survivants tentent sans succès de signaler leur présence au continent. Blore revient seul à la maison, où il est tué. Vera et Lombard aperçoivent ensuite le corps d’Armstrong."
+      },
+      {
+        "title": "Chapitre 16",
+        "summary": "Chacun des deux derniers survivants croit l’autre coupable. Vera s’empare de l’arme de Lombard et l’abat. De retour dans sa chambre, hantée par le souvenir de Cyril et d’Hugo, elle se pend."
+      },
+      {
+        "title": "Épilogue",
+        "summary": "Les enquêteurs reconstituent la chronologie, mais les indices leur laissent une énigme : qui pouvait agir après les dernières morts ?"
+      },
+      {
+        "title": "Le manuscrit de Wargrave",
+        "summary": "Wargrave révèle qu’il a conçu les meurtres pour exécuter des personnes dont les actes avaient échappé à la justice. Il explique comment il a convaincu Armstrong de l’aider à simuler sa mort avant de se retourner contre lui."
+      }
+    ],
+    "cover": "images/couvertures/dec2026/ils-etaient-dix.jpg",
+    "review_links": [
+      "https://www.senscritique.com/livre/Dix_Petits_Negres/46848"
+    ],
+    "publishedAt": "2026-12-02",
+    "pendingPdf": true,
+    "plannedAccessLevel": 2
   }
 ]
