@@ -114,7 +114,7 @@
 .bq-faq-compact .bq-q-text {
   margin: .2rem 0;
   font-family: inherit;
-  font-size: .96rem;
+  font-size: .96rem !important;
   line-height: 1.35;
 }
 .bq-faq-compact .bq-q-meta {
