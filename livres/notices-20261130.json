@@ -3111,5 +3111,515 @@
       "https://www.theguardian.com/books/2019/sep/15/the-institute-by-stephen-king-review"
     ],
     "pdfSha256": "a31fa9d0a3c0e09d2692189883998d4a45df9d529ec722a2211684e972aa5364"
+  },
+  {
+    "id": "dec2026-carnets-noirs",
+    "title": "Carnets noirs",
+    "author": "Stephen King",
+    "genre": "fiction",
+    "sub": 2,
+    "cover": "images/couvertures/dec2026-hd/carnets-noirs.webp",
+    "presentation": "Un roman noir sur l’obsession d’un lecteur pour un personnage de fiction. Deuxième tome de la trilogie Bill Hodges, après Mr. Mercedes.",
+    "summary": "En 1978, Morris Bellamy tue l’écrivain John Rothstein et enterre une malle qui contient de l’argent et des carnets inédits. Des décennies plus tard, l’adolescent Pete Saubers trouve la malle. L’argent aide ses parents à se relever, tandis que les écrits lui font découvrir un autre destin pour Jimmy Gold, le héros de Rothstein. À sa sortie de prison, Morris croit pouvoir récupérer son trésor et se lance à la recherche de Pete. Quand Tina Saubers demande de l’aide, Bill Hodges, Holly Gibney et Jerome Robinson remontent peu à peu jusqu’au secret des carnets.",
+    "year": "2016",
+    "publisher": "Albin Michel",
+    "language": "Français",
+    "isbn": "9782226388971",
+    "edition": {
+      "publisher": "Albin Michel",
+      "year": "2016",
+      "isbn": "9782226388971",
+      "language": "Français",
+      "originalTitle": "Finders Keepers",
+      "translator": "Océane Bies et Nadine Gassie",
+      "series": "Trilogie Bill Hodges · tome 2"
+    },
+    "pdfPages": 500,
+    "chapterUnit": "Chapitres",
+    "chapters": [
+      {
+        "title": "Partie 1 · 1978 (1)",
+        "page": 7,
+        "summary": "Trois hommes masqués surprennent l’écrivain John Rothstein chez lui. Morris Bellamy s’intéresse surtout à ses carnets inédits et lui reproche le destin qu’il a donné à Jimmy Gold. La confrontation s’achève par le meurtre de Rothstein."
+      },
+      {
+        "title": "Partie 1 · 2009",
+        "page": 20,
+        "summary": "En 2009, Tom Saubers part chercher du travail lors d’un salon de l’emploi. Pete et Tina voient déjà leurs parents s’inquiéter de l’argent. L’attaque de la Mercedes bouleverse durablement cette famille."
+      },
+      {
+        "title": "Partie 1 · 1978 (2)",
+        "page": 33,
+        "summary": "Le butin comprend les carnets et l’argent du coffre. Après le cambriolage, Morris s’en prend à ses deux complices pour garder le tout et éviter qu’ils parlent. Il attend ensuite que le meurtre de l’écrivain passe aux informations."
+      },
+      {
+        "title": "Partie 1 · 2010 (1)",
+        "page": 47,
+        "summary": "Pete, rentré tôt du lycée, cherche à s’éloigner d’une nouvelle dispute à la maison. Près du ruisseau, il met au jour une malle enterrée et s’applique à dissimuler les traces de sa découverte."
+      },
+      {
+        "title": "Partie 1 · 1978 (3)",
+        "page": 68,
+        "summary": "Morris doit faire disparaître les traces du cambriolage. Il consulte Andy Halliday, dont il connaît l’intérêt pour les livres rares. Leur échange le pousse à mettre les manuscrits à l’abri avant de fréquenter un bar."
+      },
+      {
+        "title": "Partie 1 · 2010 (2)",
+        "page": 86,
+        "summary": "Les enveloppes anonymes apportent un répit aux Saubers. Pete remarque que l’argent change le ton des conversations à la maison et commence à s’interroger sur le nom de Rothstein."
+      },
+      {
+        "title": "Partie 1 · 1978 (4)",
+        "page": 96,
+        "summary": "Morris reprend ses esprits après une nuit qui lui échappe. Son arrestation pour des faits commis après le cambriolage le sépare de sa cachette. Dans les allusions des policiers, il croit d’abord reconnaître une menace pour ses carnets."
+      },
+      {
+        "title": "Partie 1 · 2013-2014",
+        "page": 109,
+        "summary": "Pete se passionne pour les romans de Jimmy Gold et envisage des études de lettres. Quand l’argent de la malle s’épuise et que Tina rêve d’une meilleure école, il s’adresse à un libraire spécialisé pour évaluer ce qu’il pourrait vendre."
+      },
+      {
+        "title": "Partie 1 · 1979-2014",
+        "page": 145,
+        "summary": "La prison impose à Morris des années de violence et d’attente. Il conserve son obsession pour Rothstein jusqu’à sa libération conditionnelle. Retrouver la malle devient le but de sa vie dehors."
+      },
+      {
+        "title": "Partie 2 · Chapitre 1",
+        "page": 178,
+        "summary": "Bill Hodges, qui doit ménager son cœur, retrouve Holly dans les bureaux de leur agence. Le quotidien de leur travail rappelle les liens noués lors de l’affaire Hartsfield, notamment avec la famille Robinson."
+      },
+      {
+        "title": "Partie 2 · Chapitre 2",
+        "page": 181,
+        "summary": "Après des décennies derrière les barreaux, Morris découvre un monde transformé. Il pense toujours au trésor enterré et supporte mal les contraintes de sa liberté conditionnelle."
+      },
+      {
+        "title": "Partie 2 · Chapitre 3",
+        "page": 183,
+        "summary": "Ellis McFarland accompagne Morris et lui impose un cadre pour sa réinsertion. Morris vérifie que la malle est encore enfouie et résiste à l’envie de la sortir immédiatement."
+      },
+      {
+        "title": "Partie 2 · Chapitre 4",
+        "page": 190,
+        "summary": "Morris retrouve Andy Halliday, désormais installé dans le commerce de livres rares. L’ancien ami lui paraît méconnaissable et la visite fait remonter leur désaccord autour de Rothstein."
+      },
+      {
+        "title": "Partie 2 · Chapitre 5",
+        "page": 194,
+        "summary": "Holly aide Hodges à repérer Oliver Madden. Hodges recueille des informations sur ses habitudes avant d’intervenir."
+      },
+      {
+        "title": "Partie 2 · Chapitre 6",
+        "page": 197,
+        "summary": "Hodges confronte Madden à propos d’un chèque sans provision. Il le retient brièvement et obtient des éléments utiles avant de le laisser repartir."
+      },
+      {
+        "title": "Partie 2 · Chapitre 7",
+        "page": 208,
+        "summary": "Hodges transmet à son ancien collègue Pete Huntley les informations sur Madden. Leur échange souligne la manière dont le détective travaille avec la police depuis sa retraite."
+      },
+      {
+        "title": "Partie 2 · Chapitre 8",
+        "page": 210,
+        "summary": "Drew Halliday pense à ses obsessions et à une affaire qui pourrait lui rapporter gros. Son agenda lui rappelle le rendez-vous lié aux carnets."
+      },
+      {
+        "title": "Partie 2 · Chapitre 9",
+        "page": 212,
+        "summary": "Le récit revient à la première rencontre de Pete avec Halliday. Les détails que le lycéen connaît convainquent le libraire qu’il dispose de véritables écrits de Rothstein. Halliday se renseigne ensuite sur lui."
+      },
+      {
+        "title": "Partie 2 · Chapitre 10",
+        "page": 225,
+        "summary": "Halliday passe en revue les difficultés de son commerce. Pendant sa pause déjeuner, Pete lui laisse un message qui le ramène à la négociation."
+      },
+      {
+        "title": "Partie 2 · Chapitre 11",
+        "page": 228,
+        "summary": "Halliday tente de prendre l’ascendant en brandissant les traces laissées par l’argent et la possibilité d’une enquête. Il avertit Pete qu’il appellera la police si le garçon refuse son marché."
+      },
+      {
+        "title": "Partie 2 · Chapitre 12",
+        "page": 236,
+        "summary": "Pete explique par téléphone qu’une sortie scolaire l’empêche de venir au rendez-vous prévu. Halliday accepte le contretemps et compte exploiter l’attachement du garçon aux manuscrits."
+      },
+      {
+        "title": "Partie 2 · Chapitre 13",
+        "page": 238,
+        "summary": "Huntley informe Hodges de l’arrestation de Madden. Barbara le contacte à son tour au sujet d’un problème qui lui paraît assez urgent pour justifier une course en taxi."
+      },
+      {
+        "title": "Partie 2 · Chapitre 14",
+        "page": 239,
+        "summary": "Pete prétexte une migraine pour quitter le lycée. Son enseignante lui propose de l’aide, mais il préfère partir seul pour s’occuper des carnets."
+      },
+      {
+        "title": "Partie 2 · Chapitre 15",
+        "page": 240,
+        "summary": "En s’éloignant du lycée, Pete appelle Halliday et mesure le piège où il s’est engagé. Il veut faire disparaître les manuscrits de la maison avant qu’une éventuelle perquisition puisse les révéler."
+      },
+      {
+        "title": "Partie 2 · Chapitre 16",
+        "page": 241,
+        "summary": "À la maison, Pete trouve des cartons et un marqueur pour déplacer le contenu de la malle. Il revoit les décisions qui lui ont permis d’aider ses parents, puis l’ont rendu vulnérable au chantage."
+      },
+      {
+        "title": "Partie 2 · Chapitre 17",
+        "page": 245,
+        "summary": "Pete emprunte le chariot de Tina pour transporter les cartons. Il profite du calme de la rue et prépare son départ sans attirer l’attention."
+      },
+      {
+        "title": "Partie 2 · Chapitre 18",
+        "page": 249,
+        "summary": "Holly rappelle Hodges alors qu’il se prépare à recevoir Barbara. Ils ne connaissent encore que peu de choses sur les jeunes qu’elle vient leur présenter."
+      },
+      {
+        "title": "Partie 2 · Chapitre 19",
+        "page": 251,
+        "summary": "Barbara arrive avec Tina, visiblement anxieuse pour son frère. Hodges aménage la conversation pour que Tina se sente capable de raconter ce qu’elle sait."
+      },
+      {
+        "title": "Partie 2 · Chapitre 20",
+        "page": 255,
+        "summary": "Tina décrit l’argent anonyme et le carnet coûteux qu’elle a vu avec Pete. Hodges et Holly l’écoutent et lui promettent de garder la conversation discrète."
+      },
+      {
+        "title": "Partie 2 · Chapitre 21",
+        "page": 261,
+        "summary": "Hodges et Holly examinent les indices après le départ des filles. L’origine inexpliquée de l’argent et la possibilité d’un objet volé leur fournissent des pistes, sans leur donner encore le nom de Rothstein."
+      },
+      {
+        "title": "Partie 2 · Chapitre 22",
+        "page": 267,
+        "summary": "Morris va voir Charlie Roberson dans son garage et lui demande un service pour sa sortie nocturne. Charlie se méfie du risque que lui ferait prendre un homme encore en liberté conditionnelle."
+      },
+      {
+        "title": "Partie 2 · Chapitre 23",
+        "page": 274,
+        "summary": "Au centre culturel, Morris manque d’effacer des informations sur une œuvre et ses mécènes. Son impatience grandit à mesure qu’approche l’heure prévue pour retourner à la cachette."
+      },
+      {
+        "title": "Partie 2 · Chapitre 24",
+        "page": 277,
+        "summary": "McFarland surprend Morris près d’un tableau et lui parle de son travail. Morris essaie de préserver la confiance de son superviseur alors que toute son attention est ailleurs."
+      },
+      {
+        "title": "Partie 2 · Chapitre 25",
+        "page": 281,
+        "summary": "Morris achète ce dont il a besoin pour déterrer la malle et attend la nuit. En préparant sa sortie, il se rappelle les dernières paroles de Rothstein."
+      },
+      {
+        "title": "Partie 2 · Chapitre 26",
+        "page": 284,
+        "summary": "Morris attend dans sa camionnette et cherche où cacher les carnets une fois récupérés. Il écarte sa chambre, que McFarland est autorisé à inspecter."
+      },
+      {
+        "title": "Partie 2 · Chapitre 27",
+        "page": 287,
+        "summary": "Au bord du ruisseau, Morris déterre enfin la malle. Sa légèreté lui annonce la déception : quelqu’un a emporté l’argent et les manuscrits."
+      },
+      {
+        "title": "Partie 2 · Chapitre 28",
+        "page": 291,
+        "summary": "Morris tente de comprendre qui a pu trouver sa cachette. Son raisonnement le ramène à l’ancienne maison et aux personnes qui connaissent le quartier."
+      },
+      {
+        "title": "Partie 3 · Chapitre 1",
+        "page": 296,
+        "summary": "Après un film, Hodges et Holly reviennent sur les pistes de l’affaire. Hodges est distrait par une idée qui l’éloigne momentanément de la conversation."
+      },
+      {
+        "title": "Partie 3 · Chapitre 2",
+        "page": 297,
+        "summary": "Barbara et Tina terminent de manger lorsque Jerome les rejoint. Il leur raconte la fin de sa relation avec Priscilla et fait la connaissance de Tina."
+      },
+      {
+        "title": "Partie 3 · Chapitre 3",
+        "page": 299,
+        "summary": "À la rencontre des délégués lycéens, Pete écoute à peine les discours. Il réfléchit au prix que pourrait obtenir Halliday et décide de demander sa part, surtout pour protéger sa famille."
+      },
+      {
+        "title": "Partie 3 · Chapitre 4",
+        "page": 301,
+        "summary": "Morris se ressaisit et se prépare à confronter son ancien ami. Il envisage de se servir d’une arme pour l’intimider, même s’il se répète qu’il voudrait éviter de lui faire du mal."
+      },
+      {
+        "title": "Partie 3 · Chapitre 5",
+        "page": 303,
+        "summary": "Morris se présente chez Halliday et le questionne sur les carnets et le garçon entré en contact avec lui. La confrontation, alimentée par des années de rancune, tourne au meurtre."
+      },
+      {
+        "title": "Partie 3 · Chapitre 6",
+        "page": 316,
+        "summary": "Morris fouille l’ordinateur du libraire pour retrouver la trace de Pete. Quand les informations se précisent, il considère le garçon comme celui qui lui a pris sa propriété."
+      },
+      {
+        "title": "Partie 3 · Chapitre 7",
+        "page": 320,
+        "summary": "Hodges s’habille et repart malgré ses doutes. Il reconnaît que sa décision échappe à la logique qu’il prétend suivre."
+      },
+      {
+        "title": "Partie 3 · Chapitre 8",
+        "page": 321,
+        "summary": "Hodges rend visite à Brady Hartsfield dans une clinique. Il s’interroge sur l’état du meurtrier depuis la disparition de sa surveillance. Une fois seul, Brady esquisse un sourire."
+      },
+      {
+        "title": "Partie 3 · Chapitre 9",
+        "page": 330,
+        "summary": "Ellen, l’enseignante de Pete, le réconforte pendant la sortie des délégués. Elle remarque son amaigrissement et sa détresse et lui propose de rentrer avec le groupe."
+      },
+      {
+        "title": "Partie 3 · Chapitre 10",
+        "page": 332,
+        "summary": "Hodges retrouve Jerome et lui explique pourquoi il souhaite approcher Pete à la sortie du lycée. Jerome accepte de l’aider et ils conviennent de se revoir le lendemain."
+      },
+      {
+        "title": "Partie 3 · Chapitre 11",
+        "page": 339,
+        "summary": "Holly s’entretient avec Tina, qui lui donne des nouvelles de Pete et lui parle de son entourage. Holly envisage de demander à Hodges de suivre une nouvelle piste."
+      },
+      {
+        "title": "Partie 3 · Chapitre 12",
+        "page": 346,
+        "summary": "Morris utilise les annonces immobilières pour se renseigner sur le quartier. De retour dans sa chambre, il craint un contrôle de McFarland et décide de déplacer ce qu’il ne peut pas garder chez lui."
+      },
+      {
+        "title": "Partie 3 · Chapitre 13",
+        "page": 348,
+        "summary": "Holly transmet les renseignements de Tina. Hodges intervient aussi dans un conflit où un homme risque de subir de nouvelles violences, tandis que Holly reste attirée par la piste liée à Pete."
+      },
+      {
+        "title": "Partie 3 · Chapitre 14",
+        "page": 352,
+        "summary": "De bon matin, Morris se rend à l’ancienne librairie par les transports en commun. Il vérifie que la boutique est toujours fermée."
+      },
+      {
+        "title": "Partie 3 · Chapitre 15",
+        "page": 354,
+        "summary": "Au collège, Tina lutte contre la nausée. Elle demande à quitter la salle et son malaise finit par alerter les adultes."
+      },
+      {
+        "title": "Partie 3 · Chapitre 16",
+        "page": 355,
+        "summary": "Morris se procure des outils et force une ouverture dans le bâtiment qu’il a repéré. Il temporise ensuite pour voir si son intrusion a déclenché une alarme."
+      },
+      {
+        "title": "Partie 3 · Chapitre 17",
+        "page": 357,
+        "summary": "Linda apprend que Tina a été malade au collège et part la chercher. Le trajet lui donne le temps de repenser à l’argent anonyme et au silence que Tom et elle ont entretenu."
+      },
+      {
+        "title": "Partie 3 · Chapitre 18",
+        "page": 359,
+        "summary": "Hodges témoigne au tribunal dans une autre affaire, puis reprend l’enquête avec Holly. Jerome revient au bureau, ce qui permet à l’équipe de se regrouper."
+      },
+      {
+        "title": "Partie 3 · Chapitre 19",
+        "page": 362,
+        "summary": "Morris rejoint l’ancien centre aéré, à l’abandon. Il pénètre dans le sous-sol, constate ses difficultés à en ressortir et s’appuie sur les cartons qu’il y trouve."
+      },
+      {
+        "title": "Partie 3 · Chapitre 20",
+        "page": 363,
+        "summary": "Hodges, Holly et Jerome se répartissent autour du lycée pour repérer Pete. Pendant ce temps, le garçon reçoit de sa mère un message lui demandant de rentrer directement."
+      },
+      {
+        "title": "Partie 3 · Chapitre 21",
+        "page": 366,
+        "summary": "Hodges aborde Pete à la sortie du lycée et l’interroge sur l’argent reçu par les Saubers. Pete maintient la version des enveloppes anonymes et reçoit un appel qui met fin à l’échange."
+      },
+      {
+        "title": "Partie 3 · Chapitre 22",
+        "page": 374,
+        "summary": "Pete cherche à quitter Hodges sans révéler le rendez-vous qu’il compte honorer. Il a décidé de soustraire les carnets à Halliday."
+      },
+      {
+        "title": "Partie 3 · Chapitre 23",
+        "page": 377,
+        "summary": "Morris se fait passer pour un employé de la librairie et s’impatiente face à un client venu écrire un chèque. Après son départ, il commence à se demander si Pete se présentera réellement."
+      },
+      {
+        "title": "Partie 3 · Chapitre 24",
+        "page": 381,
+        "summary": "L’équipe n’a pas réussi à retenir Pete. Holly propose d’interroger Howard Ricker, surnommé Ricky le Hippie, avant d’aller chez les Saubers."
+      },
+      {
+        "title": "Partie 3 · Chapitre 25",
+        "page": 384,
+        "summary": "Pete arrive au rendez-vous et demande Halliday. Morris le dirige vers l’arrière-boutique, puis retourne la pancarte de l’entrée pour que personne ne les dérange."
+      },
+      {
+        "title": "Partie 3 · Chapitre 26",
+        "page": 385,
+        "summary": "Hodges, Holly et Jerome demandent à parler à Ricker. Ils attendent qu’on le leur amène en espérant qu’il saura expliquer le comportement de Pete."
+      },
+      {
+        "title": "Partie 3 · Chapitre 27",
+        "page": 386,
+        "summary": "Dans l’arrière-boutique, Pete découvre ce qui est arrivé à Halliday. Face à un homme armé, il comprend qu’il lui faut improviser pour rester en vie."
+      },
+      {
+        "title": "Partie 3 · Chapitre 28",
+        "page": 389,
+        "summary": "Hodges et ses partenaires interrogent Ricker. Celui-ci les met sur la piste de John Rothstein et de son lien avec l’intérêt de Pete pour les livres rares."
+      },
+      {
+        "title": "Partie 3 · Chapitre 29",
+        "page": 395,
+        "summary": "Morris reproche à Halliday d’avoir trahi Rothstein et veut savoir où sont les carnets. Pete parvient à le frapper avec une carafe et cherche à s’échapper de la boutique."
+      },
+      {
+        "title": "Partie 3 · Chapitre 30",
+        "page": 399,
+        "summary": "Les informations de Ricker permettent à Holly de relier Halliday, les écrits de Rothstein et l’argent reçu par les Saubers. L’équipe se dirige vers la librairie."
+      },
+      {
+        "title": "Partie 3 · Chapitre 31",
+        "page": 402,
+        "summary": "Morris, blessé et sonné, retrouve le numéro de Pete. Il tente de reprendre la main en l’appelant."
+      },
+      {
+        "title": "Partie 3 · Chapitre 32",
+        "page": 403,
+        "summary": "Pete refuse de se laisser entraîner dans le même genre de chantage qu’avec Halliday. Il cherche comment joindre Hodges ou la police."
+      },
+      {
+        "title": "Partie 3 · Chapitre 33",
+        "page": 408,
+        "summary": "Morris essaie de quitter la librairie par l’arrière. Hodges et ses partenaires arrivent à l’entrée principale presque au même moment."
+      },
+      {
+        "title": "Partie 3 · Chapitre 34",
+        "page": 410,
+        "summary": "Tina s’inquiète de ce que son frère pensera de sa démarche. Toujours malade, elle retrouve son téléphone au moment où il sonne."
+      },
+      {
+        "title": "Partie 3 · Chapitre 35",
+        "page": 412,
+        "summary": "Pete hésite à alerter ses parents, craignant de perdre du temps à s’expliquer. Il cherche plutôt le nom et le numéro professionnel de Hodges."
+      },
+      {
+        "title": "Partie 3 · Chapitre 36",
+        "page": 412,
+        "summary": "L’équipe découvre la scène de crime dans la librairie. Les indices suggèrent que Pete a survécu et peut apporter une information décisive. Le téléphone de Hodges sonne."
+      },
+      {
+        "title": "Partie 3 · Chapitre 37",
+        "page": 420,
+        "summary": "Après avoir parlé à Hodges, Pete réalise qu’il a oublié de dire que l’agresseur avait vécu dans leur maison. Il appelle sa mère, qui lui demande si c’était lui qui envoyait l’argent."
+      },
+      {
+        "title": "Partie 3 · Chapitre 38",
+        "page": 423,
+        "summary": "Morris arrive devant sa maison d’enfance, désormais habitée par les Saubers. La présence d’une voiture dans l’allée lui indique qu’il risque d’y trouver quelqu’un."
+      },
+      {
+        "title": "Partie 3 · Chapitre 39",
+        "page": 423,
+        "summary": "Hodges coordonne les déplacements avec Holly et Jerome. Le délai avant leur prochaine intervention lui paraît dangereux."
+      },
+      {
+        "title": "Partie 3 · Chapitre 40",
+        "page": 426,
+        "summary": "Linda, inquiète après l’appel de Pete, rencontre Morris chez elle. Il lui réclame ce qu’il estime lui appartenir et lui tire dans la tête."
+      },
+      {
+        "title": "Partie 3 · Chapitre 41",
+        "page": 427,
+        "summary": "Tina entre chez elle et est saisie par Morris. Sous la menace, elle lui indique où se trouve son téléphone."
+      },
+      {
+        "title": "Partie 3 · Chapitre 42",
+        "page": 429,
+        "summary": "Pete croit d’abord avoir Tina au téléphone, mais c’est Morris qui lui répond. Il lui ordonne d’apporter les carnets et prétend que Linda n’est que neutralisée."
+      },
+      {
+        "title": "Partie 3 · Chapitre 43",
+        "page": 431,
+        "summary": "Morris attache Tina et l’emmène avec lui. Ses menaces lui font comprendre qu’elle sert de garantie pour obtenir les carnets."
+      },
+      {
+        "title": "Partie 3 · Chapitre 44",
+        "page": 432,
+        "summary": "Linda reprend conscience et découvre sa blessure. Lorsqu’elle comprend que Tina est emmenée, elle essaie de protester malgré son état."
+      },
+      {
+        "title": "Partie 3 · Chapitre 45",
+        "page": 434,
+        "summary": "Les recherches de Holly dans les archives identifient la maison comme celle de la famille Bellamy. Pete annonce que Morris détient Tina et qu’il doit lui remettre les manuscrits pour la sauver."
+      },
+      {
+        "title": "Partie 3 · Chapitre 46",
+        "page": 437,
+        "summary": "Morris force Tina à avancer. Elle tente d’attirer l’attention et essaie de ralentir son ravisseur en affirmant s’être blessée à la cheville."
+      },
+      {
+        "title": "Partie 3 · Chapitre 47",
+        "page": 439,
+        "summary": "Pete découvre Linda blessée dans le bureau, appelle les secours et repart chercher Tina. Il emporte de quoi agir si Morris refuse de la libérer."
+      },
+      {
+        "title": "Partie 3 · Chapitre 48",
+        "page": 442,
+        "summary": "En retournant vers la cachette près du ruisseau, Pete comprend que la remise des carnets ne suffira probablement pas. Il envisage que Morris veuille aussi le punir."
+      },
+      {
+        "title": "Partie 3 · Chapitre 49",
+        "page": 443,
+        "summary": "Hodges et ses partenaires trouvent Linda et recueillent ses indications sur le départ de Morris. La priorité devient de suivre la piste de Tina au plus vite."
+      },
+      {
+        "title": "Partie 3 · Chapitre 50",
+        "page": 445,
+        "summary": "Pete arrive à l’ancien centre et repère une ouverture au sous-sol. En entendant Tina parler à Morris, il apprend qu’elle est encore en vie."
+      },
+      {
+        "title": "Partie 3 · Chapitre 51",
+        "page": 448,
+        "summary": "Pete profite de leur connaissance commune du centre pour faire croire à Morris que les carnets sont à l’étage. Morris s’y dirige en laissant Tina attachée."
+      },
+      {
+        "title": "Partie 3 · Chapitre 52",
+        "page": 450,
+        "summary": "Pete rejoint Tina et réunit les carnets en une pile. Il se prépare à les brûler pour priver Morris de ce qui compte le plus pour lui."
+      },
+      {
+        "title": "Partie 3 · Chapitre 53",
+        "page": 453,
+        "summary": "Hodges, Holly et Jerome entendent Morris crier à l’intérieur du bâtiment. Hodges répartit les rôles et se dirige vers l’entrée pour intervenir."
+      },
+      {
+        "title": "Partie 3 · Chapitre 54",
+        "page": 455,
+        "summary": "Pete menace de laisser tomber son briquet sur les manuscrits imbibés d’essence si Morris tire. L’intervention de Hodges interrompt l’affrontement et Pete donne la priorité à la survie de Tina."
+      },
+      {
+        "title": "Partie 3 · Chapitre 55",
+        "page": 463,
+        "summary": "Après le dénouement, Pete et Hodges reviennent sur ce que le garçon a fait pour sa famille. L’épisode se termine sur une ouverture en lien avec son amour des livres."
+      },
+      {
+        "title": "Épilogue · Pique-nique",
+        "page": 468,
+        "summary": "Lors d’un pique-nique, Holly et Jerome échangent un cadeau qui rappelle l’affaire. Leur conversation donne place à l’affection qu’ils éprouvent l’un pour l’autre."
+      },
+      {
+        "title": "Épilogue · Malle",
+        "page": 475,
+        "summary": "Hodges retrouve Pete avec la malle. Ils parlent des conséquences de l’affaire au sein de la famille et de ce qu’il reste à tirer de cette expérience."
+      },
+      {
+        "title": "Épilogue · Clac",
+        "page": 482,
+        "summary": "Hodges retourne à la clinique et parle à Brady, qui paraît ne pas réagir. Une fois seul, Brady fixe une photographie de lui et de sa mère. Le cadre bascule, laissant planer un doute sur ce dont il est capable."
+      }
+    ],
+    "review_links": [
+      "https://www.critiqueslibres.com/livre/47952-carnets-noirs-king-stephen",
+      "https://www.senscritique.com/livre/carnets_noirs/11520651"
+    ],
+    "publishedAt": "2026-12-02T20:09:13Z",
+    "pendingPdf": true,
+    "plannedAccessLevel": 1,
+    "pdfSha256": "f2142abf416b9ac2b651efc3bd9abfa151b7c079efb848e0a80ad14a3da1e7ec"
   }
 ]
