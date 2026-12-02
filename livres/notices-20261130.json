@@ -3836,7 +3836,7 @@
     "author": "Stephen King",
     "genre": "fiction",
     "sub": 2,
-    "summary": "Après plusieurs années dans le coma, Johnny Smith revient à une vie qui a continué sans lui. Le contact avec certaines personnes lui révèle des événements passés ou futurs. Quand une vision concerne l’ascension politique de Greg Stillson, Johnny doit décider jusqu’où il peut agir sur un avenir que lui seul entrevoit.",
+    "summary": "Johnny Smith se réveille dans un monde qui a poursuivi sa route sans lui. Ses visions l’aident à comprendre une série de meurtres à Castle Rock et à avertir un élève d’un incendie. Lorsqu’une poignée de main avec Greg Stillson lui révèle un avenir catastrophique, il doit décider ce qu’il est prêt à faire pour empêcher une tragédie que lui seul croit possible.",
     "edition": {
       "publisher": "Jean-Claude Lattès",
       "year": "1983",
@@ -3846,23 +3846,123 @@
     },
     "cover": "images/couvertures/dec2026-hd/king-dead-zone.webp",
     "pdfPages": 466,
-    "chapterUnit": "Prologue et livres",
+    "chapterUnit": "Chapitres et prologue",
     "chapters": [
       {
         "title": "Prologue",
-        "summary": "Un accident de patinage ouvre une brève fenêtre sur les facultés de Johnny enfant. En parallèle, la brutalité de Greg Stillson apparaît bien avant que ce dernier ne se lance dans la politique."
+        "summary": "Johnny Smith se blesse en patinant et émet un avertissement étrange. Le récit présente en parallèle Greg Stillson, alors vendeur itinérant, dont la cruauté contraste avec le discours qu’il tient à ses clients."
       },
       {
-        "title": "Livre I",
-        "summary": "Johnny se réveille du coma et découvre que ses proches ont pris de nouvelles directions. Ses visions deviennent publiques et il accepte d’aider la police de Castle Rock, ce qui l’oblige à mesurer le prix personnel de son don."
+        "title": "Chapitre 1",
+        "summary": "Johnny et Sarah, deux enseignants du Maine, passent la soirée à la fête foraine. Johnny devine avec une précision troublante où s’arrêtera une roue de jeu."
       },
       {
-        "title": "Livre II",
-        "summary": "Johnny tente de retrouver un quotidien plus stable en accompagnant un jeune élève. Il prend ensuite la mesure de la menace représentée par Stillson. Entre la perspective d’une catastrophe future et l’absence de preuves présentes, il s’isole et prépare une intervention."
+        "title": "Chapitre 2",
+        "summary": "Sarah, souffrante, rentre chez elle. Johnny repart seul et se retrouve pris dans un accident de voiture qui le laisse inconscient."
       },
       {
-        "title": "Livre III",
-        "summary": "Des témoignages et des lettres éclairent les conséquences de la confrontation avec Stillson. La place de Sarah dans la vie de Johnny donne à la fin une dimension plus intime que l’interprétation publique de son geste."
+        "title": "Chapitre 3",
+        "summary": "Herb, Vera et Sarah apprennent que Johnny est dans le coma. Vera s’accroche à sa foi, tandis que Sarah doit envisager une vie suspendue à un réveil incertain."
+      },
+      {
+        "title": "Chapitre 4",
+        "summary": "À Castle Rock, un agresseur se prépare à attaquer Alma Frechette. Son crime inaugure une affaire que la police n’arrive pas à comprendre."
+      },
+      {
+        "title": "Chapitre 5",
+        "summary": "Le coma se prolonge et les soins épuisent les économies des Smith. Sarah reconstruit sa vie, tandis que Stillson s’installe dans les affaires et que le meurtrier de Castle Rock fait d’autres victimes."
+      },
+      {
+        "title": "Chapitre 6",
+        "summary": "Johnny reprend conscience des années après l’accident. Le temps écoulé se lit dans le visage de ses parents et dans les nouvelles qu’il reçoit de Sarah."
+      },
+      {
+        "title": "Chapitre 7",
+        "summary": "Les médecins constatent des lacunes dans la mémoire visuelle de Johnny. En prenant la main de Weizak, il apprend aussi une information inattendue sur la mère du médecin."
+      },
+      {
+        "title": "Chapitre 8",
+        "summary": "Johnny découvre les événements politiques survenus pendant son coma. Weizak mesure les effets possibles d’une révélation publique des visions de son patient."
+      },
+      {
+        "title": "Chapitre 9",
+        "summary": "Johnny poursuit ses opérations et sa rééducation. Sarah lui rend visite et lui parle de la famille qu’elle a fondée pendant son absence."
+      },
+      {
+        "title": "Chapitre 10",
+        "summary": "Johnny se dispute avec Vera au sujet de sa foi et de son traitement. Son ancien directeur évoque un retour à l’enseignement, tandis qu’un nouvel épisode attire l’attention sur son don."
+      },
+      {
+        "title": "Chapitre 11",
+        "summary": "Les journalistes viennent voir Johnny. Une vision concernant Dussault transforme la rencontre en esclandre et, le soir même, Herb lui annonce un accident de santé de Vera."
+      },
+      {
+        "title": "Chapitre 12",
+        "summary": "Johnny se rend auprès de sa mère après son attaque. Vera interprète encore son pouvoir comme un signe et lui demande de l’utiliser pour accomplir son devoir."
+      },
+      {
+        "title": "Chapitre 13",
+        "summary": "Devenu maire de Ridgeway, Stillson intimide le fils d’un conseiller municipal tout en préservant son crédit auprès du père. Dans une autre scène, Sarah tente de se détacher de ses souvenirs."
+      },
+      {
+        "title": "Chapitre 14",
+        "summary": "Installé chez Herb, Johnny reçoit des lettres qui oscillent entre vénération et accusation. Il repousse l’offre du journaliste Richard Dees, tandis que Stillson poursuit son ascension."
+      },
+      {
+        "title": "Chapitre 15",
+        "summary": "Johnny et Sarah passent une dernière journée ensemble avec le petit Denny. Ils reconnaissent ce qui les lie et conviennent de prendre leurs distances."
+      },
+      {
+        "title": "Chapitre 16",
+        "summary": "Le shérif Bannerman demande l’aide de Johnny pour résoudre les meurtres de Castle Rock. Les visions de Johnny orientent l’enquête vers Frank Dodd, un homme que la police connaissait bien."
+      },
+      {
+        "title": "Chapitre 17",
+        "summary": "Johnny devient le professeur particulier de Chuck Chatsworth, qui doit progresser en lecture pour rester dans ses équipes sportives. Le garçon lui redonne le goût d’enseigner."
+      },
+      {
+        "title": "Chapitre 18",
+        "summary": "Sonny Elliman use de la menace pour faire taire des personnes au courant des affaires de Stillson et préserver la campagne de son patron."
+      },
+      {
+        "title": "Chapitre 19",
+        "summary": "Johnny observe la campagne présidentielle et se rappelle sa rencontre avec Jimmy Carter. À la télévision, la candidature de Stillson au Congrès lui donne une raison de s’intéresser à lui."
+      },
+      {
+        "title": "Chapitre 20",
+        "summary": "Johnny se rend à un meeting de Stillson et lui serre la main. La vision qui le frappe lui montre un avenir où ce politicien parvient à déclencher une catastrophe."
+      },
+      {
+        "title": "Chapitre 21",
+        "summary": "La police et le FBI questionnent Johnny après le meeting. De retour chez les Chatsworth, il entend Ngo raconter comment des villageois ont piégé un tigre qui les menaçait."
+      },
+      {
+        "title": "Chapitre 22",
+        "summary": "Au mariage de son père, Johnny interroge un ancien combattant sur la possibilité de prévenir un désastre historique. Toujours préoccupé par Stillson, il pose ensuite la même question à Chuck."
+      },
+      {
+        "title": "Chapitre 23",
+        "summary": "Une vision fait pressentir à Johnny un incendie après la remise des diplômes. Chuck et certains camarades changent leurs projets grâce à son avertissement."
+      },
+      {
+        "title": "Chapitre 24",
+        "summary": "Des lettres entre Johnny, Roger et Chuck donnent les suites de l’incendie. Roger veut régler les frais médicaux de Johnny et Chuck lui transmet des nouvelles de Stillson."
+      },
+      {
+        "title": "Chapitre 25",
+        "summary": "Johnny rassemble des informations sur Stillson pendant que sa propre santé décline. L’ascension du politicien réduit le temps dont il dispose pour prendre une décision."
+      },
+      {
+        "title": "Chapitre 26",
+        "summary": "Johnny quitte son quotidien et se prépare à intervenir contre Stillson. Il écrit à ses proches pour leur laisser une explication."
+      },
+      {
+        "title": "Chapitre 27",
+        "summary": "Johnny met son plan à exécution lors d’une réunion publique. La réaction de Stillson, photographié alors qu’il se protège derrière un enfant, modifie le cours de sa carrière."
+      },
+      {
+        "title": "Chapitre 28",
+        "summary": "Les lettres, commissions et témoignages reviennent sur les motivations de Johnny. Une photographie explique la chute politique de Stillson, et Sarah rend une dernière visite à Johnny après sa mort."
       }
     ],
     "review_links": [
@@ -3872,7 +3972,14 @@
     "publishedAt": "2026-12-02T20:05:00Z",
     "pendingPdf": true,
     "plannedAccessLevel": 1,
-    "pdfSha256": "4a94cb8d201f29abd8bc26a8f9ecc9aabac319a082004af4d69ff2c52f87d3bd"
+    "pdfSha256": "4a94cb8d201f29abd8bc26a8f9ecc9aabac319a082004af4d69ff2c52f87d3bd",
+    "presentation": "Après plusieurs années dans le coma, Johnny Smith voit parfois l’avenir de ceux qu’il touche. Ce don l’entraîne dans une enquête criminelle puis le place face à un homme politique dont l’ascension pourrait avoir des conséquences désastreuses.",
+    "shelves": [
+      {
+        "genre": "fiction",
+        "sub": "1"
+      }
+    ]
   },
   {
     "id": "dec2026-king-holly",
@@ -3880,7 +3987,7 @@
     "author": "Stephen King",
     "genre": "fiction",
     "sub": 2,
-    "summary": "En 2021, Holly Gibney accepte d’enquêter sur la disparition de Bonnie Dahl. En recoupant des absences étalées sur plusieurs années, la détective remonte jusqu’à des suspects que leur âge et leur respectabilité rendent peu visibles. Le roman alterne l’enquête et les faits qui l’ont précédée.",
+    "summary": "Alors qu’elle vient de perdre sa mère, Holly reprend le travail à la demande de Penny Dahl. Les chapitres alternent le déroulement de son enquête et des scènes antérieures qui dévoilent les crimes des Harris. Jerome et Barbara Robinson l’aident à rapprocher des disparitions que la police avait traitées séparément. La progression de l’enquête s’entrecroise avec la relation de Barbara à la poétesse Olivia Kingsbury et avec les divisions provoquées par la pandémie.",
     "edition": {
       "publisher": "Albin Michel",
       "year": "2024",
@@ -3890,23 +3997,179 @@
     },
     "cover": "images/couvertures/dec2026-hd/king-holly.webp",
     "pdfPages": 619,
-    "chapterUnit": "Repères dans les chapitres datés",
+    "chapterUnit": "Chapitres datés",
     "chapters": [
       {
-        "title": "2012–2021 · Les disparitions",
-        "summary": "Les retours en arrière présentent plusieurs victimes et montrent la répétition des enlèvements. Emily et Rodney Harris s’appuient sur leur image de couple âgé et respectable pour approcher des personnes isolées."
+        "title": "17 octobre 2012",
+        "summary": "Jorge Castro s’arrête pour aider Emily et Rodney Harris. Le couple le drogue et l’enferme dans son sous-sol, où Emily lui impose un étrange régime."
       },
       {
-        "title": "22–24 juillet 2021 · Le début de l’enquête",
-        "summary": "Penny Dahl sollicite Holly après la disparition de sa fille Bonnie. Holly examine les circonstances du départ et le mot retrouvé, alors qu’elle doit aussi faire face à la mort de sa mère."
+        "title": "22 juillet 2021",
+        "summary": "Après les obsèques à distance de sa mère, Holly reçoit les messages de Penny Dahl. Bonnie a disparu et la note laissée sur son vélo a orienté la police vers une fugue ou un suicide."
       },
       {
-        "title": "25–27 juillet 2021 · Les rapprochements",
-        "summary": "Les vérifications de Holly font émerger des liens entre des dossiers jusque-là considérés séparément. En parallèle, Barbara Robinson se rapproche de la poétesse Olivia Kingsbury, et sa propre trajectoire rejoint indirectement l’enquête."
+        "title": "10 septembre 2015",
+        "summary": "Cary Dressler voit les Harris simuler une difficulté avec un fauteuil roulant. Il leur propose son aide et devient leur nouvelle victime."
       },
       {
-        "title": "28 juillet–18 août 2021 · Les conséquences",
-        "summary": "Holly s’approche du lieu où les Harris retiennent leurs victimes et se retrouve elle-même en danger. Les derniers chapitres reviennent sur les répercussions de l’enquête et les choix de Holly après sa confrontation avec le couple."
+        "title": "23 juillet 2021",
+        "summary": "Penny remet à Holly les images de la supérette où Bonnie a été vue. Elle retrace son trajet et admet s’être disputée avec sa fille avant la disparition."
+      },
+      {
+        "title": "22–25 novembre 2018",
+        "summary": "Ellen Craslow refuse de manger ce que les Harris lui apportent. Sa résistance dérègle leur rituel et précipite son meurtre."
+      },
+      {
+        "title": "23 juillet 2021",
+        "summary": "Après avoir parlé à l’inspectrice Izzy Jaynes, Holly trouve une boucle d’oreille près du vélo. Des skateurs lui apprennent qu’un de leurs amis a lui aussi disparu."
+      },
+      {
+        "title": "27 novembre 2018",
+        "summary": "Peter Steinman, surnommé Stinky, rentre seul quand Rodney lui demande de l’aide avec le fauteuil d’Emily. Peter s’arrête sans se méfier."
+      },
+      {
+        "title": "23 juillet 2021",
+        "summary": "Holly essaie de déterminer si Peter et Bonnie ont disparu dans les mêmes circonstances. L’avocat de sa mère lui révèle un héritage dont Charlotte lui avait dissimulé l’existence."
+      },
+      {
+        "title": "2–14 décembre 2018",
+        "summary": "Les douleurs d’Emily puis de Rodney s’atténuent après la disparition de Peter. Ils y voient une confirmation de leurs croyances."
+      },
+      {
+        "title": "23 juillet 2021",
+        "summary": "À la bibliothèque, Holly interroge les collègues de Bonnie et apprend que Keisha, sa meilleure amie, est absente. Elle demande à Penny de lui transmettre les relevés bancaires de sa fille."
+      },
+      {
+        "title": "4–19 décembre 2020",
+        "summary": "Le couple transforme sa fête de Noël en réception à distance. En livrant l’un des colis, Bonnie entre chez les Harris, et Emily l’interroge sur ses habitudes."
+      },
+      {
+        "title": "23 juillet 2021",
+        "summary": "Jerome parle à Vera Steinman, qui raconte sa réconciliation avec Peter avant sa disparition. Le lieu où sa planche a été retrouvée intéresse les enquêteurs."
+      },
+      {
+        "title": "6 janvier 2021",
+        "summary": "Alors que Rodney suit l’assaut du Capitole à la télévision, les Harris évoquent leur prochaine victime et discutent du risque de choisir une personne déjà entrée chez eux."
+      },
+      {
+        "title": "23 juillet 2021",
+        "summary": "Jerome a conduit Vera à l’hôpital. Les opérations bancaires de Bonnie s’interrompent brusquement et Holly décide de recenser les disparitions près du parc."
+      },
+      {
+        "title": "8 février 2021",
+        "summary": "Les réserves des Harris s’épuisent et leurs douleurs réapparaissent. Barbara Robinson se présente chez eux avec des textes qu’elle voudrait faire lire à une poétesse."
+      },
+      {
+        "title": "24 juillet 2021",
+        "summary": "Holly retourne chez Charlotte avec l’avocat chargé de la succession. Les traces laissées dans la maison la ramènent à ses débuts auprès de Bill Hodges et au mensonge sur son argent."
+      },
+      {
+        "title": "8 février 2021",
+        "summary": "Barbara montre un de ses poèmes à Emily et lui demande une introduction auprès d’Olivia Kingsbury. Emily accepte, tout en ramenant le texte à sa propre lecture de l’identité de Barbara."
+      },
+      {
+        "title": "24 juillet 2021",
+        "summary": "Holly retrouve Keisha au camping. Elle apprend que la disparition d’Ellen, ancienne employée de la bibliothèque, avait suscité bien moins d’attention que celle de Bonnie."
+      },
+      {
+        "title": "12 février 2021",
+        "summary": "Barbara rend sa première visite à Olivia et rencontre son aide à domicile. Olivia l’encourage à écrire et la met en garde contre les Harris."
+      },
+      {
+        "title": "25 juillet 2021",
+        "summary": "Holly remonte jusqu’à Tom Higgins, l’ex-compagnon de Bonnie. Depuis Las Vegas, il lui donne une version de leur rupture qui contredit ce qu’elle avait entendu."
+      },
+      {
+        "title": "15 février–27 mars 2021",
+        "summary": "Barbara et Olivia prennent l’habitude de travailler ensemble. Olivia pousse Barbara à transformer ses expériences en poèmes et évoque le conflit qui l’a opposée à Emily au collège."
+      },
+      {
+        "title": "26 juillet 2021",
+        "summary": "Jerome annonce qu’il part voir un éditeur. Holly retrouve Imani McGuire, une proche d’Ellen, qui lui parle de son passé ainsi que du cyclomoteur abandonné après sa disparition."
+      },
+      {
+        "title": "27 mars 2021",
+        "summary": "Olivia annonce avoir présenté des textes de Barbara à un prix de poésie. Leur conversation sur un roman de Jorge Castro fait revenir le souvenir de ses courses près du parc."
+      },
+      {
+        "title": "26 juillet 2021",
+        "summary": "Au Jet Mart, Holly interroge Emilio, puis lance un appel à témoins en ligne sur Ellen. Emily repère ces messages en surveillant l’entourage de ses victimes."
+      },
+      {
+        "title": "19 mai 2021",
+        "summary": "L’aide d’Olivia demande à Barbara de la rejoindre à l’hôpital. La jeune femme apprend que sa mentore est soignée en oncologie."
+      },
+      {
+        "title": "27 juillet 2021",
+        "summary": "Emilio se souvient d’un habitué qui a cessé de venir. Holly suit la piste jusqu’à un bowling et vérifie aussi le sort du cyclomoteur d’Ellen."
+      },
+      {
+        "title": "19 mai 2021",
+        "summary": "Barbara, Olivia et son aide discutent du prix. Olivia parle de Jorge et du Noël organisé à distance par les Harris, lors duquel des coursiers avaient fait les livraisons."
+      },
+      {
+        "title": "27 juillet 2021",
+        "summary": "Les anciens partenaires de bowling de Cary aident Holly à reconstituer sa vie. Elle envoie une photo à Barbara et remarque le contraste entre la condition physique d’un témoin et son air épuisé."
+      },
+      {
+        "title": "1ᵉʳ juillet 2021",
+        "summary": "Après son passage au Jet Mart, Bonnie croise Rodney près du garage. Il lui demande de l’aider à charger le fauteuil d’Emily."
+      },
+      {
+        "title": "27 juillet 2021",
+        "summary": "Holly écarte progressivement un ancien partenaire de bowling de ses soupçons. Barbara parle enfin à Jerome de sa candidature au prix."
+      },
+      {
+        "title": "2 juillet 2021",
+        "summary": "Bonnie se réveille enfermée chez les Harris et remarque le système qui protège la cellule des bruits extérieurs. Elle cherche à comprendre qui la détient et pourquoi."
+      },
+      {
+        "title": "27 juillet 2021",
+        "summary": "Holly interroge Rodney chez lui et remarque une marque sur son visage. Barbara découvre les notes de l’enquête en allant récupérer un dossier pour Jerome."
+      },
+      {
+        "title": "3 juillet 2021",
+        "summary": "Privée d’eau, Bonnie négocie avec Rodney pour obtenir de quoi boire. Elle essaie ensuite de lui faire expliquer l’objectif de leur mise en scène."
+      },
+      {
+        "title": "27 juillet 2021",
+        "summary": "Holly prend d’abord l’air perdu de Rodney pour un signe de maladie. Un détail remarqué par Jerome dans les pièces de l’enquête ouvre une nouvelle piste, tandis que le couple prépare sa riposte."
+      },
+      {
+        "title": "4 juillet 2021",
+        "summary": "La douleur d’Emily augmente. Rodney endort à nouveau Bonnie et la transporte dans son atelier."
+      },
+      {
+        "title": "27 juillet 2021",
+        "summary": "Un témoin rapporte une conversation avec Bonnie qui rapproche l’enquête des Harris. Holly apprend aussi que Barbara est à l’hôpital auprès d’Olivia, dont le cancer s’aggrave."
+      },
+      {
+        "title": "5 juillet 2021",
+        "summary": "Emily est désormais alitée par la douleur. Le couple se rend dans l’atelier où Bonnie est retenue et met son rituel à exécution."
+      },
+      {
+        "title": "28 juillet 2021",
+        "summary": "Holly poursuit les entretiens et resserre ses soupçons sur les Harris. Alors qu’elle cherche à les confondre, le couple réussit à la capturer."
+      },
+      {
+        "title": "29 juillet 2021",
+        "summary": "Holly trouve dans la cellule un bijou qui confirme le passage de Bonnie. Pendant que ses proches s’inquiètent, elle exploite la méfiance croissante entre Emily et Rodney pour survivre."
+      },
+      {
+        "title": "30 juillet 2021",
+        "summary": "La police recueille le récit de Holly, puis les crimes deviennent publics. Izzy doit annoncer à Penny ce qui est arrivé à sa fille."
+      },
+      {
+        "title": "4 août 2021",
+        "summary": "En convalescence, Holly apprend que la police a retrouvé les journaux d’Emily. Ceux-ci éclairent la chronologie des enlèvements et le sort des victimes."
+      },
+      {
+        "title": "18 août 2021",
+        "summary": "De retour au bureau, Holly apprend les résultats du prix de poésie et se demande si elle doit abandonner son métier. Un nouvel appel la ramène à sa décision."
+      },
+      {
+        "title": "Note de l’auteur",
+        "summary": "Stephen King revient sur le choix de situer l’intrigue au cœur de la pandémie et sur la place de Holly Gibney dans ses romans."
       }
     ],
     "review_links": [
@@ -3917,8 +4180,15 @@
     ],
     "publishedAt": "2026-12-02T20:05:00Z",
     "pendingPdf": true,
-    "plannedAccessLevel": 1,
-    "pdfSha256": "dcc985d6697549460eaea426396057a77b566e5f18470c2bb132933da32e59a3"
+    "plannedAccessLevel": 2,
+    "pdfSha256": "dcc985d6697549460eaea426396057a77b566e5f18470c2bb132933da32e59a3",
+    "presentation": "En plein été 2021, Holly Gibney accepte d’enquêter sur la disparition de Bonnie Dahl. Le vélo de la jeune femme a été retrouvé près d’un parc. D’autres personnes ont disparu à proximité, et Holly commence à s’intéresser à un couple d’universitaires à la retraite.",
+    "shelves": [
+      {
+        "genre": "fiction",
+        "sub": "8"
+      }
+    ]
   },
   {
     "id": "dec2026-outsider-stephen-king",
