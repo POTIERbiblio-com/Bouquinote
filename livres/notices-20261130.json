@@ -5458,5 +5458,205 @@
       "https://www.senscritique.com/livre/les_quatre/critique/346941025",
       "https://www.senscritique.com/livre/les_quatre/critique/345309640"
     ]
+  },
+  {
+    "id": "dec2026-temoin-muet-agatha-christie",
+    "title": "Témoin muet",
+    "author": "Agatha Christie",
+    "genre": "fiction",
+    "sub": 2,
+    "presentation": "Une chute dans l’escalier de Littlegreen passe pour un accident dû à la balle d’un chien. Emily Arundell soupçonne pourtant une tentative de meurtre et écrit à Hercule Poirot. La lettre lui parvient après la mort d’Emily. Avec Hastings, il reconstitue les derniers jours de la vieille dame et examine ce que sa famille aurait à gagner de sa disparition.",
+    "summary": "Une chute dans l’escalier de Littlegreen passe pour un accident dû à la balle d’un chien. Emily Arundell soupçonne pourtant une tentative de meurtre et écrit à Hercule Poirot. La lettre lui parvient après la mort d’Emily. Avec Hastings, il reconstitue les derniers jours de la vieille dame et examine ce que sa famille aurait à gagner de sa disparition.",
+    "cover": "images/couvertures/dec2026-hd/temoin-muet-agatha-christie.jpg",
+    "pdfPath": "pdf/temoin-muet-agatha-christie.pdf",
+    "pdfPages": 313,
+    "edition": {
+      "collection": "Le Livre de Poche",
+      "isbn": "2253036978",
+      "translator": "Louis Postif",
+      "language": "Français",
+      "original": "1937 · Dumb Witness"
+    },
+    "chapterUnit": "Chapitre par chapitre · contient des révélations",
+    "chapters": [
+      {
+        "number": 1,
+        "title": "Chapitre 1 — La propriétaire de Little Green",
+        "summary": "Le récit annonce la mort d’Emily Arundell, puis revient sur la réunion de Pâques à Littlegreen. Quand Charles demande de l’argent à sa tante, elle lui oppose un refus qui laisse les deux proches furieux.",
+        "page": 3
+      },
+      {
+        "number": 2,
+        "title": "Chapitre 2 — La famille de miss Arundell",
+        "summary": "Charles discute du refus d’Emily avec sa sœur Thérésa. De son côté, le docteur Tanios fait pression sur Bella pour qu’elle intervienne auprès de sa tante, malgré la réticence de son épouse.",
+        "page": 16
+      },
+      {
+        "number": 3,
+        "title": "Chapitre 3 — L’accident",
+        "summary": "Emily chute dans l’escalier. On accuse la balle de son chien Bob, mais elle ne retrouve pas dans ses souvenirs la sensation que devrait lui avoir laissée une balle sous le pied.",
+        "page": 24
+      },
+      {
+        "number": 4,
+        "title": "Chapitre 4 — Miss Arundell écrit une lettre",
+        "summary": "Après le départ de ses neveux, Emily revient sur sa chute et décide de demander de l’aide à Hercule Poirot. Elle cache la lettre qu’elle vient d’adresser au détective lorsque sa dame de compagnie entre.",
+        "page": 33
+      },
+      {
+        "number": 5,
+        "title": "Chapitre 5 — Hercule Poirot reçoit une lettre",
+        "summary": "Hastings raconte comment la lettre finit par arriver le 28 juin. Poirot rapproche sa date du cachet postal, constate un retard inhabituel et décide d’aller à Market Basing.",
+        "page": 37
+      },
+      {
+        "number": 6,
+        "title": "Chapitre 6 — Visite à Littlegreen",
+        "summary": "À Market Basing, Poirot se présente comme un acheteur éventuel. L’agence immobilière lui apprend que Littlegreen est en vente et le renseigne sur les personnes liées à la propriété.",
+        "page": 45
+      },
+      {
+        "number": 7,
+        "title": "Chapitre 7 — Déjeuner chez George",
+        "summary": "Poirot et Hastings rassemblent les premières informations sur la dernière maladie d’Emily et sur sa succession. En lisant la date de sa mort au cimetière, Poirot mesure combien de temps s’est écoulé avant l’envoi de la lettre.",
+        "page": 56
+      },
+      {
+        "number": 8,
+        "title": "Chapitre 8 — Visite de la maison",
+        "summary": "Pendant la visite de Littlegreen, les domestiques racontent leur version de la chute. Bob montre à Hastings comment il a l’habitude de placer sa balle pour qu’elle dévale l’escalier.",
+        "page": 63
+      },
+      {
+        "number": 9,
+        "title": "Chapitre 9 — Reconstitution de l’incident de la balle",
+        "summary": "Poirot reconstitue la soirée et relève une contradiction dans les allées et venues de Bob. Il interroge ensuite les docteurs Grainger et Donaldson sur la famille et la mort d’Emily.",
+        "page": 85
+      },
+      {
+        "number": 10,
+        "title": "Chapitre 10 — Visite à miss Peabody",
+        "summary": "Sous prétexte d’écrire un livre, Poirot interroge miss Peabody. Elle lui décrit la famille Arundell et donne son avis sur la succession et ses bénéficiaires.",
+        "page": 97
+      },
+      {
+        "number": 11,
+        "title": "Chapitre 11 — Visite aux demoiselles Tripp",
+        "summary": "Les sœurs Tripp parlent de leurs séances de spiritisme et décrivent une lueur observée autour d’Emily pendant sa maladie. Poirot précise les conditions d’observation et ce qu’elles croient avoir vu.",
+        "page": 111
+      },
+      {
+        "number": 12,
+        "title": "Chapitre 12 — Poirot discute l’affaire",
+        "summary": "Poirot sépare ce que les témoins ont observé de leurs interprétations. Il examine avec Hastings la place du docteur Tanios dans la famille et décide de vérifier leurs affirmations.",
+        "page": 121
+      },
+      {
+        "number": 13,
+        "title": "Chapitre 13 — Thérésa Arundell",
+        "summary": "À Londres, Poirot interroge Thérésa sur la mort d’Emily et l’héritage. Il observe ses réactions aux questions sur sa famille avant l’arrivée de Charles.",
+        "page": 129
+      },
+      {
+        "number": 14,
+        "title": "Chapitre 14 — Charles Arundell",
+        "summary": "Charles répond à Poirot avec désinvolture et révèle ses attentes au sujet de l’héritage. Après l’entretien, Poirot écoute quelques mots échangés entre le frère et la sœur.",
+        "page": 140
+      },
+      {
+        "number": 15,
+        "title": "Chapitre 15 — Miss Lawson",
+        "summary": "Poirot et Hastings rendent visite à Minnie Lawson, la dame de compagnie devenue héritière d’Emily. Ils lui demandent ce qu’elle sait des difficultés financières de Charles et des derniers jours de sa maîtresse.",
+        "page": 151
+      },
+      {
+        "number": 16,
+        "title": "Chapitre 16 — Mme Tanios",
+        "summary": "Bella Tanios reçoit Poirot et Hastings à son hôtel. Les questions sur sa tante et sur son mari font ressortir sa nervosité, avant que le médecin n’arrive avec leur fils.",
+        "page": 168
+      },
+      {
+        "number": 17,
+        "title": "Chapitre 17 — Le docteur Tanios",
+        "summary": "Le docteur Tanios se montre bien plus affable que Hastings ne l’imaginait. Poirot retient surtout que Bella semblait sur le point de lui dire quelque chose avant l’arrivée de son mari.",
+        "page": 176
+      },
+      {
+        "number": 18,
+        "title": "Chapitre 18 — Anguille sous roche",
+        "summary": "Poirot et Hastings reprennent les mobiles et les témoignages recueillis. Poirot explique que ses démarches pourraient pousser le responsable à agir de nouveau.",
+        "page": 184
+      },
+      {
+        "number": 19,
+        "title": "Chapitre 19 — Visite à mr Purvis",
+        "summary": "Le notaire Purvis décrit les circonstances et la date du changement de testament. Malgré sa sympathie pour la famille, il est persuadé qu’Emily avait toute sa lucidité lorsqu’elle lui a donné ses instructions.",
+        "page": 193
+      },
+      {
+        "number": 20,
+        "title": "Chapitre 20 — Seconde visite à Littlegreen",
+        "summary": "Poirot revient dans la maison, se fait montrer l’endroit de la chute et repère une pointe dans la plinthe. Au jardin, les enquêteurs apprennent aussi qu’un désherbant à base d’arsenic est presque épuisé.",
+        "page": 206
+      },
+      {
+        "number": 21,
+        "title": "Chapitre 21 — Le pharmacien…l’infirmière…le médecin…",
+        "summary": "Poirot interroge le pharmacien, l’infirmière et le médecin sur les produits utilisés et la dernière maladie d’Emily. Il juge que le risque d’un second crime impose de rester prudents.",
+        "page": 216
+      },
+      {
+        "number": 22,
+        "title": "Chapitre 22 — Une femme dans l’escalier",
+        "summary": "Miss Lawson dit avoir aperçu une femme à genoux près de l’escalier le soir de la chute. Les lettres qu’elle croit avoir lues sur une broche orientent l’enquête vers Thérésa.",
+        "page": 228
+      },
+      {
+        "number": 23,
+        "title": "Chapitre 23 — Le docteur Tanios vient nous voir",
+        "summary": "Le docteur Tanios apprend à Poirot que Bella est partie avec leurs enfants. Il attribue les craintes de sa femme à son état et Poirot craint qu’une initiative précipitée ne provoque une nouvelle mort.",
+        "page": 244
+      },
+      {
+        "number": 24,
+        "title": "Chapitre 24 — Le démenti de Thérésa",
+        "summary": "Thérésa nie s’être agenouillée dans l’escalier ce soir-là. Poirot l’interroge aussi sur ses craintes au sujet de la mort de sa tante et des événements qui ont suivi.",
+        "page": 254
+      },
+      {
+        "number": 25,
+        "title": "Chapitre 25 — Réflexions dans un fauteuil",
+        "summary": "Poirot invite Hastings à réexaminer les témoignages en réfléchissant à ce que chacun a réellement vu. Un appel de Donaldson annonce un nouvel entretien.",
+        "page": 263
+      },
+      {
+        "number": 26,
+        "title": "Chapitre 26 — Mme Tanios refuse de parler",
+        "summary": "Poirot rencontre Bella, qui refuse de raconter tout ce qu’elle sait. Il l’aide à quitter son hôtel avec les enfants et lui remet une lettre.",
+        "page": 272
+      },
+      {
+        "number": 27,
+        "title": "Chapitre 27 — Visite du docteur Donaldson",
+        "summary": "Donaldson vient discuter avec Poirot de la mort d’Emily. Tous deux examinent comment une mort suspecte a pu être prise pour les suites naturelles de sa maladie.",
+        "page": 284
+      },
+      {
+        "number": 28,
+        "title": "Chapitre 28 — Une autre victime",
+        "summary": "Bella meurt après avoir pris une forte dose de chloral. Poirot et Hastings vérifient ses déplacements et apprennent ce qui est arrivé à ses enfants.",
+        "page": 290
+      },
+      {
+        "number": 29,
+        "title": "Chapitre 29 — À Littlegreen",
+        "summary": "À Littlegreen, Poirot explique la fausse piste de la balle, l’empoisonnement au phosphore et le reflet qui a inversé les initiales de la broche. Il désigne Bella comme responsable et revient sur les conséquences pour les survivants et le partage de l’héritage.",
+        "page": 297
+      }
+    ],
+    "review_links": [
+      "https://www.senscritique.com/livre/temoin_muet/432606"
+    ],
+    "publishedAt": "2026-12-02T21:24:00Z"
   }
 ]
