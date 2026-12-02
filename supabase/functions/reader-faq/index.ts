@@ -20,7 +20,7 @@ Deno.serve(async(req)=>{
   let b:any;try{b=JSON.parse(raw);}catch{return json({error:'Demande invalide'},400);}
   if(!b||typeof b!=='object'||Array.isArray(b))return json({error:'Demande invalide'},400);
   const action=b.action;
-  if(!['list','get','count','liked','toggle','create','delete'].includes(action))return json({error:'Action inconnue'},400);
+  if(!['list','subject-page','get','count','liked','toggle','create','delete'].includes(action))return json({error:'Action inconnue'},400);
   const token=req.headers.get('Authorization')?.match(/^Bearer (.+)$/i)?.[1];
   let uid='',name='',moderator=false;
   if(token){
@@ -35,6 +35,20 @@ Deno.serve(async(req)=>{
   if(['liked','toggle','create','delete'].includes(action)&&!uid)return json({error:'Connecte-toi pour continuer.'},401);
   const display=(r:any)=>({id:r.id,bookId:r.book_id,bookTitle:r.book_title,theme:r.theme,spoiler:r.spoiler,isComment:r.is_comment===true,text:r.body,authorName:r.author_name,authorUid:uid&&r.author_uid===uid?uid:'',likeCount:r.like_count,createdAt:r.created_at});
   async function find(id:string){const {data,error}=await db.from('bouquinote_faq_visible').select('*').eq('id',id).maybeSingle();if(error)throw error;return data;}
+  if(action==='subject-page'){
+   if(!validSubject(b.bookId)||b.theme&&!themes.has(b.theme))return json({error:'Sujet ou thème invalide'},400);
+   const page=Number.isSafeInteger(b.page)?Math.min(100000,Math.max(1,b.page)):1;
+   const pageSize=20;
+   const search=clean(b.search,100).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/œ/g,'o');
+   const {data,error}=await db.rpc('bouquinote_faq_subject_page',{
+    p_subject:b.bookId,p_search:search,p_theme:b.theme||'',
+    p_order:b.order==='recent'?'recent':'likes',
+    p_filter:['open','answered'].includes(b.filter)?b.filter:'',
+    p_offset:(page-1)*pageSize,p_size:pageSize+1
+   });
+   if(error)throw error;
+   return json({hasMore:data.length>pageSize,items:data.slice(0,pageSize).map((row:any)=>({...display(row),answers:row.contributions}))});
+  }
   if(action==='list'){
    if(b.parentId!=null&&!validId(b.parentId))return json({error:'Question invalide'},400);
    if(b.bookId!=null&&!validSubject(b.bookId))return json({error:'Sujet invalide'},400);

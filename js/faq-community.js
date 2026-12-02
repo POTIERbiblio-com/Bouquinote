@@ -4,7 +4,7 @@ import {auth} from './request-service.js';
 export const {getFirestore,collection,doc,serverTimestamp,runTransaction}=fs;
 const endpoint='https://cezgcoaokwuobipwfffa.supabase.co/functions/v1/reader-faq';
 export const isNewFaqId=id=>typeof id==='string'&&/^bq-[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}$/.test(id);
-const readActions=new Set(['list','get','count']);
+const readActions=new Set(['list','subject-page','get','count']);
 async function api(action,fields={}){
  const headers={'Content-Type':'application/json'};
  await auth.authStateReady();
@@ -79,3 +79,13 @@ export async function getCountFromServer(ref){
  return fs.getCountFromServer(ref);
 }
 export const faqToggle=path=>api('toggle',{id:messageId(path)});
+
+export async function subjectPage(options){
+ const {items,hasMore}=await api('subject-page',options);
+ return {items:items.map(item=>snapshot(item).data()),hasMore};
+}
+export async function legacySubjectQuestions(db,bookId){
+ const source=fs.query(fs.collection(db,'book_questions'),fs.where('bookId','==',bookId));
+ const result=await legacyBounded(fs.getDocs(source));
+ return result.docs.map(d=>({id:d.id,...d.data()}));
+}
