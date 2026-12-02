@@ -4554,6 +4554,14 @@ const EDITORIAL_BADGES={
 };
 // Liens vers des critiques et avis extérieurs pour les livres ajoutés.
 const EDITORIAL_REVIEW_LINKS={
+"manipuler et seduire|nicolas gueguen":["https://www.fnac.com/Manipuler-et-seduire/a16329615/avis"],
+"arretez d oublier ce que vous lisez|eliott meunier":["https://www.goodreads.com/book/show/60658821-arr-tez-d-oublier-ce-que-vous-lisez"],
+"biotechnologie nanotechnologie ecologie|marie helene parizeau":["https://www.persee.fr/doc/revec_0249-7395_2012_num_67_1_1628_t11_0128_0000_2"],
+"le sexisme une affaire d hommes|valerie rey robert":["https://www.marieclaire.fr/le-sexisme-une-affaire-d-hommes-valerie-rey-robert-crepe-georgette-interview%2C1354594.asp"],
+"trader avec succes grace au neuro trading|caroline domanine":["https://www.bourseensemble.com/trader-avec-succes-grace-au-neuro-trading-13/"],
+"les outils de la communication digitale|habib oualidi":["https://www.fnac.com/a5085639/Habib-Oualidi-Les-outils-de-la-communication-digitale"],
+"et si je supportais mieux les cons|bruno adler":["https://www.fnac.com/a4252767/Bruno-Adler-Et-si-je-supportais-mieux-les-cons"],
+
  'amnesty|aravind adiga':["https://www.goodreads.com/search?q=Aravind+Adiga+Amnesty", "https://www.babelio.com/resrecherche.php?Recherche=Aravind+Adiga", "https://www.theguardian.com/books/aravind-adiga"],
  'stendhal romancier|maurice bardeche':["https://www.babelio.com/resrecherche.php?Recherche=Bard%C3%A8che+Stendhal+romancier", "https://www.persee.fr/search?q=Bard%C3%A8che+Stendhal+romancier", "https://www.goodreads.com/search?q=Bard%C3%A8che+Stendhal+romancier"],
  'trois|roberto bolano':["https://www.babelio.com/resrecherche.php?Recherche=Bola%C3%B1o+Trois", "https://www.christianbourgois-editeur.com/?s=Bola%C3%B1o", "https://www.goodreads.com/search?q=Bola%C3%B1o+Tres"],
