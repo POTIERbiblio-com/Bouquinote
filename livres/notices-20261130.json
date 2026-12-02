@@ -5043,5 +5043,69 @@
       }
     ],
     "publishedAt": "2026-12-02T20:23:04Z"
+  },
+  {
+    "id": "dec2026-le-mysterieux-mr-quinn",
+    "title": "Le mystérieux Mr Quinn",
+    "author": "Agatha Christie",
+    "genre": "fiction",
+    "sub": 7,
+    "shelves": [
+      {
+        "genre": "fiction",
+        "sub": "2"
+      }
+    ],
+    "presentation": "Un invité inattendu, une fenêtre hantée, une mise contestée au casino : six nouvelles où les apparitions de Mr Quinn amènent Mr Satterthwaite à relire les apparences.",
+    "summary": "Mr Satterthwaite fréquente les manoirs et les villégiatures où se nouent des drames que les convenances tiennent cachés. Quand Mr Quinn apparaît, une question ou un détail suffit souvent à faire tomber l’explication admise. Ces six nouvelles mêlent enquêtes, secrets de famille et une touche de surnaturel. L’édition proposée correspond au premier volume français du recueil.",
+    "edition": {
+      "publisher": "Le Masque / Le Livre de Poche",
+      "year": "2001",
+      "isbn": "9782253149934",
+      "language": "Français",
+      "translator": "Gérard de Chergé",
+      "original": "The Mysterious Mr Quin · 1930"
+    },
+    "pdfPages": 127,
+    "chapterUnit": "Nouvelle par nouvelle",
+    "chapters": [
+      {
+        "page": 3,
+        "title": "L’arrivée de Mr Quinn",
+        "summary": "Au réveillon de Royston, l’arrivée de Quinn pousse les invités à reparler du suicide de Dereck Capel. Un courrier reçu juste avant sa mort et le souvenir d’un crime antérieur éclairent son geste. La conversation dissipe les soupçons d’Alex Portal à l’égard d’Eleanor, qui pensait mettre fin à ses jours."
+      },
+      {
+        "page": 23,
+        "title": "L’ombre sur la vitre",
+        "summary": "À Greenways House, deux personnes sont abattues près d’une fenêtre que l’on dit hantée. Iris Staverton est soupçonnée, mais Quinn et le commandant Porter découvrent que la fenêtre se cache derrière une boiserie. Un carreau remplacé et une plume d’autruche les ramènent à Richard Scott, qui a exploité la légende du cavalier pour tirer sans être reconnu."
+      },
+      {
+        "page": 48,
+        "title": "L’auberge du Fou aux clochettes",
+        "summary": "Une crevaison oblige Satterthwaite à faire halte à Kirtlington Mallet, où il retrouve Quinn et entend parler de la disparition de Harwell. En revenant sur le calendrier des séjours à Ashley Grange, ils comprennent que Harwell jouait aussi le rôle du domestique Mathias et que cette mise en scène lui a permis, avec ses complices, d’écouler des objets volés. Satterthwaite sait comment faire vérifier cette piste."
+      },
+      {
+        "page": 67,
+        "title": "Un signe dans le ciel",
+        "summary": "Martin Wylde est reconnu coupable du meurtre de Vivien Barnaby. Satterthwaite s’intéresse au récit de Louise Bullard, qui a aperçu la fumée d’un train peu avant le coup de feu. En comparant son témoignage aux horaires, il comprend que sir George a retardé les horloges pour fabriquer un alibi. Sylvia Dale obtient des aveux écrits en lui faisant croire que le témoin a parlé à la police."
+      },
+      {
+        "page": 82,
+        "title": "Un soir à Monte-Carlo",
+        "summary": "Au casino, le croupier Pierre Vaucher remet à la comtesse Czarnova un gain qui revenait à Satterthwaite. Au souper organisé par Quinn, Pierre révèle qu’il avait reconnu une femme autrefois responsable de sa ruine et qu’il avait choisi de l’aider en la voyant miser ses dernières ressources. La comtesse lui laisse son chèque à demi brûlé, sans lui demander d’accepter le geste ouvertement."
+      },
+      {
+        "page": 99,
+        "title": "L’homme de la mer",
+        "summary": "Sur une île, Satterthwaite rencontre un homme gravement malade et une veuve qui redoute que son fils John découvre le secret de sa naissance. Il réunit les deux inconnus, qui se reconnaissent : Anthony est le père de John. Quinn suggère ensuite que le mari défunt de la veuve pourrait être à l’origine de ces rencontres, une manière de réparer le mal qu’il lui a fait."
+      }
+    ],
+    "cover": "images/couvertures/dec2026/le-mysterieux-mr-quinn.jpg",
+    "pdfPath": "pdf/le-mysterieux-mr-quinn.pdf",
+    "review_links": [
+      "https://www.hachette.fr/livre/le-mysterieux-mr-quinn-9782253149934/"
+    ],
+    "publishedAt": "2026-12-02T21:00:00Z",
+    "plannedAccessLevel": 0
   }
 ]
