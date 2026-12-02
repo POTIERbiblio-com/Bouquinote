@@ -1,5 +1,24 @@
 [
   {
+    "id": "dec2026-abc-contre-poirot",
+    "title": "ABC contre Poirot",
+    "author": "Agatha Christie",
+    "genre": "fiction",
+    "sub": 2,
+    "year": "1936",
+    "summary": "Une lettre signée A.B.C. met Hercule Poirot au défi avant même qu’un meurtre soit commis. À Andover, Bexhill puis Churston, les victimes et les lieux semblent suivre l’ordre de l’alphabet. Aidé de Hastings, Poirot cherche à comprendre pourquoi le meurtrier tient à lui annoncer ses crimes. La régularité de la série est peut-être l’indice le plus trompeur de l’affaire.",
+    "edition": {
+      "language": "Français",
+      "original": "The ABC Murders · 1936"
+    },
+    "review_links": [
+      "https://www.senscritique.com/livre/A_B_C_contre_Poirot/280075",
+      "https://booknode.com/abc_contre_poirot_03047"
+    ],
+    "pendingPdf": true,
+    "plannedAccessLevel": 0
+  },
+  {
     "id": "marivaux-jeu-amour-hasard",
     "title": "Le Jeu de l’amour et du hasard",
     "author": "Marivaux",
@@ -4720,24 +4739,5 @@
     "publishedAt": "2026-12-02",
     "pendingPdf": true,
     "plannedAccessLevel": 2
-  },
-  {
-    "id": "dec2026-abc-contre-poirot",
-    "title": "ABC contre Poirot",
-    "author": "Agatha Christie",
-    "genre": "fiction",
-    "sub": 2,
-    "year": "1936",
-    "summary": "Une lettre signée A.B.C. met Hercule Poirot au défi avant même qu’un meurtre soit commis. À Andover, Bexhill puis Churston, les victimes et les lieux semblent suivre l’ordre de l’alphabet. Aidé de Hastings, Poirot cherche à comprendre pourquoi le meurtrier tient à lui annoncer ses crimes. La régularité de la série est peut-être l’indice le plus trompeur de l’affaire.",
-    "edition": {
-      "language": "Français",
-      "original": "The ABC Murders · 1936"
-    },
-    "review_links": [
-      "https://www.senscritique.com/livre/A_B_C_contre_Poirot/280075",
-      "https://booknode.com/abc_contre_poirot_03047"
-    ],
-    "pendingPdf": true,
-    "plannedAccessLevel": 0
   }
 ]
