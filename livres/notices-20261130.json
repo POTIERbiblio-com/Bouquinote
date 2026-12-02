@@ -2743,5 +2743,86 @@
       "https://www.fnac.com/Salem/a2513733/avis"
     ],
     "pdfSha256": "9a265ff85e3d0c0577aaf44bdee4d2fd6c1afac7bcdfa7dbfe53bdaa909092d0"
+  },
+  {
+    "id": "dec2026-cellulaire-stephen-king",
+    "title": "Cellulaire",
+    "author": "Stephen King",
+    "genre": "fiction",
+    "sub": 8,
+    "shelves": [
+      {
+        "genre": "fiction",
+        "sub": "2"
+      }
+    ],
+    "cover": "images/couvertures/dec2026-hd/cellulaire-stephen-king.jpg",
+    "summary": "Un signal transmis par les téléphones portables plonge Boston dans le chaos. Clayton Riddell, un dessinateur de bandes dessinées, fait route vers le Maine avec deux autres rescapés pour retrouver son fils. Les personnes touchées se regroupent et développent une forme de communication collective qui change les règles de la survie.",
+    "presentation": "À Boston, Clayton Riddell vient de signer un contrat qui pourrait changer sa carrière. Quand une impulsion transforme les utilisateurs de téléphones portables en agresseurs, il fuit la ville avec Tom McCourt et Alice Maxwell. Son objectif est de rejoindre son fils Johnny dans le Maine. Sur la route, les trois rescapés découvrent que les victimes du signal s’organisent en troupeaux et que la menace évolue de jour en jour.",
+    "edition": {
+      "publisher": "Albin Michel",
+      "year": "2006",
+      "isbn": "9782226216014",
+      "translator": "William Olivier Desmond",
+      "language": "Français",
+      "original": "Cell"
+    },
+    "pdfPages": 443,
+    "chapterUnit": "Les neuf parties du roman · révélations sur l’intrigue",
+    "chapters": [
+      {
+        "title": "L’Impulsion",
+        "summary": "À Boston, Clayton Riddell vient de décrocher un contrat de bande dessinée. Une onde transmise par les téléphones portables fait soudain basculer leurs utilisateurs dans une violence extrême. Clay s’allie à Tom McCourt et à l’adolescente Alice Maxwell pour quitter le centre-ville.",
+        "page": 7
+      },
+      {
+        "title": "Malden",
+        "summary": "Le trio se réfugie chez Tom, à Malden, tandis que des incendies ravagent Boston. Les trois survivants observent que les personnes touchées commencent à se regrouper. Clay veut rejoindre son fils Johnny dans le Maine et ses compagnons décident de partir avec lui vers le nord.",
+        "page": 75
+      },
+      {
+        "title": "Gaiten Academy",
+        "summary": "À l’académie de Gaiten, les voyageurs rencontrent le directeur et Jordan, un élève. Ils comprennent que les phonistes se déplacent en groupe et se rassemblent pour dormir. Ils incendient le troupeau du stade, mais d’autres phonistes ripostent et les poussent à reprendre la route.",
+        "page": 149
+      },
+      {
+        "title": "Roses tardives, ce jardin a vécu",
+        "summary": "Après avoir enterré le directeur, Clay, Tom, Alice et Jordan découvrent que leur attaque leur vaut d’être reconnus et rejetés par les autres survivants. Des hommes s’en prennent à Alice sur la route. Elle meurt de ses blessures et ses amis l’enterrent sous un pommier.",
+        "page": 261
+      },
+      {
+        "title": "Kent Pond",
+        "summary": "De retour chez lui, Clay trouve un message de Johnny et tente de suivre sa trace. Le nom de Kashwak, présenté comme un refuge sans réseau, circule parmi les survivants. Jordan soupçonne un piège organisé par les phonistes. Clay se sépare de ses compagnons pour poursuivre ses recherches.",
+        "page": 305
+      },
+      {
+        "title": "Bingo-phone",
+        "summary": "Sur la route, Clay rêve que Johnny est pris au piège dans une foire où l’on distribue des téléphones. À Gurleyville, il retrouve Tom et Jordan, qui voyagent désormais avec Ray, Denise et Dan. Le Dépenaillé et ses phonistes continuent de surveiller leur progression.",
+        "page": 334
+      },
+      {
+        "title": "Ver informatique",
+        "summary": "Jordan suppose qu’un ver a perturbé l’Impulsion et que les phonistes cherchent à corriger ce dysfonctionnement. Les visions que leur impose le Dépenaillé annoncent un châtiment à Kashwak. Ray met fin à ses jours avant l’arrivée, tandis que le reste du groupe poursuit le trajet sous escorte.",
+        "page": 352
+      },
+      {
+        "title": "Kashwak",
+        "summary": "Le groupe atteint la foire, où les survivants ont été attirés pour être exposés à l’Impulsion. Jordan et les adultes utilisent le bus et sa charge explosive contre le troupeau réuni. L’attaque leur ouvre une issue, puis Jordan explique à Clay qu’un autre appel pourrait offrir une chance à Johnny.",
+        "page": 370
+      },
+      {
+        "title": "Sauvegarde",
+        "summary": "Clay demeure dans la région et retrouve Johnny, changé depuis qu’il a été exposé au signal. Il hésite à utiliser un autre téléphone, car un nouvel appel pourrait aussi aggraver son état. Le roman s’arrête au moment où il tente de joindre son fils par l’Impulsion.",
+        "page": 424
+      }
+    ],
+    "review_links": [
+      "https://belial.fr/blog/cellulaire",
+      "https://www.scifi-universe.com/livres/9186/cellulaire"
+    ],
+    "publishedAt": "2026-12-02T20:05:49Z",
+    "pendingPdf": true,
+    "plannedAccessLevel": 1,
+    "pdfSha256": "5f2f5d0e802623313de0901c2cef8dc11e18ff4bc9f4f3c54ec8e10a505726ec"
   }
 ]
