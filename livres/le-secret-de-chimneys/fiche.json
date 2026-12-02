@@ -1,0 +1,225 @@
+{
+  "title": "Le Secret de Chimneys",
+  "author": "Agatha Christie",
+  "category": "Fiction",
+  "subcategory": "Suspense",
+  "shelves": [
+    {
+      "genre": "fiction",
+      "sub": "9"
+    },
+    {
+      "genre": "fiction",
+      "sub": "10"
+    }
+  ],
+  "published": true,
+  "rights_verified": true,
+  "language": "Français",
+  "publisher": "Le Masque",
+  "publication_year": 1925,
+  "isbn": "9782702433751",
+  "edition": {
+    "publisher": "Le Masque",
+    "originalTitle": "The Secret of Chimneys",
+    "language": "Français",
+    "isbn": "9782702433751"
+  },
+  "pdfPages": 180,
+  "chapterUnit": "Chapitres",
+  "publishedAt": "2026-12-02",
+  "presentation": "Un manuscrit compromettant, un prince en quête d’un trône et un meurtre dans un manoir anglais. Pour Anthony Cade, une commission qui devait être vite réglée ouvre une enquête où la diplomatie et les affaires de famille se mêlent.",
+  "summary": "En Afrique australe, Anthony Cade accepte de porter à Londres les Mémoires d’un ancien ministre de Herzoslovaquie et de rendre des lettres compromettantes à une femme qu’il ne connaît pas. Les offres d’achat et les menaces se succèdent dès son arrivée. Les deux missions le conduisent à Chimneys, où des financiers et des diplomates négocient le retour de la monarchie en échange de concessions pétrolières. Lorsqu’un prince est retrouvé mort, le surintendant Battle doit démêler les intérêts des invités. Anthony et Virginie Revel découvrent qu’un ancien vol de diamant pourrait expliquer pourquoi tant de personnes se pressent autour du manuscrit et du manoir.",
+  "review_links": [
+    "https://www.critiqueslibres.com/livre/37944-le-secret-de-chimneys-christie-agatha",
+    "https://panodyssey.com/fr/article/culture/le-secret-de-chimneys-d-agatha-christie-eeh97wcgnm63"
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "title": "Du travail pour Anthony Cade",
+      "summary": "À Bulawayo, Anthony Cade retrouve Jimmy McGrath, un ancien compagnon d’aventures. Jimmy lui offre 250 livres pour remettre à des éditeurs londoniens les Mémoires du comte Stylpitch, un ancien ministre de Herzoslovaquie. Anthony accepte de voyager sous le nom de son ami.",
+      "page": 3
+    },
+    {
+      "number": 2,
+      "title": "Au secours d’une femme",
+      "summary": "Jimmy explique pourquoi le manuscrit attire autant de convoitises et évoque le roi Victor, un criminel dont le surnom prête à confusion. Il confie aussi à Anthony des lettres compromettantes signées Virginie Revel et lui demande de les rendre à leur autrice.",
+      "page": 11
+    },
+    {
+      "number": 3,
+      "title": "De hauts personnages sont inquiets",
+      "summary": "À Londres, George Lomax obtient du marquis de Caterham qu’il prête Chimneys pour une rencontre discrète. Le prince Michel pourrait retrouver le trône de Herzoslovaquie grâce à des capitaux britanniques, en échange de concessions pétrolières. Lomax espère également y attirer le porteur des Mémoires.",
+      "page": 17
+    },
+    {
+      "number": 4,
+      "title": "Une femme charmante",
+      "summary": "Lomax charge son secrétaire Bill Eversleigh de retrouver McGrath et de faire parvenir une invitation à Virginie Revel. Bill va voir Virginie. Leur conversation fait apparaître son attachement pour elle et la liberté avec laquelle elle accueille ses avances.",
+      "page": 23
+    },
+    {
+      "number": 5,
+      "title": "La première nuit à Londres",
+      "summary": "Au Ritz, Anthony reçoit le baron Lopretjzyl, puis un homme qui se fait appeler Holmes. Tous deux veulent mettre la main sur le manuscrit, qu’Anthony refuse de céder. La nuit, il surprend le domestique Giuseppe dans sa chambre. Les Mémoires sont toujours sous son oreiller, mais les lettres ont disparu.",
+      "page": 27
+    },
+    {
+      "number": 6,
+      "title": "L’art du chantage",
+      "summary": "Giuseppe présente à Virginie une lettre signée de son nom et tente de lui soutirer de l’argent. Elle sait qu’elle ne l’a pas écrite, mais laisse le maître chanteur croire à son succès pour voir jusqu’où il ira. Une visite de George Lomax la décide à se rendre à Chimneys.",
+      "page": 36
+    },
+    {
+      "number": 7,
+      "title": "Mr. mcgrath refuse une invitation",
+      "summary": "Anthony fait publier une annonce pour récupérer les lettres. Un mystérieux avertissement lui déconseille d’accepter l’invitation à Chimneys. Il décline sous le nom de McGrath, quitte le Ritz et prend une chambre plus modeste sous son propre nom.",
+      "page": 44
+    },
+    {
+      "number": 8,
+      "title": "Un cadavre",
+      "summary": "Virginie rentre chez elle et découvre le maître chanteur mort dans son studio. Ses domestiques lui parlent d’un télégramme qu’elle n’a jamais envoyé. Anthony arrive à son tour, attiré par un télégramme prétendument signé d’elle, et propose d’examiner le corps.",
+      "page": 49
+    },
+    {
+      "number": 9,
+      "title": "Anthony le met dans une malle",
+      "summary": "Anthony reconnaît Giuseppe. Il met le corps dans une malle et le dépose loin de la maison afin que Virginie puisse partir pour Chimneys. Arrivé près du manoir dans la nuit, il entend un coup de feu et aperçoit brièvement une lumière à l’étage.",
+      "page": 55
+    },
+    {
+      "number": 10,
+      "title": "Chimneys",
+      "summary": "La police locale est appelée à Chimneys après la découverte d’un cadavre dans la salle du Conseil. La victime est le prince Michel. George Lomax, qui voit s’effondrer les négociations, demande l’intervention de Scotland Yard et insiste pour que l’affaire reste discrète.",
+      "page": 61
+    },
+    {
+      "number": 11,
+      "title": "Le surintendant Battle arrive",
+      "summary": "Le surintendant Battle reconstitue la soirée et interroge le marquis sur les allées et venues du prince. Les traces relevées près de la terrasse orientent l’attention vers un inconnu arrivé à l’auberge du village. Anthony se présente de lui-même au manoir.",
+      "page": 67
+    },
+    {
+      "number": 12,
+      "title": "Anthony dit son mot",
+      "summary": "Anthony explique pourquoi il a voyagé sous le nom de McGrath et raconte ce qu’il a entendu près du manoir. Battle lui montre le corps. Anthony reconnaît l’homme qui lui avait rendu visite à Londres sous le nom de Holmes pour obtenir les Mémoires.",
+      "page": 71
+    },
+    {
+      "number": 13,
+      "title": "L’invité américain",
+      "summary": "Hiram Fish, un Américain reçu à Chimneys pour consulter la collection d’autographes du marquis, s’intéresse aussi aux tableaux de la salle du Conseil. L’arrivée de Virginie rend la présence d’Anthony moins suspecte aux yeux de ses hôtes, et le marquis l’invite à rester.",
+      "page": 79
+    },
+    {
+      "number": 14,
+      "title": "Finance et politique",
+      "summary": "Battle interroge Isaacstein sur les intérêts financiers en jeu. Le prince Nicolas, rival de Michel, aurait sollicité le soutien de financiers américains pour obtenir les concessions. Lomax et le policier parlent aussi d’un diamant disparu dont la cachette pourrait se trouver à Chimneys.",
+      "page": 84
+    },
+    {
+      "number": 15,
+      "title": "Le français",
+      "summary": "Anthony demande à Virginie pourquoi le nom de McGrath l’a surprise. Il rencontre un Français qui l’interroge sur le sort du manuscrit, puis observe les invités près du lac. Les haies du domaine lui révèlent qu’on peut s’y dissimuler tout en restant à proximité des autres.",
+      "page": 90
+    },
+    {
+      "number": 16,
+      "title": "Une tasse de thé chez la gouvernante",
+      "summary": "Après avoir joué avec les filles du marquis et pris le thé chez leur gouvernante, Anthony expose à Battle sa lecture de la rivalité entre les prétendants au trône. Boris, le valet du prince assassiné, vient ensuite se mettre à son service.",
+      "page": 98
+    },
+    {
+      "number": 17,
+      "title": "Aventure nocturne",
+      "summary": "L’enquête officielle reste discrète et Anthony quitte le manoir pour la journée. La nuit, Virginie et Bill épient une lumière dans la salle du Conseil. Ils surprennent Hiram Fish près d’un portrait de Holbein, tandis qu’un second intrus semble leur avoir échappé.",
+      "page": 103
+    },
+    {
+      "number": 18,
+      "title": "Nouvelle aventure nocturne",
+      "summary": "Anthony revient pendant que Battle se rend à Londres. Les occupants reprennent leurs conjectures sur ce qui a pu être emporté ou caché après le meurtre. Une altercation révèle l’identité que revendique le Français aperçu au manoir : ses papiers le présentent comme Lemoine, de la Sûreté.",
+      "page": 108
+    },
+    {
+      "number": 19,
+      "title": "Histoire secrète",
+      "summary": "Le Français raconte le passé d’Angèle Mory, devenue la reine Varaga, ses liens avec le roi Victor et la substitution de faux bijoux à ceux de la couronne. Après son départ, Battle annonce que l’homme retrouvé mort près de Staines a été identifié comme Giuseppe Manuelli.",
+      "page": 116
+    },
+    {
+      "number": 20,
+      "title": "Anthony se confesse à Battle",
+      "summary": "Anthony raconte enfin à Battle comment il a déplacé le corps de Giuseppe pour protéger Virginie. La conversation revient au diamant que cherche le roi Victor. De retour dans sa chambre, Anthony retrouve les lettres volées, intactes, sur sa table de toilette.",
+      "page": 124
+    },
+    {
+      "number": 21,
+      "title": "La valise de Mr. Isaacstein",
+      "summary": "Battle interroge Virginie sur Anthony. Plus tard, Lemoine entraîne Virginie et Bill à intercepter la valise d’Isaacstein sur le chemin de la gare. Ils la rendent au chauffeur en prétendant qu’elle est tombée de la camionnette, et Lemoine estime avoir confirmé son intuition.",
+      "page": 129
+    },
+    {
+      "number": 22,
+      "title": "Le signal rouge",
+      "summary": "Battle suppose que le roi Victor a rendu les lettres pour laisser les enquêteurs déchiffrer le code à sa place. Anthony et Virginie rapprochent le message qui contient le nom Richmond d’un portrait de Holbein. Le groupe décide d’examiner la salle du Conseil.",
+      "page": 133
+    },
+    {
+      "number": 23,
+      "title": "Devant le parterre de roses",
+      "summary": "Chiffonnette ouvre un panneau secret derrière le portrait. Le souterrain est obstrué, mais les chercheurs trouvent une reproduction du tableau ornée de rubans. Anthony examine les indices, interroge Fish, puis s’arrange pour accompagner Chiffonnette à Londres.",
+      "page": 141
+    },
+    {
+      "number": 24,
+      "title": "La maison de Douvres",
+      "summary": "Anthony se rend à Douvres et pénètre dans une maison où deux hommes montent la garde. À l’étage, il découvre un prisonnier ligoté et blessé. Hiram Fish, qui a pris le même train, le surprend et le tient en joue.",
+      "page": 147
+    },
+    {
+      "number": 25,
+      "title": "Virginie s’en va",
+      "summary": "À Chimneys, le prétendu Lemoine désigne Anthony comme le roi Victor. Virginie défend Anthony malgré le départ inexpliqué de celui-ci. Elle reçoit ensuite un message, se prépare précipitamment et quitte le manoir de nuit pour prendre une voiture qui l’attend.",
+      "page": 150
+    },
+    {
+      "number": 26,
+      "title": "Le 13 octobre",
+      "summary": "Anthony rencontre Isaacstein le matin du 13 octobre et évoque un successeur possible au prince Michel. Il fait en sorte que le financier et les représentants herzoslovaques assistent à une réunion le soir même à Chimneys.",
+      "page": 156
+    },
+    {
+      "number": 27,
+      "title": "Le 13 octobre (suite)",
+      "summary": "Anthony réunit les intéressés dans la salle du Conseil et laisse le Français soutenir son accusation. Il attire ensuite les témoins vers la bibliothèque. Une lutte éclate entre Boris et la gouvernante, et le revolver de celle-ci part. Boris affirme qu’elle avait tué son maître.",
+      "page": 159
+    },
+    {
+      "number": 28,
+      "title": "Le roi Victor",
+      "summary": "Anthony explique que la femme morte avait pris la place de la véritable Mlle Brun. Il fait paraître le vrai Lemoine, découvert à Douvres, et démasque le roi Victor, qui avait usurpé l’identité du policier. Hiram Fish l’arrête au moment où il tente de s’enfuir par la fenêtre.",
+      "page": 165
+    },
+    {
+      "number": 29,
+      "title": "Les pétroles rentrent en scène",
+      "summary": "Anthony explique comment la fausse piste du livre de Richmond a servi à piéger les imposteurs. Les rubans et le message codé désignent en fait un rosier rouge de variété Richmond. Il révèle aux négociateurs sa propre identité, celle du prince Nicolas, et annonce qu’il a épousé Virginie le matin même.",
+      "page": 169
+    },
+    {
+      "number": 30,
+      "title": "Le nouveau métier d’Anthony",
+      "summary": "Battle et Anthony reviennent sur la véritable identité de la fausse gouvernante, la reine Varaga. Anthony envoie Boris chercher les Mémoires chez l’éditeur, retrouve Jimmy et rejoint Virginie, avec qui il envisage désormais de régner en Herzoslovaquie.",
+      "page": 174
+    },
+    {
+      "number": 31,
+      "title": "Plus de secrets à Chimneys",
+      "summary": "Le diamant est récupéré sous le rosier. Caterham cherche à échapper aux prolongements de l’affaire, tandis que le discours de Lomax présente le mariage, la restitution du joyau et les concessions pétrolières comme les bases d’un rapprochement entre les deux pays.",
+      "page": 179
+    }
+  ]
+}
