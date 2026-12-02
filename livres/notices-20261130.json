@@ -2824,5 +2824,208 @@
     "pendingPdf": true,
     "plannedAccessLevel": 1,
     "pdfSha256": "5f2f5d0e802623313de0901c2cef8dc11e18ff4bc9f4f3c54ec8e10a505726ec"
+  },
+  {
+    "id": "dec2026-stephen-king-22-11-63",
+    "title": "22/11/63",
+    "author": "Stephen King",
+    "genre": "fiction",
+    "sub": 1,
+    "shelves": [
+      {
+        "genre": "fiction",
+        "sub": "4"
+      },
+      {
+        "genre": "fiction",
+        "sub": "2"
+      }
+    ],
+    "summary": "Dans la réserve d’un restaurant du Maine, le professeur Jake Epping découvre un passage qui le ramène en 1958. Son ami Al lui demande d’empêcher l’assassinat de John F. Kennedy. Sous un autre nom, Jake suit la trace de Lee Harvey Oswald au Texas et s’attache à Sadie, une bibliothécaire. À mesure que le 22 novembre 1963 approche, les conséquences imprévues de ses interventions le forcent à choisir entre la mission d’Al et la vie qu’il s’est construite dans le passé.",
+    "presentation": "Dans la réserve d’un restaurant du Maine, le professeur Jake Epping découvre un passage qui le ramène en 1958. Son ami Al lui demande d’empêcher l’assassinat de John F. Kennedy. Sous un autre nom, Jake suit la trace de Lee Harvey Oswald au Texas et s’attache à Sadie, une bibliothécaire. À mesure que le 22 novembre 1963 approche, les conséquences imprévues de ses interventions le forcent à choisir entre la mission d’Al et la vie qu’il s’est construite dans le passé.",
+    "pdfPages": 993,
+    "edition": {
+      "publisher": "Albin Michel",
+      "year": "2013",
+      "isbn": "9782226246943",
+      "language": "Français"
+    },
+    "chapterUnit": "Chapitres",
+    "chapters": [
+      {
+        "title": "Chapitre 1",
+        "page": 14,
+        "summary": "Jake Epping assiste à la remise de diplôme de Harry Dunning, son élève adulte. Plus tard, Al Templeton le convoque dans son restaurant. Vieilli et gravement malade du jour au lendemain, Al lui demande de descendre dans sa réserve."
+      },
+      {
+        "title": "Chapitre 2",
+        "page": 37,
+        "summary": "Au pied des marches, Jake retrouve Lisbon Falls en septembre 1958. Un homme au carton jaune l’interpelle et Jake explore la ville avant de revenir vers Al. Deux minutes seulement se sont écoulées dans le présent."
+      },
+      {
+        "title": "Chapitre 3",
+        "page": 64,
+        "summary": "Chez Al, Jake découvre les notes sur Lee Harvey Oswald et le projet d’empêcher la mort de Kennedy. Al lui raconte comment il avait évité à Carolyn Poulin un accident de chasse. Le passage de Jake a effacé cette intervention."
+      },
+      {
+        "title": "Chapitre 4",
+        "page": 95,
+        "summary": "En relisant le devoir de Harry, Jake repense au massacre de sa famille à Halloween 1958. Il choisit cette tragédie pour éprouver ce que le passé permet de changer. Al lui remet l’argent et les renseignements dont il aura besoin."
+      },
+      {
+        "title": "Chapitre 5",
+        "page": 117,
+        "summary": "De retour à Lisbon Falls en 1958, Jake constate que la rencontre avec l’homme au carton se répète avec de petites variations. Sous le nom de George Amberson, il se procure de quoi voyager et prépare son départ pour Derry."
+      },
+      {
+        "title": "Chapitre 6",
+        "page": 141,
+        "summary": "Jake arrive à Derry, dont l’atmosphère le met mal à l’aise. Beverly Marsh et Richie Tozier l’aident à trouver les Dunning. En voyant Harry enfant avec sa famille, Jake mesure ce que le récit de son élève ne lui avait jusque-là fait qu’imaginer."
+      },
+      {
+        "title": "Chapitre 7",
+        "page": 177,
+        "summary": "Jake observe Frank Dunning pendant plusieurs semaines. Le boucher est apprécié de ses clients, mais des témoignages éclairent ses accès de violence. Jake prend aussi note de ses habitudes, notamment de ses visites au cimetière."
+      },
+      {
+        "title": "Chapitre 8",
+        "page": 208,
+        "summary": "Malade le soir d’Halloween, Jake est retardé par Bill Turcotte, qui a ses propres raisons d’en vouloir à Frank. Ils finissent par intervenir chez les Dunning, mais arrivent trop tard pour Tugga. Jake, blessé, regagne le passage."
+      },
+      {
+        "title": "Chapitre 9",
+        "page": 261,
+        "summary": "Jake retrouve Al et vérifie le nouveau destin des Dunning. Harry a survécu à Halloween, mais il est mort au Vietnam. Après la mort d’Al, Jake reprend sa route vers 1958 et retrouve l’homme au carton, désormais noir."
+      },
+      {
+        "title": "Chapitre 10",
+        "page": 284,
+        "summary": "Jake renfloue sa réserve d’argent grâce à un pari et repasse par Derry. Il retrouve Frank au cimetière de Longview et intervient avant Halloween, avec l’espoir de sauver aussi Tugga. Il quitte ensuite la ville."
+      },
+      {
+        "title": "Chapitre 11",
+        "page": 310,
+        "summary": "En route vers le sud, Jake décide de reprendre l’intervention d’Al. Il se rend chez les Cullum et occupe le père de Carolyn au cribbage pendant l’après-midi où celui-ci devait partir chasser avec sa fille."
+      },
+      {
+        "title": "Chapitre 12",
+        "page": 322,
+        "summary": "Après un séjour en Floride, Jake gagne le Texas et examine les lieux associés à la jeunesse d’Oswald. Les quartiers et les maisons où ce dernier a vécu lui inspirent une compassion qu’il n’éprouvait pas pour Frank Dunning."
+      },
+      {
+        "title": "Chapitre 13",
+        "page": 365,
+        "summary": "À Jodie, Jake enseigne et monte une pièce avec ses élèves. Il rencontre Sadie Dunhill lors d’une réception scolaire. L’apparition du mot « Jimla » dans ce nouvel entourage fait ressurgir le souvenir de l’homme au carton."
+      },
+      {
+        "title": "Chapitre 14",
+        "page": 407,
+        "summary": "Le lycée rend hommage à Mimi. Jake prépare ses repérages en vue du retour d’Oswald et, à un bal, partage une danse avec Sadie. Il s’attache de plus en plus à la vie qu’il s’est construite à Jodie."
+      },
+      {
+        "title": "Chapitre 15",
+        "page": 436,
+        "summary": "Sadie parle à Jake de son mariage avec Johnny, de ses obsessions et de ce qu’elle a vécu avec lui. Leur intimité grandit, tandis que Jake mesure combien son nom d’emprunt et son passé inventé compliquent leur avenir."
+      },
+      {
+        "title": "Chapitre 16",
+        "page": 472,
+        "summary": "Après les fêtes, Jake s’investit dans un spectacle à Jodie. Ses proches commencent à s’interroger sur lui. Une chanson des Rolling Stones, qu’il connaît d’une autre époque, laisse à Sadie un indice qu’il a du mal à expliquer."
+      },
+      {
+        "title": "Chapitre 17",
+        "page": 500,
+        "summary": "Ellen Dockerty annonce à Jake que les établissements de son dossier ne le connaissent pas. Il se rapproche des Oswald à Fort Worth, observe Lee avec Marina et leur fille June, et cherche du matériel pour mieux entendre leurs conversations."
+      },
+      {
+        "title": "Chapitre 18",
+        "page": 533,
+        "summary": "Jake écrit à Sadie, partie à Reno pour son divorce. En poursuivant sa surveillance, il voit les violences que Lee inflige à Marina. Certains détails du voisinage lui rappellent Derry et renforcent son impression que les événements se répondent."
+      },
+      {
+        "title": "Chapitre 19",
+        "page": 571,
+        "summary": "George de Mohrenschildt entre dans l’entourage des Oswald. Sur fond de crise des missiles de Cuba, Jake retrouve Sadie et sait que la guerre nucléaire qu’elle redoute peut être évitée. Leur rapprochement lui donne une raison de plus de tenir à cette époque."
+      },
+      {
+        "title": "Chapitre 20",
+        "page": 608,
+        "summary": "Réconciliés, Jake et Sadie reprennent leur relation. Jake surveille les déplacements de Marina et découvre qu’elle est de nouveau enceinte, un détail absent des notes d’Al qui rend le sort de la famille plus concret pour lui."
+      },
+      {
+        "title": "Chapitre 21",
+        "page": 627,
+        "summary": "Les Oswald emménagent au-dessus de Jake. Il suit les préparatifs de Lee et repère la maison du général Walker. À l’approche du 10 avril, il songe autant au risque de se tromper sur Oswald qu’à celui de perdre Sadie en recommençant."
+      },
+      {
+        "title": "Chapitre 22",
+        "page": 650,
+        "summary": "Le soir où Jake voulait surveiller la tentative contre Walker, Johnny Clayton retient Sadie chez elle. Jake appelle Deke et se rend sur place. Johnny blesse gravement Sadie, puis se tue devant eux."
+      },
+      {
+        "title": "Chapitre 23",
+        "page": 670,
+        "summary": "Walker a survécu, mais Jake n’a pas pu établir qui se trouvait sur les lieux du tir. Il reste auprès de Sadie pendant son rétablissement, alors que Lee part à La Nouvelle-Orléans, et renonce à le suivre immédiatement."
+      },
+      {
+        "title": "Chapitre 24",
+        "page": 702,
+        "summary": "Les élèves reprennent l’idée du Jodie Jamboree pour financer les soins de Sadie. Elle remercie publiquement Jake. De son côté, il utilise sa connaissance des résultats sportifs pour tenter de réunir davantage d’argent."
+      },
+      {
+        "title": "Chapitre 25",
+        "page": 735,
+        "summary": "Sadie doit subir une opération. Jake fait pression sur de Mohrenschildt pour qu’il cesse de fréquenter Oswald. Ses paris le rattrapent ensuite : il est passé à tabac et sa voiture est volée."
+      },
+      {
+        "title": "Chapitre 26",
+        "page": 781,
+        "summary": "Pendant plusieurs semaines, Jake peine à retrouver ses souvenirs. Sadie et Deke l’accompagnent dans sa convalescence et l’aident à chercher le nom et les indices qui lui permettraient de reprendre sa mission avant le 22 novembre."
+      },
+      {
+        "title": "Chapitre 27",
+        "page": 802,
+        "summary": "À quelques jours de la visite de Kennedy, Jake retrouve des éléments décisifs de sa mémoire et écrit à Sadie pour l’éloigner du danger. Le matin du 22 novembre, elle le retrouve quand même à Dallas."
+      },
+      {
+        "title": "Chapitre 28",
+        "page": 832,
+        "summary": "Jake et Sadie affrontent une suite de contretemps pour gagner le dépôt de livres scolaires. Leur intervention empêche Oswald de tuer Kennedy. Sadie est mortellement blessée."
+      },
+      {
+        "title": "Chapitre 29",
+        "page": 873,
+        "summary": "Jake est interrogé par la police et reçoit un appel de Kennedy. Il quitte le Texas en deuil. Une tornade détruit des maisons familières de Jodie, premier signe des bouleversements qui suivent son intervention."
+      },
+      {
+        "title": "Chapitre 30",
+        "page": 914,
+        "summary": "De retour à Lisbon Falls, Jake rencontre le gardien au carton vert. Il apprend que ses passages ont superposé des versions de la réalité et découvre un présent profondément transformé. Il retrouve Harry dans ce nouveau monde."
+      },
+      {
+        "title": "Chapitre 31",
+        "page": 939,
+        "summary": "Harry raconte à Jake l’histoire de ce monde, marqué par les guerres et les séismes. Jake retourne par le passage et renonce à refaire ses interventions, y compris à la vie qu’il avait construite avec Sadie."
+      }
+    ],
+    "publishedAt": "2026-12-02T20:05:38Z",
+    "pendingPdf": true,
+    "plannedAccessLevel": 2,
+    "cover": "images/couvertures/dec2026-hd/stephen-king-22-11-63.webp",
+    "pdfSha256": "e4105a882dce119866f3e27f1896128c1345b72e49e87e1dbd892093ae02723f",
+    "review_links": [
+      "https://actu-litteraire.fr/livres/22-11-63",
+      "https://bookmarks.reviews/reviews/all/112263/"
+    ],
+    "faq": [
+      {
+        "question": "Quand et où commence le voyage de Jake ?",
+        "answer": "Le passage débouche à Lisbon Falls, dans le Maine, en septembre 1958."
+      },
+      {
+        "question": "Est-ce un roman historique ?",
+        "answer": "C’est une uchronie : Stephen King s’appuie sur des personnages et événements réels pour imaginer ce qui se passerait si Jake pouvait modifier le passé."
+      }
+    ]
   }
 ]
