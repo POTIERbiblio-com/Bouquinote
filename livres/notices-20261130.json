@@ -5107,5 +5107,233 @@
     ],
     "publishedAt": "2026-12-02T21:00:00Z",
     "plannedAccessLevel": 0
+  },
+  {
+    "id": "agatha-christie-homme-complet-marron",
+    "title": "L’Homme au complet marron",
+    "author": "Agatha Christie",
+    "genre": "fiction",
+    "sub": 2,
+    "shelves": [
+      {
+        "genre": "fiction",
+        "sub": "4"
+      },
+      {
+        "genre": "fiction",
+        "sub": "10"
+      }
+    ],
+    "cover": "livres/agatha-christie-homme-complet-marron/couverture.jpg",
+    "pdf_path": "livres/agatha-christie-homme-complet-marron/livre.pdf",
+    "pdfPages": 200,
+    "presentation": "Un homme meurt dans le métro de Londres. Un second, en complet marron, disparaît après s’être penché sur le corps. Anne Beddingfeld se saisit du seul indice qu’il a laissé tomber et décide de mener sa propre enquête.",
+    "summary": "Lorsque la mort d’un inconnu dans le métro semble liée au meurtre d’une femme dans une villa de Marlow, Anne Beddingfeld mise son héritage sur un billet pour l’Afrique du Sud. À bord du Kilmorden Castle, elle trouve une alliée en Suzanne Blair et découvre que plusieurs passagers convoitent la même cabine. Un vol de diamants et un réseau dirigé par un homme surnommé le « colonel » se dessinent derrière les deux morts. Le récit d’Anne alterne avec le journal de sir Eustace Pedler, dont les observations éclairent certains indices et en brouillent d’autres.",
+    "edition": {
+      "publisher": "Le Masque",
+      "original": "1924",
+      "translator": "Juliette Pary",
+      "language": "Français"
+    },
+    "chapterUnit": "Chapitres",
+    "chapters": [
+      {
+        "title": "Prologue",
+        "page": 3,
+        "summary": "À Paris, Nadine apprend que le « colonel », pour qui elle a participé à un vol de diamants, veut se retirer. Elle révèle au comte Serge Pavlovitch qu’elle a gardé plusieurs pierres et compte s’en servir pour négocier avec son ancien chef."
+      },
+      {
+        "title": "Chapitre 1",
+        "page": 9,
+        "summary": "Anne Beddingfeld rappelle son enfance auprès d’un père préhistorien, avec les feuilletons d’aventure pour seul dépaysement. La mort soudaine de son père l’oblige à décider de ce qu’elle fera de sa liberté et de son maigre héritage."
+      },
+      {
+        "title": "Chapitre 2",
+        "page": 15,
+        "summary": "L’avocat de la famille propose d’accueillir Anne à Londres. Elle quitte son village et s’installe chez les Flemming, persuadée que ce départ lui offrira enfin l’occasion de vivre une aventure."
+      },
+      {
+        "title": "Chapitre 3",
+        "page": 21,
+        "summary": "Dans le métro londonien, un inconnu recule de frayeur et tombe sur les rails. Anne observe un homme en complet marron qui se présente comme médecin, puis ramasse un billet qu’il a laissé tomber. Un article sur un meurtre à Marlow relance son intérêt pour l’accident."
+      },
+      {
+        "title": "Chapitre 4",
+        "page": 26,
+        "summary": "Une inconnue a été étranglée dans la villa du Moulin, une maison à louer qui appartient à sir Eustace Pedler. Anne expose à la police les ressemblances entre le signalement du suspect et l’homme qu’elle a vu au métro. L’inspecteur accueille ses déductions avec scepticisme."
+      },
+      {
+        "title": "Chapitre 5",
+        "page": 31,
+        "summary": "Anne obtient un entretien avec lord Nasby, propriétaire du Budget Quotidien. Elle lui propose d’enquêter pour son journal et attise sa curiosité en gardant pour elle une partie de ce qu’elle a découvert."
+      },
+      {
+        "title": "Chapitre 6",
+        "page": 35,
+        "summary": "Anne se fait passer pour une cliente de l’agence de location et obtient les clés de la villa. Elle reconstitue le rendez-vous probable entre les deux victimes avant d’entrer dans la maison."
+      },
+      {
+        "title": "Chapitre 7",
+        "page": 41,
+        "summary": "Dans une chambre de la villa, Anne trouve un rouleau de pellicules qui sent la naphtaline. En réexaminant les chiffres du billet, elle les rapproche du départ du Kilmorden Castle et dépense tout son héritage pour embarquer."
+      },
+      {
+        "title": "Chapitre 8",
+        "page": 44,
+        "summary": "Dans son journal, sir Eustace raconte les ennuis causés par le meurtre et la mission que lui confie Milray avant son départ. Un inconnu qui paraît connaître cette mission se présente à lui et se fait engager sous le nom de Harry Rayburn."
+      },
+      {
+        "title": "Chapitre 9",
+        "page": 50,
+        "summary": "À bord, Anne fait la connaissance de Suzanne Blair et du colonel Race. L’intérêt que plusieurs passagers manifestent pour la cabine 17 l’amène à relire le billet comme une consigne de lieu et de date."
+      },
+      {
+        "title": "Chapitre 10",
+        "page": 59,
+        "summary": "Le 22, un homme blessé fait irruption dans la cabine d’Anne. Elle le cache et nettoie les traces de sang avant de le laisser repartir, malgré sa méfiance et les recherches menées dans le couloir."
+      },
+      {
+        "title": "Chapitre 11",
+        "page": 63,
+        "summary": "Anne passe en revue les passagers qui ont insisté pour obtenir sa cabine. La réaction du révérend Chichester à un billet tombé par terre et les propos embarrassés de Pagett sur Florence lui donnent deux pistes à explorer."
+      },
+      {
+        "title": "Chapitre 12",
+        "page": 68,
+        "summary": "Sir Eustace raconte ses observations sur les passagers et invite Suzanne Blair et le colonel Race à dîner. Les allusions de Pagett à Rayburn et sa gêne lorsqu’on évoque l’Italie éveillent à leur tour la curiosité de son employeur."
+      },
+      {
+        "title": "Chapitre 13",
+        "page": 72,
+        "summary": "Pendant le bal masqué, Race raconte l’affaire des diamants De Beer et le soupçon qui a pesé sur deux jeunes hommes, Lucas et Eardsley. Rayburn est bouleversé par ce récit. Race révèle qu’il est l’héritier de sir Laurence Eardsley."
+      },
+      {
+        "title": "Chapitre 14",
+        "page": 76,
+        "summary": "Après le bal, Anne confie son enquête à Suzanne. En apprenant que la cabine 17 avait été réservée pour Nadine sous le nom de Mrs Grey, elles relient la danseuse au meurtre de Marlow. Elles ouvrent un rouleau et y découvrent des diamants."
+      },
+      {
+        "title": "Chapitre 15",
+        "page": 82,
+        "summary": "Anne et Suzanne comparent leurs hypothèses sur les diamants et sur l’identité de l’homme au complet marron. Anne reconnaît que Rayburn correspond au signalement, tout en cherchant à comprendre ce qui le distingue de l’assassin."
+      },
+      {
+        "title": "Chapitre 16",
+        "page": 87,
+        "summary": "Anne tire au clair la livraison du rouleau et comprend que Pagett n’est jamais allé à Florence. Celui qui l’agresse sur le pont s’échappe lorsque Rayburn intervient. Dans l’obscurité, ils découvrent ensuite Pagett à terre."
+      },
+      {
+        "title": "Chapitre 17",
+        "page": 95,
+        "summary": "Au Cap, sir Eustace apprend que Milray ne lui a jamais envoyé de secrétaire. Rayburn a disparu et Pagett le soupçonne d’être l’homme en complet marron. Sir Eustace envisage de recruter Anne pour le voyage en Rhodésie."
+      },
+      {
+        "title": "Chapitre 18",
+        "page": 99,
+        "summary": "Rayburn met Anne en garde à l’arrivée au Cap. Elle part tout de même à Muizenberg à la suite d’une invitation qu’elle croit liée à son père et comprend trop tard qu’elle est tombée dans un piège."
+      },
+      {
+        "title": "Chapitre 19",
+        "page": 102,
+        "summary": "Retenue et ligotée à Muizenberg, Anne parvient à se libérer avec un éclat de verre. Elle cherche à rejoindre le paquebot pour vérifier la piste Chichester, mais arrive après son départ pour Durban."
+      },
+      {
+        "title": "Chapitre 20",
+        "page": 108,
+        "summary": "Anne retrouve Suzanne et lui raconte son enlèvement. Elles organisent la suite de l’enquête et laissent croire qu’Anne part seule pour Durban, ce qui lui permet de se soustraire à la surveillance de ses compagnons de voyage."
+      },
+      {
+        "title": "Chapitre 21",
+        "page": 115,
+        "summary": "Anne découvre qu’elle est suivie et voit son poursuivant parler à Pagett. Elle déjoue la filature et monte dans le train pour la Rhodésie, où elle surprend le groupe de sir Eustace et sa nouvelle secrétaire, miss Pettigrew."
+      },
+      {
+        "title": "Chapitre 22",
+        "page": 120,
+        "summary": "Dans son journal, sir Eustace décrit les préparatifs du trajet vers les chutes et les contrariétés du voyage. Les achats de Suzanne et d’Anne, qui collectionnent les animaux en bois à chaque arrêt, l’exaspèrent."
+      },
+      {
+        "title": "Chapitre 23",
+        "page": 124,
+        "summary": "Anne profite du trajet pour comparer ses soupçons avec Suzanne et se tient à proximité du groupe pour sa sécurité. Elle reprend aussi son rôle de correspondante en envoyant à lord Nasby une dépêche sur le voyage."
+      },
+      {
+        "title": "Chapitre 24",
+        "page": 127,
+        "summary": "Après Bulawayo, le groupe rejoint les chutes Victoria. Anne reçoit un billet qu’elle croit écrit par Rayburn et se rend au rendez-vous de nuit. Poursuivie dans l’obscurité, elle perd pied près des chutes."
+      },
+      {
+        "title": "Chapitre 25",
+        "page": 132,
+        "summary": "Anne reprend connaissance dans une maison sur une île du Zambèze, où Rayburn l’a mise à l’abri. En se remettant de sa chute, elle se rapproche de lui et lui annonce avoir découvert le nom de Harry Lucas."
+      },
+      {
+        "title": "Chapitre 26",
+        "page": 141,
+        "summary": "Rayburn raconte comment le vol de diamants a été imputé à deux amis qui avaient apporté leurs propres pierres à Kimberley. Il retrace le rôle de Carton et d’Anita Grunberg, alias Nadine, et explique pourquoi il les a suivis à Londres."
+      },
+      {
+        "title": "Chapitre 27",
+        "page": 148,
+        "summary": "Anne raconte à son tour son enquête et revient avec Harry sur les événements du métro. Des assaillants attaquent leur refuge. Après avoir riposté, le couple doit quitter l’île et se séparer pour poursuivre son enquête."
+      },
+      {
+        "title": "Chapitre 28",
+        "page": 155,
+        "summary": "Sir Eustace décrit la mobilisation qui suit la disparition d’Anne. Il cherche ensuite à écarter Pagett et organise le transport des animaux sculptés que Suzanne a achetés, dont la grande girafe."
+      },
+      {
+        "title": "Chapitre 29",
+        "page": 159,
+        "summary": "À Johannesburg, où la grève dégénère, sir Eustace apprend qu’Anne est saine et sauve. Race s’intéresse à une boutique que fréquente miss Pettigrew, soupçonnée de servir de rendez-vous à des membres d’une organisation clandestine."
+      },
+      {
+        "title": "Chapitre 30",
+        "page": 164,
+        "summary": "À Kimberley, Anne retrouve Suzanne et reparle avec elle du sort des diamants. En interrogeant Pagett sur sa présence à Marlow le soir du meurtre, elle obtient une explication inattendue. Un télégramme l’invite ensuite à Johannesburg."
+      },
+      {
+        "title": "Chapitre 31",
+        "page": 169,
+        "summary": "Pagett révèle à sir Eustace la raison familiale de ses voyages secrets à Marlow. Il lui apprend aussi que Rayburn a suivi miss Pettigrew dans une boutique de curiosités. Intrigué à son tour, sir Eustace entre dans l’arrière-boutique."
+      },
+      {
+        "title": "Chapitre 32",
+        "page": 174,
+        "summary": "Anne se rend au rendez-vous malgré le risque. Elle démasque Minks sous les identités de Chichester et de miss Pettigrew, puis confronte sir Eustace, qui reconnaît être le « colonel » et explique comment il a tenté de la tuer."
+      },
+      {
+        "title": "Chapitre 33",
+        "page": 185,
+        "summary": "Sir Eustace croit avoir détruit les diamants et marchande sa fuite. Race intervient avec ses hommes et fait témoigner Minks sur le rendez-vous de Nadine. Anne révèle alors que les véritables pierres sont toujours cachées dans la girafe de bois."
+      },
+      {
+        "title": "Chapitre 34",
+        "page": 191,
+        "summary": "Pendant que les combats se poursuivent, Race met Anne à l’abri et lui annonce que l’homme qu’elle aime est disculpé. Il révèle que Harry Lucas est mort à la guerre et que l’homme qui se présente sous ce nom est John Harold Eardsley."
+      },
+      {
+        "title": "Chapitre 35",
+        "page": 194,
+        "summary": "Anne et Harry retournent au Cap et récupèrent les pierres avec Suzanne. La perspective de l’héritage fait hésiter Harry, mais Anne préfère elle aussi retrouver l’île, où ils ont été heureux loin de la vie mondaine."
+      },
+      {
+        "title": "Chapitre 36",
+        "page": 198,
+        "summary": "Deux ans plus tard, Anne et Harry vivent toujours sur leur île. Une lettre de sir Eustace, désormais en Bolivie, accompagne le journal qu’il lui confie. Suzanne écrit à son tour pour les féliciter de la naissance de leur enfant."
+      }
+    ],
+    "review_links": [
+      "https://www.senscritique.com/livre/l_homme_au_complet_marron/critique/102612466",
+      "https://booknode.com/lhomme_au_complet_marron_055400/commentaires"
+    ],
+    "editorialBadge": "jaune",
+    "publishedAt": "2026-12-02T20:24:21Z",
+    "faq": [
+      {
+        "question": "Faut-il avoir lu un autre Agatha Christie pour suivre cette enquête ?",
+        "answer": "Non. L’enquête d’Anne Beddingfeld se lit indépendamment. Le colonel Race reparaît dans d’autres romans."
+      }
+    ]
   }
 ]
