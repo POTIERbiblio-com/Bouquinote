@@ -1603,7 +1603,7 @@
     "publishedAt": "2026-12-02T10:45:00Z",
     "pendingPdf": true,
     "plannedAccessLevel": 0,
-    "cover": "images/couvertures/dec2026/trois-intelligences.webp",
+    "cover": "images/couvertures/dec2026-hd/trois-intelligences.webp",
     "faq": [
       {
         "question": "De quels mondes Peter Deunov parle-t-il ?",
@@ -1799,7 +1799,7 @@
     "publishedAt": "2026-12-02T10:45:00Z",
     "pendingPdf": true,
     "plannedAccessLevel": 2,
-    "cover": "images/couvertures/dec2026/espionnage-mahl.webp",
+    "cover": "images/couvertures/dec2026-hd/espionnage-mahl.webp",
     "faq": [
       {
         "question": "S’agit-il d’un roman d’espionnage ?",
@@ -1881,7 +1881,7 @@
     "publishedAt": "2026-12-02T10:45:00Z",
     "pendingPdf": true,
     "plannedAccessLevel": 1,
-    "cover": "images/couvertures/dec2026/arretez-oublier.webp",
+    "cover": "images/couvertures/dec2026-hd/arretez-oublier.webp",
     "faq": [
       {
         "question": "Quelles sont les six étapes de la méthode ?",
@@ -1978,7 +1978,7 @@
     "publishedAt": "2026-12-02T10:45:00Z",
     "pendingPdf": true,
     "plannedAccessLevel": 2,
-    "cover": "images/couvertures/dec2026/services-secrets-france.webp",
+    "cover": "images/couvertures/dec2026-hd/services-secrets-france.webp",
     "faq": [
       {
         "question": "Quelle période couvre l’ouvrage ?",
@@ -2040,7 +2040,7 @@
     "publishedAt": "2026-12-02T10:45:00Z",
     "pendingPdf": true,
     "plannedAccessLevel": 1,
-    "cover": "images/couvertures/dec2026/personnalites-difficiles.webp",
+    "cover": "images/couvertures/dec2026-hd/personnalites-difficiles.webp",
     "faq": [
       {
         "question": "Quel est l’objectif de ce guide ?",
@@ -2118,7 +2118,7 @@
         "sub": "0"
       }
     ],
-    "cover": "images/couvertures/dec2026/science-ideologie.webp",
+    "cover": "images/couvertures/dec2026-hd/science-ideologie.webp",
     "faq": [
       {
         "question": "Le livre est-il un manuel de biologie ?",
@@ -2205,7 +2205,7 @@
     "publishedAt": "2026-12-02T10:45:00Z",
     "pendingPdf": true,
     "plannedAccessLevel": 0,
-    "cover": "images/couvertures/dec2026/communication-digitale.webp",
+    "cover": "images/couvertures/dec2026-hd/communication-digitale.webp",
     "faq": [
       {
         "question": "Quels domaines du marketing digital sont étudiés ?",
@@ -2274,7 +2274,7 @@
     "publishedAt": "2026-12-02T10:45:00Z",
     "pendingPdf": true,
     "plannedAccessLevel": 0,
-    "cover": "images/couvertures/dec2026/sexisme-affaire-hommes.webp",
+    "cover": "images/couvertures/dec2026-hd/sexisme-affaire-hommes.webp",
     "faq": [
       {
         "question": "Quelle question centrale l’autrice pose-t-elle ?",
@@ -2393,7 +2393,7 @@
     "publishedAt": "2026-12-02T10:45:00Z",
     "pendingPdf": true,
     "plannedAccessLevel": 2,
-    "cover": "images/couvertures/dec2026/manipuler-seduire.webp",
+    "cover": "images/couvertures/dec2026-hd/manipuler-seduire.webp",
     "faq": [
       {
         "question": "De quel domaine relève l’ouvrage ?",
@@ -2542,10 +2542,20 @@
     "publishedAt": "2026-12-02",
     "pendingPdf": true,
     "plannedAccessLevel": 2,
-    "cover": "images/couvertures/dec2026/livre-inexplicable.webp",
+    "cover": "images/couvertures/dec2026-hd/livre-inexplicable.webp",
     "pdfSha256": "0e6c1b3392f9685db46b470548390c4927c3b7382498263f49d89731afa1eedc",
     "review_links": [
       "https://www.critiqueslibres.com/livre/60492-le-livre-de-l-inexplicable-bergier-jacques-le-groupe-info"
+    ],
+    "faq": [
+      {
+        "question": "Qui a écrit les dossiers du recueil ?",
+        "answer": "Jacques Bergier a choisi et présenté des textes du groupe INFO et y a ajouté des dossiers européens. Cette édition est une adaptation de Georges H. Gallet."
+      },
+      {
+        "question": "Dans quel ordre les sujets sont-ils présentés ?",
+        "answer": "Le recueil commence par les civilisations disparues, puis aborde les phénomènes associés aux extraterrestres et les créatures inhabituelles. La dernière partie réunit des phénomènes fortéens, dont le dossier de Borley."
+      }
     ]
   }
 ]
