@@ -2,7 +2,17 @@
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Import des livres · Bouquinote</title><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/carnet-pastel.css"><link rel="stylesheet" href="css/admin-editorial.css"><link rel="stylesheet" href="css/publication-simple.css"></head>
 <body class="atelier-page"><header class="site-header"><a class="brand" href="index.html">Bouquinote</a><nav class="site-nav"><a href="publier-livre.html">Publier un livre</a><a href="mes-livres.html">Catalogue</a></nav></header>
 <main class="ae-shell"><h1>Importer les livres préparés</h1><p id="status" role="status">Vérification du compte…</p>
-<section id="batch" class="panel" hidden><p>Choisis le dossier ZIP Bouquinote_10_livres.zip. Les PDF sont envoyés dans le stockage protégé, puis les fiches sont publiées avec leurs couvertures et leurs résumés.</p><label>Archive ZIP <input type="file" id="archive" accept=".zip,application/zip"></label><p id="preview" role="status"></p><div id="rows"></div><label><input id="rights" type="checkbox"> Je confirme que je dispose des droits de diffusion des PDF et couvertures sélectionnés.</label><p><button id="go" class="btn" disabled>Publier les livres sélectionnés</button></p><p id="progress" role="status" aria-live="polite"></p><p><a href="mes-livres.html">Voir le catalogue</a></p></section></main>
+<section id="batch" class="panel" hidden><p>Choisis le dossier ZIP Bouquinote_10_livres.zip. Les PDF sont envoyés dans le stockage protégé, puis les fiches sont publiées avec leurs couvertures et leurs résumés.</p><label>Archive ZIP <input type="file" id="archive" accept=".zip,application/zip"></label><p id="preview" role="status"></p><div id="rows"></div><label><input id="rights" type="checkbox"> Je confirme que je dispose des droits de diffusion des PDF et couvertures sélectionnés.</label><p><button id="go" class="btn" disabled>Publier les livres sélectionnés</button></p><p id="progress" role="status" aria-live="polite"></p><p><a href="mes-livres.html">Voir le catalogue</a></p></section><section id="attach-batch" class="panel" hidden>
+<h2>Rattacher les PDF aux fiches existantes</h2><p id="attach-session" role="status"></p>
+<label>PDF à rattacher <input type="file" id="attach-pdfs" accept=".pdf,application/pdf" multiple></label>
+<p id="attach-selection" role="status"></p>
+<div id="attach-rows"></div>
+<label><input id="attach-rights" type="checkbox"> Je confirme que je dispose des droits de diffusion des PDF sélectionnés.</label>
+<p><button id="attach-go" class="btn" disabled>Rattacher les PDF au catalogue</button></p>
+<p id="attach-progress" role="status" aria-live="polite"></p>
+<p><a href="mes-livres.html">Voir le catalogue</a></p>
+</section>
+</main>
 <script type="module">
 import {watchAdministration} from './js/admin-session.js';
 import {auth,requestService} from './js/request-service.js';
@@ -99,4 +109,4 @@ $('go').onclick=async()=>{
  }catch(e){$('progress').textContent=e.message;}
  finally{busy=false;$('archive').disabled=false;$('rights').disabled=false;refresh();}
 };
-</script></body></html>
+</script><script type="module" src="js/import-livres-decembre.js"></script></body></html>

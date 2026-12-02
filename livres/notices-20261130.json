@@ -1585,8 +1585,7 @@
       "publisher": "Fondation Essénia",
       "year": "2012",
       "isbn": "9782923947853",
-      "language": "Français",
-      "note": "Extrait incomplet : le fichier transmis ne contient que les deux premiers chapitres."
+      "language": "Français"
     },
     "chapterUnit": "Chapitres et sections",
     "chapters": [
@@ -1614,7 +1613,9 @@
         "question": "Le document disponible correspond-il à l’intégralité de l’ouvrage ?",
         "answer": "Non : le document transmis comporte 69 pages et le sommaire annonce neuf chapitres. Seuls les deux premiers chapitres sont complets."
       }
-    ]
+    ],
+    "pdfSha256": "d76b4d78daab49075377521d387fb60a715dfa58a2604507d8726c2427ffc5c0",
+    "pdfExcerpt": true
   },
   {
     "id": "dec2026-espionnage-mahl",
@@ -1630,7 +1631,7 @@
       "year": "2010",
       "isbn": "9782360260058",
       "language": "Français",
-      "note": "PDF en attente de transfert dans le stockage sécurisé."
+      "translator": "Pierrick Roullet"
     },
     "chapterUnit": "Chapitres et sections",
     "chapters": [
@@ -1797,7 +1798,7 @@
     ],
     "publishedAt": "2026-12-02T10:45:00Z",
     "pendingPdf": true,
-    "plannedAccessLevel": 0,
+    "plannedAccessLevel": 2,
     "cover": "images/couvertures/dec2026/espionnage-mahl.webp",
     "faq": [
       {
@@ -1808,6 +1809,10 @@
         "question": "Quels services sont abordés ?",
         "answer": "Le titre mentionne notamment la CIA, le MI6, le KGB, le SDECE, l’OSS et la Stasi. Le livre aborde aussi les organisations qui les ont précédés."
       }
+    ],
+    "pdfSha256": "3e2d95de02961562008e613dd6d5785288780569490d350a5ae3cc736fecc0c4",
+    "review_links": [
+      "https://fr.shopping.rakuten.com/offer/buy/110287053/espionnage-cia-mi6-kgb-sdece-oss-stasi-500-espions-celebres-couvertures-foireuses-embrouilles-improbables-moments-chauds-de-la-guerre-froide-et-autres-bizarreries-de-tom-mahl-livre.html"
     ]
   },
   {
@@ -1823,8 +1828,7 @@
       "publisher": "Eyrolles",
       "year": "2022",
       "isbn": "",
-      "language": "Français",
-      "note": "PDF en attente de transfert dans le stockage sécurisé."
+      "language": "Français"
     },
     "chapterUnit": "Chapitres et sections",
     "chapters": [
@@ -1887,6 +1891,10 @@
         "question": "Pourquoi l’auteur parle-t-il d’un second cerveau numérique ?",
         "answer": "Il propose d’externaliser la conservation et l’organisation des connaissances pour pouvoir retrouver, relier et réutiliser ses idées."
       }
+    ],
+    "pdfSha256": "e066d4fed36164fd91db1d743d5ea588be19a261b1b0fdc90350337b6897409c",
+    "review_links": [
+      "https://lelivroblog.fr/2022/07/11/eliott-meunier-arretez-doublier-ce-que-vous-lisez/"
     ]
   },
   {
@@ -1901,9 +1909,8 @@
     "edition": {
       "publisher": "CNRS Éditions",
       "year": "2014",
-      "isbn": "",
-      "language": "Français",
-      "note": "PDF en attente de transfert dans le stockage sécurisé."
+      "isbn": "9782271080387",
+      "language": "Français"
     },
     "chapterUnit": "Chapitres et sections",
     "chapters": [
@@ -1970,7 +1977,7 @@
     ],
     "publishedAt": "2026-12-02T10:45:00Z",
     "pendingPdf": true,
-    "plannedAccessLevel": 0,
+    "plannedAccessLevel": 2,
     "cover": "images/couvertures/dec2026/services-secrets-france.webp",
     "faq": [
       {
@@ -1981,6 +1988,10 @@
         "question": "Quelle est l’approche de Gérald Arboit ?",
         "answer": "Une approche historique et institutionnelle fondée notamment sur des archives, qui examine la coordination des services, leur professionnalisation et l’évolution des missions."
       }
+    ],
+    "pdfSha256": "30b2efbdeaf65011ff8998ba76579986266f725b972ec88c364c8a32da4c3ef8",
+    "review_links": [
+      "https://www.irsem.fr/storage/file_manager_files/2025/03/lettre-irsem-n5-2015.pdf#page=32"
     ]
   },
   {
@@ -1996,8 +2007,7 @@
       "publisher": "Eyrolles",
       "year": "2012",
       "isbn": "9782212554595",
-      "language": "Français",
-      "note": "PDF en attente de transfert dans le stockage sécurisé."
+      "language": "Français"
     },
     "chapterUnit": "Chapitres et sections",
     "chapters": [
@@ -2040,6 +2050,10 @@
         "question": "Le livre recommande-t-il toujours de confronter la personne ?",
         "answer": "Non. Il distingue plusieurs stratégies, dont composer avec elle, l’éviter ou défendre ses intérêts selon la situation."
       }
+    ],
+    "pdfSha256": "cb7bb18ff93d2d8676bdd4f36795e7c2d5d01a377b6d84c8cb200d92d75c0a5f",
+    "review_links": [
+      "https://atlantico.fr/article/decryptage/les-cons--pensez-a-prendre-de-la-distance-pour-mieux-les-comprendre--bruno-adler"
     ]
   },
   {
@@ -2055,8 +2069,7 @@
       "publisher": "Quæ",
       "year": "2010",
       "isbn": "9782759208821",
-      "language": "Français",
-      "note": "PDF en attente de transfert dans le stockage sécurisé."
+      "language": "Français"
     },
     "chapterUnit": "Chapitres et sections",
     "chapters": [
@@ -2115,6 +2128,10 @@
         "question": "D’où vient ce texte ?",
         "answer": "Il est issu de conférences-débats données en décembre 2008 dans le cadre du groupe Sciences en questions. L’édition fournie date de 2010."
       }
+    ],
+    "pdfSha256": "a54f86f2bbe6a8279a6d2fbc74c27fb90dfe5f0c7289be6850b48a0e03589b02",
+    "review_links": [
+      "https://www.persee.fr/doc/revec_0249-7395_2012_num_67_1_1628_t11_0128_0000_2"
     ]
   },
   {
@@ -2130,8 +2147,7 @@
       "publisher": "Eyrolles",
       "year": "2013",
       "isbn": "9782212555639",
-      "language": "Français",
-      "note": "PDF en attente de transfert dans le stockage sécurisé."
+      "language": "Français"
     },
     "chapterUnit": "Chapitres et sections",
     "chapters": [
@@ -2199,7 +2215,8 @@
         "question": "Les conseils techniques sont-ils tous actuels ?",
         "answer": "L’édition date de 2013. Les principes généraux peuvent rester utiles, mais les outils, plateformes et règles de référencement doivent être vérifiés avant application."
       }
-    ]
+    ],
+    "pdfSha256": "8dba79f24b7009333f38d87d8317a17cf10069776d720ddf704d09b2b363548d"
   },
   {
     "id": "dec2026-sexisme-affaire-hommes",
@@ -2214,8 +2231,7 @@
       "publisher": "Libertalia",
       "year": "2020",
       "isbn": "",
-      "language": "Français",
-      "note": "PDF en attente de transfert dans le stockage sécurisé."
+      "language": "Français"
     },
     "chapterUnit": "Chapitres et sections",
     "chapters": [
@@ -2268,7 +2284,8 @@
         "question": "L’essai s’intéresse-t-il uniquement aux violences subies par les femmes ?",
         "answer": "Non. Il examine également les violences entre hommes, les prises de risque et certaines formes de souffrance masculine, dans une perspective féministe."
       }
-    ]
+    ],
+    "pdfSha256": "80a15c63a8128e035af9f6afd93effa3a8361b5dd6756b43381c346f3b46775f"
   },
   {
     "id": "dec2026-manipuler-seduire",
@@ -2283,8 +2300,7 @@
       "publisher": "Flammarion – Champs",
       "year": "2022",
       "isbn": "9782080242211",
-      "language": "Français",
-      "note": "PDF en attente de transfert dans le stockage sécurisé."
+      "language": "Français"
     },
     "chapterUnit": "Chapitres et sections",
     "chapters": [
@@ -2387,6 +2403,149 @@
         "question": "Les résultats décrits fonctionnent-ils dans toutes les situations ?",
         "answer": "Non. Les effets rapportés dépendent des conditions d’étude et ne permettent pas de prédire avec certitude le comportement d’une personne."
       }
+    ],
+    "pdfSha256": "3ef47e18c8a0ad3bd38abfa71c65d61b06b9cd90f8a1d13a4d2e6135e13ef615"
+  },
+  {
+    "id": "dec2026-livre-inexplicable",
+    "title": "Le Livre de l’inexplicable",
+    "author": "Jacques Bergier et le groupe INFO",
+    "genre": "spiritualites",
+    "sub": 3,
+    "presentation": "Un recueil d’enquêtes et de récits insolites réunis par Jacques Bergier dans le sillage de Charles Fort.",
+    "summary": "Bergier réunit des textes du groupe INFO et des dossiers européens autour de quatre thèmes : les civilisations disparues, les phénomènes associés aux extraterrestres, les créatures inhabituelles et les phénomènes fortéens. Des figurines d’Acámbaro au présumé fantôme de Rosenheim, le recueil mêle témoignages, hypothèses et contre-enquêtes. Le dernier dossier, sur le presbytère de Borley, souligne le rôle de la mise en scène, de la crédulité et du contrôle des témoignages.",
+    "pdfPages": 221,
+    "edition": {
+      "publisher": "J’ai lu",
+      "language": "Français",
+      "collection": "L’Aventure mystérieuse",
+      "translator": "Adaptation de Georges H. Gallet"
+    },
+    "chapterUnit": "Dossier par dossier",
+    "chapters": [
+      {
+        "page": 2,
+        "title": "Préface",
+        "summary": "Bergier revient sur Charles Fort, qui dépouillait les revues à la recherche de faits rejetés ou mal expliqués. Il présente le groupe INFO et invite les lecteurs à signaler leurs propres observations."
+      },
+      {
+        "page": 10,
+        "title": "Les figurines d’Acámbaro",
+        "summary": "Ronald J. Willis passe en revue les découvertes attribuées à Waldemar Julsrud, notamment des figurines mexicaines qui semblent représenter des animaux préhistoriques. La discussion porte sur la provenance des pièces, leur datation et la possibilité d’une fabrication moderne."
+      },
+      {
+        "page": 25,
+        "title": "Les mystérieux mineurs de cuivre de l’Amérique du Nord",
+        "summary": "Les anciennes exploitations des Grands Lacs alimentent des conjectures sur le commerce et les contacts entre continents. Le dossier reprend les questions de Charles Fort sur le devenir du cuivre extrait."
+      },
+      {
+        "page": 26,
+        "title": "Un professeur va creuser le mystère des mines de cuivre",
+        "summary": "Un article de Clifford Simak présente une enquête sur le cuivre du lac Supérieur. Il expose la possibilité de comparer les impuretés des objets métalliques et des gisements pour éprouver l’hypothèse d’une circulation lointaine du métal."
+      },
+      {
+        "page": 30,
+        "title": "Des Phéniciens au Nouveau Monde ?",
+        "summary": "Le dossier rapproche des trouvailles de monnaies d’hypothèses de traversées anciennes. La diversité des pièces et la difficulté de reconstituer les circonstances des découvertes laissent leur provenance ouverte."
+      },
+      {
+        "page": 38,
+        "title": "L’objet de Coso",
+        "summary": "Ronald J. Willis raconte la découverte d’un objet dans une concrétion de Californie et rapporte les comparaisons que sa structure a suscitées. L’intérêt du cas tient à l’incertitude sur l’âge de la concrétion et l’identification de son contenu."
+      },
+      {
+        "page": 49,
+        "title": "Le mystérieux « puits en croissant de lune »",
+        "summary": "Antonin T. Horak raconte avoir découvert pendant la guerre une structure tapissée d’une matière dure dans une cavité tchécoslovaque. Le récit présente son exploration et les difficultés de vérifier sur place les observations rapportées."
+      },
+      {
+        "page": 63,
+        "title": "Les mystérieux cylindres en ciment de la Nouvelle-Calédonie",
+        "summary": "Le dossier décrit des cylindres associés à des tertres et confronte les caractéristiques matérielles à des hypothèses naturelles et humaines. L’auteur discute les mesures et datations disponibles pour cerner leur origine."
+      },
+      {
+        "page": 68,
+        "title": "Les Vikings atteignirent-ils la côte du Pacifique ?",
+        "summary": "Andrew E. Rothovius reprend l’hypothèse de voyages nordiques qui auraient dépassé les régions habituellement associées aux sagas. Il compare indices géographiques et récits de navigation dont l’interprétation reste discutée."
+      },
+      {
+        "page": 73,
+        "title": "Étranges lumières dans les colonies américaines de S. M. britannique au XVIIe siècle",
+        "summary": "Le dossier relève des lumières inhabituelles dans les chroniques coloniales, notamment en Nouvelle-Angleterre. Les auteurs rapprochent les descriptions anciennes de récits modernes d’objets aériens et examinent ce que permet la comparaison."
+      },
+      {
+        "page": 76,
+        "title": "Les mystères de l’ère des dirigeables",
+        "summary": "L’article rassemble des observations américaines de prétendus aéronefs de la fin du XIXe siècle. Les témoignages, les inventions présumées et l’affaire d’Aurora illustrent le rôle des journaux dans l’amplification des récits."
+      },
+      {
+        "page": 89,
+        "title": "Des objets mystérieux au fond de l’Atlantique",
+        "summary": "Des prises de vue sous-marines montrent des formes ou marques dont l’origine paraît incertaine aux auteurs. Le texte rapproche ces images d’autres relevés et considère des origines animales ou mécaniques."
+      },
+      {
+        "page": 93,
+        "title": "L’affaire du « papyrus Tulli »",
+        "summary": "Le dossier retrace la diffusion d’une traduction d’un texte égyptien qui aurait évoqué des disques de feu. La disponibilité du document, l’attribution de la traduction et le sens des termes constituent les principales objections à sa lecture ufologique."
+      },
+      {
+        "page": 99,
+        "title": "Le miracle de Robozer",
+        "summary": "Un ancien récit russe décrit un phénomène lumineux au-dessus d’un lac. Bergier examine les interprétations successives et évoque la possibilité d’employer le paléomagnétisme pour éprouver une hypothèse physique."
+      },
+      {
+        "page": 107,
+        "title": "Les traces de pas du diable, énigme non résolue",
+        "summary": "Le texte revient sur des pistes apparues dans la neige du Devon en 1855. La distance annoncée, les obstacles franchis et des explications animales concurrentes mettent en évidence les difficultés d’un récit reconstruit après coup."
+      },
+      {
+        "page": 114,
+        "title": "Le diable se promène de nouveau",
+        "summary": "D’autres séries d’empreintes sont rapprochées du dossier du Devon. Le chapitre confronte les descriptions et les animaux proposés aux différences de forme ou de parcours entre les observations."
+      },
+      {
+        "page": 122,
+        "title": "L’abominable homme des États-Unis",
+        "summary": "Des récits et des témoignages liés au Sasquatch sont rassemblés, avec des descriptions de cris, d’empreintes et de rencontres. Le dossier met en regard tradition orale, témoignages de passage et recherches de traces matérielles."
+      },
+      {
+        "page": 146,
+        "title": "Existe-t-il encore des dinosaures ?",
+        "summary": "Le chapitre fait le tour de récits présentant de grands animaux inconnus comme des survivants de la préhistoire. Les auteurs examinent des signalements de différentes régions et les limites des rapprochements à partir de descriptions indirectes."
+      },
+      {
+        "page": 171,
+        "title": "Des fantômes et des hommes",
+        "summary": "Cette section rassemble des récits d’apparitions et discute la manière dont les témoins identifient les phénomènes. Elle installe la distinction entre la description d’un événement et les interprétations adoptées par la suite."
+      },
+      {
+        "page": 187,
+        "title": "La clinique lapidée d’Arcachon",
+        "summary": "Le texte relate des jets de pierres et autres événements rapportés dans une clinique. Il s’appuie sur le témoignage du docteur A. Cuénot et examine la difficulté d’établir l’origine des projectiles."
+      },
+      {
+        "page": 194,
+        "title": "Le fantôme électrique de Rosenheim",
+        "summary": "À partir des incidents rapportés en 1967 dans une étude allemande, Bergier retrace l’examen de dérèglements électriques et téléphoniques. Le dossier juxtapose les relevés des techniciens et des interprétations parapsychologiques."
+      },
+      {
+        "page": 203,
+        "title": "Les gens qui brûlent spontanément",
+        "summary": "Ronald J. Willis rassemble des cas rapportés de corps très brûlés dans des environnements relativement épargnés. Le dossier compare les circonstances disponibles et la difficulté d’identifier la source du feu."
+      },
+      {
+        "page": 213,
+        "title": "Le presbytère hanté de Borley",
+        "summary": "Bergier revient sur les récits popularisés par Harry Price et relève des témoignages contredits par des explications ordinaires ou des mises en scène. Le dossier se termine sur la nécessité de contrôler les déclarations, y compris celles qui circulent depuis longtemps."
+      }
+    ],
+    "publishedAt": "2026-12-02",
+    "pendingPdf": true,
+    "plannedAccessLevel": 2,
+    "cover": "images/couvertures/dec2026/livre-inexplicable.webp",
+    "pdfSha256": "0e6c1b3392f9685db46b470548390c4927c3b7382498263f49d89731afa1eedc",
+    "review_links": [
+      "https://www.critiqueslibres.com/livre/60492-le-livre-de-l-inexplicable-bergier-jacques-le-groupe-info"
     ]
   }
 ]
