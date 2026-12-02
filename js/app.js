@@ -4484,11 +4484,13 @@ function mergeCatalogueDuplicates(rules){
  const selected=[];
  for(const group of groups.values()){
   const rows=group.map(book=>({book,rule:rules.get(book.id)||rules.get('db-'+book.externalCatalogId)}));
-  if(rows.some(({book})=>!book.pendingPdf&&(book.privatePdf||book.pdfPath||book.pdf||book.encryptedPdf))){for(let i=rows.length-1;i>=0;i--)if(rows[i].book.pendingPdf)rows.splice(i,1);}
+  const pending=rows.find(({book})=>book.pendingPdf)?.book;
+  if(pending&&rows.some(({book})=>!book.pendingPdf&&(book.privatePdf||book.pdfPath||book.pdf||book.encryptedPdf))){for(let i=rows.length-1;i>=0;i--)if(rows[i].book.pendingPdf)rows.splice(i,1);}
   if(rows.some(({rule})=>rule?.deleted||rule?.hidden))continue;
   rows.sort((a,b)=>Number(b.rule?.access_level||0)-Number(a.rule?.access_level||0)
    ||Number(Boolean(b.book.pdfPath||b.book.pdf))-Number(Boolean(a.book.pdfPath||a.book.pdf)));
   const {book,rule}=rows[0];
+  if(pending&&book.id!==pending.id){book.faqId=pending.id;book.faq=pending.faq;catalogueAliases.set(pending.id,book.id);}
   for(const {book:other} of rows.slice(1)){
    book.shelves=[...bookShelves(book).slice(1),...bookShelves(other).slice(1)].filter((shelf,index,shelves)=>
     GENRES[shelf.genre]?.[1][shelf.sub] &&
@@ -4634,7 +4636,7 @@ async function loadPublicCatalogue(){
   return {id:source+'-'+entry.id,title:entry.title,author:entry.author||'',genre:genreSlug,sub:String(subIndex),
    cover:safeCover,pdfPath:safePath,presentation:entry.description||entry.presentation||'',summary:entry.summary||entry.description||'',
    publisher:entry.publisher||'',pdfLanguage:entry.pdfLanguage||entry.language||entry.edition?.language||'',year:entry.publication_year||entry.year||'',isbn:entry.isbn||'',
-   edition:entry.edition,pdfPages:entry.pdfPages,editorialBadge:entry.editorialBadge,chapterUnit:entry.chapterUnit,pendingPdf:entry.pendingPdf===true,plannedAccessLevel:Number(entry.plannedAccessLevel||0),
+   edition:entry.edition,pdfPages:entry.pdfPages,editorialBadge:entry.editorialBadge,chapterUnit:entry.chapterUnit,pendingPdf:entry.pendingPdf===true,plannedAccessLevel:Number(entry.plannedAccessLevel||0),faq:Array.isArray(entry.faq)?entry.faq:[],
    encryptedPdf:/^pdf\/prive\/[a-z0-9-]+\.enc$/.test(entry.encrypted_pdf||'')?entry.encrypted_pdf:'',shelves:entry.shelves,reviewLinks:Array.isArray(entry.review_links)?entry.review_links:[],chapters:Array.isArray(entry.chapters)?entry.chapters:[],
    addedAt:entry.published_at||entry.publishedAt||entry.created_at||entry.createdAt,catalogueSource:source};
  };
@@ -4831,6 +4833,9 @@ if(catalogueManager&&(isPrivateLibrary||privateCarnetPages.has(currentPage)||pri
  }
 }
 applyEditorialCorrections();
+// Les FAQ attendent le catalogue réellement chargé, filtré et dédoublonné.
+window.BouquinotePublicBooks=state.books.filter(b=>!b.quentinOnly).map(b=>({id:b.id,faqId:b.faqId,title:b.title,author:b.author||'',cover:b.cover||'',genre:b.genre||'',sub:b.sub,faq:b.faq||[],aliases:[...catalogueAliases].filter(([,target])=>target===b.id).map(([alias])=>alias)}));
+window.dispatchEvent(new Event('bouquinote:catalogue-ready'));
 if(catalogueManager)bindPrivateBookControls();
 if(isPrivateLibrary){
  document.title='Bibliothèque privée · Bouquinote';

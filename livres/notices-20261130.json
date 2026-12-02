@@ -1559,7 +1559,18 @@
     ],
     "publishedAt": "2026-12-02T10:45:00Z",
     "pendingPdf": true,
-    "plannedAccessLevel": 0
+    "plannedAccessLevel": 0,
+    "cover": "images/couvertures/dec2026/neuro-trading.webp",
+    "faq": [
+      {
+        "question": "Quel est le sujet principal du livre ?",
+        "answer": "La dimension psychologique et comportementale du trading : la gestion des émotions, la discipline et la capacité à suivre une méthode adaptée."
+      },
+      {
+        "question": "Le livre promet-il de supprimer les risques de pertes ?",
+        "answer": "Non. Il porte sur la manière de gérer ses réactions et d’accepter l’incertitude ; une méthode psychologique ne garantit pas de gains."
+      }
+    ]
   },
   {
     "id": "dec2026-trois-intelligences",
@@ -1592,7 +1603,18 @@
     ],
     "publishedAt": "2026-12-02T10:45:00Z",
     "pendingPdf": true,
-    "plannedAccessLevel": 0
+    "plannedAccessLevel": 0,
+    "cover": "images/couvertures/dec2026/trois-intelligences.webp",
+    "faq": [
+      {
+        "question": "De quels mondes Peter Deunov parle-t-il ?",
+        "answer": "Le monde physique, le monde spirituel et le monde divin. L’auteur développe une réflexion spirituelle sur les relations entre ces dimensions."
+      },
+      {
+        "question": "Le document disponible correspond-il à l’intégralité de l’ouvrage ?",
+        "answer": "Non : le document transmis comporte 69 pages et le sommaire annonce neuf chapitres. Seuls les deux premiers chapitres sont complets."
+      }
+    ]
   },
   {
     "id": "dec2026-espionnage-mahl",
@@ -1775,7 +1797,18 @@
     ],
     "publishedAt": "2026-12-02T10:45:00Z",
     "pendingPdf": true,
-    "plannedAccessLevel": 0
+    "plannedAccessLevel": 0,
+    "cover": "images/couvertures/dec2026/espionnage-mahl.webp",
+    "faq": [
+      {
+        "question": "S’agit-il d’un roman d’espionnage ?",
+        "answer": "Non, c’est un ouvrage documentaire constitué de nombreuses rubriques et anecdotes sur l’histoire du renseignement."
+      },
+      {
+        "question": "Quels services sont abordés ?",
+        "answer": "Le titre mentionne notamment la CIA, le MI6, le KGB, le SDECE, l’OSS et la Stasi. Le livre aborde aussi les organisations qui les ont précédés."
+      }
+    ]
   },
   {
     "id": "dec2026-arretez-oublier",
@@ -1843,7 +1876,18 @@
     ],
     "publishedAt": "2026-12-02T10:45:00Z",
     "pendingPdf": true,
-    "plannedAccessLevel": 1
+    "plannedAccessLevel": 1,
+    "cover": "images/couvertures/dec2026/arretez-oublier.webp",
+    "faq": [
+      {
+        "question": "Quelles sont les six étapes de la méthode ?",
+        "answer": "Sélection, capture, déconstruction, émergence, finitions et organisation."
+      },
+      {
+        "question": "Pourquoi l’auteur parle-t-il d’un second cerveau numérique ?",
+        "answer": "Il propose d’externaliser la conservation et l’organisation des connaissances pour pouvoir retrouver, relier et réutiliser ses idées."
+      }
+    ]
   },
   {
     "id": "dec2026-services-secrets-france",
@@ -1926,7 +1970,18 @@
     ],
     "publishedAt": "2026-12-02T10:45:00Z",
     "pendingPdf": true,
-    "plannedAccessLevel": 0
+    "plannedAccessLevel": 0,
+    "cover": "images/couvertures/dec2026/services-secrets-france.webp",
+    "faq": [
+      {
+        "question": "Quelle période couvre l’ouvrage ?",
+        "answer": "De 1856 à 2013, du projet de renseignement défendu par Joseph Tanski aux transformations de la communauté française du renseignement."
+      },
+      {
+        "question": "Quelle est l’approche de Gérald Arboit ?",
+        "answer": "Une approche historique et institutionnelle fondée notamment sur des archives, qui examine la coordination des services, leur professionnalisation et l’évolution des missions."
+      }
+    ]
   },
   {
     "id": "dec2026-personnalites-difficiles",
@@ -1974,7 +2029,18 @@
     ],
     "publishedAt": "2026-12-02T10:45:00Z",
     "pendingPdf": true,
-    "plannedAccessLevel": 1
+    "plannedAccessLevel": 1,
+    "cover": "images/couvertures/dec2026/personnalites-difficiles.webp",
+    "faq": [
+      {
+        "question": "Quel est l’objectif de ce guide ?",
+        "answer": "Aider le lecteur à identifier les interactions difficiles et à limiter leurs effets émotionnels sur sa vie personnelle ou professionnelle."
+      },
+      {
+        "question": "Le livre recommande-t-il toujours de confronter la personne ?",
+        "answer": "Non. Il distingue plusieurs stratégies, dont composer avec elle, l’éviter ou défendre ses intérêts selon la situation."
+      }
+    ]
   },
   {
     "id": "dec2026-science-ideologie",
@@ -2037,6 +2103,17 @@
       {
         "genre": "savoirs",
         "sub": "0"
+      }
+    ],
+    "cover": "images/couvertures/dec2026/science-ideologie.webp",
+    "faq": [
+      {
+        "question": "Le livre est-il un manuel de biologie ?",
+        "answer": "Non. Il s’agit d’une réflexion philosophique et éthique sur la science et ses présupposés idéologiques."
+      },
+      {
+        "question": "D’où vient ce texte ?",
+        "answer": "Il est issu de conférences-débats données en décembre 2008 dans le cadre du groupe Sciences en questions. L’édition fournie date de 2010."
       }
     ]
   },
@@ -2111,7 +2188,18 @@
     ],
     "publishedAt": "2026-12-02T10:45:00Z",
     "pendingPdf": true,
-    "plannedAccessLevel": 0
+    "plannedAccessLevel": 0,
+    "cover": "images/couvertures/dec2026/communication-digitale.webp",
+    "faq": [
+      {
+        "question": "Quels domaines du marketing digital sont étudiés ?",
+        "answer": "Le site web, le référencement, le commerce électronique, les réseaux sociaux, les campagnes par courriel, le marketing mobile et la stratégie multicanal."
+      },
+      {
+        "question": "Les conseils techniques sont-ils tous actuels ?",
+        "answer": "L’édition date de 2013. Les principes généraux peuvent rester utiles, mais les outils, plateformes et règles de référencement doivent être vérifiés avant application."
+      }
+    ]
   },
   {
     "id": "dec2026-sexisme-affaire-hommes",
@@ -2169,7 +2257,18 @@
     ],
     "publishedAt": "2026-12-02T10:45:00Z",
     "pendingPdf": true,
-    "plannedAccessLevel": 0
+    "plannedAccessLevel": 0,
+    "cover": "images/couvertures/dec2026/sexisme-affaire-hommes.webp",
+    "faq": [
+      {
+        "question": "Quelle question centrale l’autrice pose-t-elle ?",
+        "answer": "Elle interroge les mécanismes sociaux de la violence masculine et refuse de considérer cette violence comme une fatalité."
+      },
+      {
+        "question": "L’essai s’intéresse-t-il uniquement aux violences subies par les femmes ?",
+        "answer": "Non. Il examine également les violences entre hommes, les prises de risque et certaines formes de souffrance masculine, dans une perspective féministe."
+      }
+    ]
   },
   {
     "id": "dec2026-manipuler-seduire",
@@ -2277,6 +2376,17 @@
     ],
     "publishedAt": "2026-12-02T10:45:00Z",
     "pendingPdf": true,
-    "plannedAccessLevel": 2
+    "plannedAccessLevel": 2,
+    "cover": "images/couvertures/dec2026/manipuler-seduire.webp",
+    "faq": [
+      {
+        "question": "De quel domaine relève l’ouvrage ?",
+        "answer": "La psychologie sociale et comportementale, avec des études sur les signaux sociaux et sensoriels associés à l’influence interpersonnelle."
+      },
+      {
+        "question": "Les résultats décrits fonctionnent-ils dans toutes les situations ?",
+        "answer": "Non. Les effets rapportés dépendent des conditions d’étude et ne permettent pas de prédire avec certitude le comportement d’une personne."
+      }
+    ]
   }
 ]
