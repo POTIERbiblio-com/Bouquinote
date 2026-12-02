@@ -4299,31 +4299,287 @@
       "original": "If It Bleeds · 2020"
     },
     "pdfPages": 660,
-    "chapterUnit": "Nouvelles et actes",
+    "chapterUnit": "Nouvelles, actes et chapitres",
     "chapters": [
       {
         "title": "Le téléphone de M. Harrigan",
-        "summary": "Craig lit pour son voisin fortuné, M. Harrigan, puis lui offre un téléphone. Après la mort du vieil homme, il continue de l’appeler. Les réponses et les malheurs qui frappent des personnes dont Craig s’est plaint l’obligent à regarder en face le pouvoir qu’il a peut-être déclenché."
+        "summary": "Craig lit pour son voisin fortuné, M. Harrigan, puis lui offre un téléphone. Après la mort du vieil homme, il continue de l’appeler. Les réponses et les malheurs qui frappent des personnes dont Craig s’est plaint l’obligent à regarder en face le pouvoir qu’il a peut-être déclenché.",
+        "page": 5
       },
       {
         "title": "La vie de Chuck — Acte III · Merci, Chuck !",
-        "summary": "Alors que les réseaux et les services cessent de fonctionner, le professeur Marty Anderson voit partout des messages de remerciement adressés à Charles Krantz. À l’approche de la fin, il tente de joindre son ex-femme Felicia et se demande quel rapport un inconnu peut avoir avec la disparition du monde."
+        "summary": "Alors que les réseaux et les services cessent de fonctionner, le professeur Marty Anderson voit partout des messages de remerciement adressés à Charles Krantz. À l’approche de la fin, il tente de joindre son ex-femme Felicia et se demande quel rapport un inconnu peut avoir avec la disparition du monde.",
+        "page": 138
       },
       {
         "title": "La vie de Chuck — Acte II · Artistes de rue",
-        "summary": "Des années auparavant, Chuck entend une batteuse jouer dans la rue. Il se met à danser et une passante le rejoint. Cet instant spontané révèle une facette de l’homme que les messages de l’acte précédent réduisaient à un nom."
+        "summary": "Des années auparavant, Chuck entend une batteuse jouer dans la rue. Il se met à danser et une passante le rejoint. Cet instant spontané révèle une facette de l’homme que les messages de l’acte précédent réduisaient à un nom.",
+        "page": 174
       },
       {
         "title": "La vie de Chuck — Acte I · Je contiens des multitudes",
-        "summary": "Orphelin, Chuck grandit chez ses grands-parents, apprend à danser et découvre la singularité d’une pièce interdite au dernier étage. Le récit relie son souvenir de cette pièce, sa propre fin et le monde qui disparaît au premier acte lu."
+        "summary": "Orphelin, Chuck grandit chez ses grands-parents, apprend à danser et découvre la singularité d’une pièce interdite au dernier étage. Le récit relie son souvenir de cette pièce, sa propre fin et le monde qui disparaît au premier acte lu.",
+        "page": 196
       },
       {
         "title": "Si ça saigne",
-        "summary": "Après l’attentat contre une école, Holly Gibney remarque que le journaliste Chet Ondowsky arrive inhabituellement tôt sur les lieux. Des archives de catastrophes font apparaître un motif qui lui rappelle L’Outsider. Son enquête l’amène à affronter un être susceptible de se nourrir du chagrin qu’il commente à l’antenne."
+        "summary": "Après l’attentat contre une école, Holly Gibney remarque que le journaliste Chet Ondowsky arrive inhabituellement tôt sur les lieux. Des archives de catastrophes font apparaître un motif qui lui rappelle L’Outsider. Son enquête l’amène à affronter un être susceptible de se nourrir du chagrin qu’il commente à l’antenne.",
+        "page": 228
+      },
+      {
+        "title": "Si ça saigne — 8 et 9 décembre 2020",
+        "summary": "L’explosion à l’école de Pineborough interrompt la journée de Holly. Les premiers reportages la touchent d’autant plus qu’ils donnent la parole à des parents encore sans nouvelles de leurs enfants.",
+        "page": 230
+      },
+      {
+        "title": "Si ça saigne — 9 au 13 décembre 2020",
+        "summary": "Holly reprend les dossiers de Finders Keepers et accompagne sa mère dans l’installation de l’oncle Henry en maison de retraite. Les obligations familiales et professionnelles la détournent un temps des images de Pineborough.",
+        "page": 260
+      },
+      {
+        "title": "Si ça saigne — 14 décembre 2020",
+        "summary": "En revoyant la couverture du drame, Holly s’interroge sur l’arrivée de Chet Ondowsky avant ses confrères. Elle essaie encore de se convaincre qu’il s’agit d’une coïncidence.",
+        "page": 286
+      },
+      {
+        "title": "Si ça saigne — 15 décembre 2020",
+        "summary": "Alors qu’elle s’apprête à laisser tomber, une remarque de Barbara la fait regarder et écouter autrement les images qu’elle a conservées. Holly reprend ses notes et décide de se rendre à Portland.",
+        "page": 308
+      },
+      {
+        "title": "Si ça saigne — 16 décembre 2020",
+        "summary": "À Portland, Brad Bell l’aide à examiner les archives d’anciennes catastrophes. Les ressemblances entre des reporters d’époques différentes et les particularités de leur prononciation donnent du poids à ses soupçons.",
+        "page": 312
+      },
+      {
+        "title": "Si ça saigne — 17 décembre 2020",
+        "summary": "Holly rencontre Ondowsky et observe de près ses réactions. L’échange lui donne une idée plus précise du danger et l’amène à prendre des dispositions avant de retourner le voir.",
+        "page": 396
+      },
+      {
+        "title": "Si ça saigne — 18 décembre 2020",
+        "summary": "Après une visite éprouvante à son oncle Henry, Holly s’appuie sur ce qu’elle a vécu avec Ralph Anderson pour préparer l’affrontement. Elle envisage la possibilité de mourir et laisse des éléments pour expliquer sa démarche.",
+        "page": 423
+      },
+      {
+        "title": "Si ça saigne — 19 décembre 2020",
+        "summary": "Holly met son plan à exécution avec l’aide de Jerome. La confrontation avec Ondowsky éprouve leur préparation et force Holly à agir sans savoir si son ami sortira indemne du piège.",
+        "page": 432
+      },
+      {
+        "title": "Si ça saigne — 22 décembre 2020",
+        "summary": "Brad annonce l’hospitalisation de son grand-père. Holly lui parle du sort d’Ondowsky et tous deux se demandent si d’autres êtres semblables existent.",
+        "page": 488
+      },
+      {
+        "title": "Si ça saigne — 25 décembre 2020",
+        "summary": "Pendant Noël, Holly essaie de renouer avec la vie ordinaire. Une conversation avec Barbara lui fait mesurer ce que les événements ont laissé à la jeune fille, et la fête ravive chez Holly le souvenir de Bill Hodges.",
+        "page": 491
+      },
+      {
+        "title": "Si ça saigne — 15 février 2021",
+        "summary": "Holly retrouve son oncle Henry, dont l’état a empiré. Une émission qu’ils regardent ensemble fait surgir un bref moment de lucidité et de reconnaissance.",
+        "page": 498
       },
       {
         "title": "Rat",
-        "summary": "Drew Larson se retire dans un chalet pour écrire le western qu’il n’a jamais réussi à mener au bout. Une tempête et la maladie l’isolent. Un rat lui propose d’achever son livre en échange de la vie d’un proche, révélant jusqu’où Drew est capable de rationaliser son ambition."
+        "summary": "Drew Larson se retire dans un chalet pour écrire le western qu’il n’a jamais réussi à mener au bout. Une tempête et la maladie l’isolent. Un rat lui propose d’achever son livre en échange de la vie d’un proche, révélant jusqu’où Drew est capable de rationaliser son ambition.",
+        "page": 502
+      },
+      {
+        "title": "Rat — Chapitre 1",
+        "summary": "L’idée d’un western s’impose à Drew Larson d’un seul coup. Son enthousiasme contraste avec l’inquiétude de Lucy, qui se souvient du prix de ses précédentes tentatives.",
+        "page": 502
+      },
+      {
+        "title": "Rat — Chapitre 2",
+        "summary": "Drew consulte Al Stamper, son ancien directeur de département. Le projet de partir écrire au chalet oblige Drew à expliquer pourquoi terminer un roman compte autant pour lui.",
+        "page": 508
+      },
+      {
+        "title": "Rat — Chapitre 3",
+        "summary": "Lucy demande à Drew de renoncer au départ ou de le remettre à plus tard. Il reconnaît tout ce qu’elle a fait pour lui, mais l’univers de son western continue à l’occuper jusque dans son sommeil.",
+        "page": 512
+      },
+      {
+        "title": "Rat — Chapitre 4",
+        "summary": "L’idée prend assez de consistance pour que Drew prépare des provisions et charge sa voiture. Lucy accepte son départ et lui demande de revenir avec le livre qu’il espère écrire.",
+        "page": 517
+      },
+      {
+        "title": "Rat — Chapitre 5",
+        "summary": "En prenant la route, Drew ressent la coupure avec les contraintes de sa vie quotidienne. Il se persuade que l’enthousiasme qu’il éprouve lui permettra cette fois d’aller jusqu’au bout.",
+        "page": 521
+      },
+      {
+        "title": "Rat — Chapitre 6",
+        "summary": "Drew s’arrête faire le plein au Big 90. Il apprend des nouvelles du chalet et croise Roy DeWitt, qui est malade et éternue en sa présence.",
+        "page": 523
+      },
+      {
+        "title": "Rat — Chapitre 7",
+        "summary": "Les routes se dégradent à mesure qu’il s’enfonce dans les bois. L’isolement qu’il voulait pour travailler devient tangible quand il arrive au bout du chemin.",
+        "page": 528
+      },
+      {
+        "title": "Rat — Chapitre 8",
+        "summary": "Drew découvre le chalet impeccablement rangé et pense à Old Bill, qui s’occupait des lieux avant de s’y suicider. Le calme qu’il recherchait prend une autre couleur.",
+        "page": 534
+      },
+      {
+        "title": "Rat — Chapitre 9",
+        "summary": "Après avoir déchargé son matériel et vérifié que l’eau fonctionne, Drew s’installe pour la nuit. Parler à voix haute met déjà en évidence le silence du chalet.",
+        "page": 539
+      },
+      {
+        "title": "Rat — Chapitre 10",
+        "summary": "Drew écoute la voix enregistrée de son père sur le répondeur. Une fois son installation terminée, le paysage et les bruits de la nuit lui rappellent ce que la solitude a d’incertain.",
+        "page": 542
+      },
+      {
+        "title": "Rat — Chapitre 11",
+        "summary": "Après avoir appelé Lucy, Drew commence à écrire. Le début de son western met en place une scène de saloon et les personnages qui peupleront Bitter River.",
+        "page": 547
+      },
+      {
+        "title": "Rat — Chapitre 12",
+        "summary": "Drew s’installe dans un horaire d’écriture régulier. Les premières pages avancent si facilement qu’il a le sentiment de transcrire une histoire déjà formée.",
+        "page": 551
+      },
+      {
+        "title": "Rat — Chapitre 13",
+        "summary": "Pendant plusieurs jours, le travail absorbe presque toutes ses matinées. Drew tient Lucy au courant, tout en prenant soin de ne pas nourrir ses inquiétudes.",
+        "page": 553
+      },
+      {
+        "title": "Rat — Chapitre 14",
+        "summary": "Un rhume menace le rythme de Drew. Il pense encore pouvoir continuer normalement et cherche de quoi calmer les symptômes.",
+        "page": 556
+      },
+      {
+        "title": "Rat — Chapitre 15",
+        "summary": "Sur le chemin du retour au chalet, Drew attribue sa maladie à Roy. Les signes d’agacement de Lucy rendent plus difficile de présenter son séjour comme une affaire qui n’affecte que lui.",
+        "page": 562
+      },
+      {
+        "title": "Rat — Chapitre 16",
+        "summary": "Le remède pris par Drew ne l’empêche pas de se réveiller plus mal en point. Sa fièvre et ses déplacements pénibles dans le chalet démentent son assurance des jours précédents.",
+        "page": 568
+      },
+      {
+        "title": "Rat — Chapitre 17",
+        "summary": "Drew continue d’écrire, mais son travail ralentit. Quand il minimise sa maladie et son isolement au téléphone, Lucy s’emporte et met fin à l’appel.",
+        "page": 570
+      },
+      {
+        "title": "Rat — Chapitre 18",
+        "summary": "Les nouvelles de la tempête inquiètent Drew, qui hésite encore à partir. La météo lui laisse de moins en moins de marge.",
+        "page": 574
+      },
+      {
+        "title": "Rat — Chapitre 19",
+        "summary": "Drew tente de rassurer Lucy, mais leur conversation est interrompue par la coupure de la ligne. Il doit désormais faire face à la tempête sans pouvoir prévenir sa famille.",
+        "page": 582
+      },
+      {
+        "title": "Rat — Chapitre 20",
+        "summary": "Drew sort dans le mauvais temps pour récupérer le nécessaire dans la cabane. Il en revient trempé et épuisé, avec la perspective de passer la nuit dans un chalet qui refroidit.",
+        "page": 586
+      },
+      {
+        "title": "Rat — Chapitre 21",
+        "summary": "Un arbre s’abat près du chalet. Drew découvre un rat blessé par la tempête et le recueille avant de sombrer de nouveau dans le sommeil.",
+        "page": 592
+      },
+      {
+        "title": "Rat — Chapitre 22",
+        "summary": "Le rat parle à Drew et lui propose de l’aider à terminer son roman en échange d’une vie. Drew écarte sa femme et ses enfants, puis accepte le marché en se persuadant qu’Al est condamné de toute façon.",
+        "page": 599
+      },
+      {
+        "title": "Rat — Chapitre 23",
+        "summary": "Drew se réveille avec moins de fièvre et trouve un rat en peluche près des jouets renversés. Il y voit une explication à ce qu’il croit avoir rêvé et reprend l’écriture.",
+        "page": 607
+      },
+      {
+        "title": "Rat — Chapitre 24",
+        "summary": "La tempête dure quatre jours. Drew maintient son rythme et le livre progresse, alors même que la route et les communications restent coupées.",
+        "page": 610
+      },
+      {
+        "title": "Rat — Chapitre 25",
+        "summary": "Après avoir laissé ses personnages dans une cave du western, Drew reprend la route et croise un voisin qui l’aide à évaluer les dégâts. Il peut enfin préparer son retour.",
+        "page": 612
+      },
+      {
+        "title": "Rat — Chapitre 26",
+        "summary": "De passage au Big 90, Drew apprend la mort de Roy. Le mauvais temps et l’annonce renforcent l’étrangeté de l’expérience qu’il emporte avec lui.",
+        "page": 617
+      },
+      {
+        "title": "Rat — Chapitre 27",
+        "summary": "Drew rentre tard chez Lucy et se couche. L’idée que le rat ait pu le suivre jusque chez lui vient troubler le soulagement du retour.",
+        "page": 620
+      },
+      {
+        "title": "Rat — Chapitre 28",
+        "summary": "Ses enfants lui demandent ce qui est arrivé à sa voiture. Drew retrouve le rythme de la maison et essaie de ménager un temps pour sa famille avant de reprendre le manuscrit.",
+        "page": 621
+      },
+      {
+        "title": "Rat — Chapitre 29",
+        "summary": "Drew relit les pages réalisées au chalet et retrouve l’élan du western. Le souvenir du rat revient, mais il peut encore le traiter comme une plaisanterie.",
+        "page": 623
+      },
+      {
+        "title": "Rat — Chapitre 30",
+        "summary": "Drew écrit la scène de la pendaison d’Andy Prescott et arrive au bout de Bitter River. La réussite tient autant au fait d’avoir terminé qu’au destin éditorial encore inconnu du texte.",
+        "page": 626
+      },
+      {
+        "title": "Rat — Chapitre 31",
+        "summary": "Lucy lit le manuscrit et lui dit que son séjour en valait la peine. Sa réaction réjouit Drew tout en rendant plus inconfortable le souvenir de ce qu’il a accepté pour y parvenir.",
+        "page": 628
+      },
+      {
+        "title": "Rat — Chapitre 32",
+        "summary": "Al donne à Drew son avis sur le livre. Le bon accueil du manuscrit réveille la crainte liée au marché, même si Drew continue à envisager que le rat ait été un produit de la fièvre.",
+        "page": 630
+      },
+      {
+        "title": "Rat — Chapitre 33",
+        "summary": "L’agente Elise Dilden découvre Bitter River. Leur correspondance fait passer le manuscrit du cercle des proches à la perspective concrète d’une publication.",
+        "page": 633
+      },
+      {
+        "title": "Rat — Chapitre 34",
+        "summary": "Alors que plusieurs éditeurs s’intéressent au western, Drew apprend l’accident d’Al et de Nadine. Le choc est d’autant plus grand qu’Al allait mieux, contrairement à ce que Drew avait supposé au chalet.",
+        "page": 635
+      },
+      {
+        "title": "Rat — Chapitre 35",
+        "summary": "Aux obsèques, Drew se tient à distance des discours et observe le deuil des proches. L’idée d’un simple rêve devient plus difficile à soutenir.",
+        "page": 638
+      },
+      {
+        "title": "Rat — Chapitre 36",
+        "summary": "Pendant que Lucy et les enfants préparent des vacances au bord de la mer, Drew annonce qu’il veut retourner au chalet pour lui dire adieu. Il envisage de le vendre.",
+        "page": 639
+      },
+      {
+        "title": "Rat — Chapitre 37",
+        "summary": "Drew repasse au Big 90 et reparle de Roy avec la jeune femme du magasin. Il poursuit seul jusqu’au chalet, décidé à revenir sur ce qu’il y a vécu.",
+        "page": 640
+      },
+      {
+        "title": "Rat — Chapitre 38",
+        "summary": "Le chalet a été remis en état. Drew retrouve le rat en peluche et lui adresse les questions qu’il aurait voulu poser à l’animal, sans obtenir de réponse.",
+        "page": 642
+      },
+      {
+        "title": "Rat — Chapitre 39",
+        "summary": "Le véritable rat revient pendant la nuit. Drew lui reproche les conséquences du pacte et reçoit une réponse qui réduit à néant les justifications auxquelles il s’était accroché.",
+        "page": 646
       }
     ],
     "cover": "images/couvertures/dec2026-hd/stephen-king-si-ca-saigne.webp",
