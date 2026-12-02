@@ -1,8 +1,8 @@
 // FAQ des lecteurs : une page par livre (faq-livre.html?id=…), un aperçu sur la fiche,
 // et une page d'accueil (questions.html). Les questions les plus demandées remontent.
-// Données dans Firestore (collection book_questions), protégées par firebase/firestore.rules.
+// Nouvelles discussions enregistrées dans la base sécurisée Supabase. Anciennes discussions Firestore conservées.
 import {getApps} from 'https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js';
-import {getFirestore,collection,query,where,orderBy,limit,getDocs,getDoc,addDoc,doc,deleteDoc,runTransaction,serverTimestamp,getCountFromServer} from 'https://www.gstatic.com/firebasejs/13.4.0/firebase-firestore.js';
+import {getFirestore,collection,query,where,orderBy,limit,getDocs,getDoc,addDoc,doc,deleteDoc,runTransaction,serverTimestamp,getCountFromServer,isNewFaqId,faqToggle} from './faq-community.js?v=1';
 import {auth,onAccount,isQuentinAccount} from './request-service.js';
 
 export const THEMES={
@@ -22,7 +22,7 @@ const listeners=new Set();
 onAccount(user=>{account=user;for(const fn of listeners)fn();});
 
 function el(tag,cls,text){const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n;}
-const who=()=>account?.displayName?.trim()||'Membre Bouquinote';
+const who=()=>account?.displayName?.trim().slice(0,80)||'Membre Bouquinote';
 const isModerator=()=>!!account&&isQuentinAccount(account)&&account.emailVerified;
 const loginHref=()=>'connexion-firebase.html?retour='+encodeURIComponent(location.pathname.split('/').pop()+location.search);
 const faqHref=(id,hash='')=>'faq-livre.html?id='+encodeURIComponent(id)+hash;
@@ -31,6 +31,7 @@ const askHref=(sid,theme='',text='')=>'poser-question.html?id='+encodeURICompone
 const when=t=>t?.toDate?dateFormat.format(t.toDate()):'à l’instant';
 function friendly(error){
  const code=String(error?.code||'');
+ if(error?.faqMessage)return error.message;
  if(code.includes('permission-denied'))return 'Les discussions communautaires ne sont pas encore autorisées par les règles de la base. Les questions fréquentes restent consultables.';
  if(code.includes('unavailable'))return 'Connexion impossible pour le moment. Vérifie ta connexion et réessaie.';
  return 'Une erreur est survenue. Réessaie dans un instant.';
@@ -38,6 +39,7 @@ function friendly(error){
 
 async function toggleLike(path){
  if(!account)throw Object.assign(Error('login'),{code:'login'});
+ if(isNewFaqId(path[1]))return faqToggle(path);
  const target=doc(db,...path);
  const like=doc(db,...path,'likes',account.uid);
  return runTransaction(db,async tx=>{
@@ -61,7 +63,7 @@ function likeButton(path,count,onDone,kind='question'){
  b.onclick=async()=>{
   if(!account){location.href=loginHref();return;}
   b.disabled=true;
-  try{liked=await toggleLike(path);n+=liked?1:-1;draw();b.classList.remove('pop');void b.offsetWidth;b.classList.add('pop');onDone?.();}
+  try{const result=await toggleLike(path);if(typeof result==='object'){liked=result.liked;n=result.count;}else{liked=result;n=Math.max(0,n+(liked?1:-1));}draw();b.classList.remove('pop');void b.offsetWidth;b.classList.add('pop');onDone?.();}
   catch(e){b.title=friendly(e);}
   finally{b.disabled=false;}
  };

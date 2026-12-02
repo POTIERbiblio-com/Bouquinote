@@ -69,13 +69,18 @@ $('go').onclick=async()=>{
  try{
   const {createClient}=await import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm');
   const storage=createClient(project,key,{auth:{persistSession:false}}).storage;
+  const normalize=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+  const catalogueResponse=await fetch(project+'/rest/v1/catalogue_editorial_books?select=id,ficha',{headers:{apikey:key},cache:'no-store'});
+  if(!catalogueResponse.ok)throw Error('Impossible de vérifier les livres déjà publiés.');
+  const existing=await catalogueResponse.json();
   for(const r of records.filter(r=>r.checkbox.checked&&!r.done)){
    if(auth.currentUser?.uid!==a.uid)throw Error('Le compte a changé.');
    const b=r.book;r.state.textContent='Vérification…';
    try{
     const response=await fetch(project+'/rest/v1/catalogue_editorial_books?select=id&id=eq.'+encodeURIComponent(r.id),{headers:{apikey:key},cache:'no-store'});
     if(!response.ok)throw Error('Impossible de vérifier les doublons.');
-    if((await response.json()).length){r.done=true;r.state.textContent='Déjà publié.';ok++;continue;}
+    const identical=existing.find(x=>normalize(x.ficha?.title)===normalize(b.title)&&normalize(x.ficha?.author)===normalize(b.author));
+    if((await response.json()).length||identical){r.done=true;r.checkbox.disabled=true;r.state.replaceChildren('Déjà publié · ');const link=document.createElement('a');link.href='livre.html?id='+encodeURIComponent(identical?.id||r.id);link.textContent='Ouvrir la fiche';r.state.append(link);ok++;$('progress').textContent=ok+' publiés ou déjà présents · '+failed+' en échec.';continue;}
     const coverType='image/jpeg';
     r.state.textContent='Envoi de la couverture…';
     const {path,token}=await requestService('editorial-cover-upload',{bookId:r.id,coverType},a);
