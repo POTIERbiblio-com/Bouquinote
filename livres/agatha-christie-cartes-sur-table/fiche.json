@@ -1,0 +1,185 @@
+{
+  "title": "Cartes sur table",
+  "author": "Agatha Christie",
+  "category": "Fiction",
+  "subcategory": "Suspense",
+  "published": true,
+  "pdfPages": 262,
+  "edition": {
+    "publisher": "Le Masque",
+    "language": "Français",
+    "original": "Cards on the Table · 1936",
+    "translator": "Louis Postif"
+  },
+  "summary": "Le collectionneur Shaitana invite à dîner quatre personnes qui enquêtent sur des crimes et quatre personnes qu’il soupçonne d’avoir déjà tué. Après le repas, deux tables de bridge se forment. Lorsque Hercule Poirot retrouve son hôte poignardé dans son fauteuil, les quatre suspects affirment n’avoir rien vu. Les souvenirs contradictoires des joueurs et leurs feuilles de marque deviennent les premiers indices.",
+  "chapterUnit": "Chapitres",
+  "chapters": [
+    {
+      "title": "Avant-propos de l’auteur",
+      "page": 4,
+      "summary": "Agatha Christie présente la règle de son énigme : quatre personnes auraient pu agir dans les mêmes circonstances. Elle invite le lecteur à départager les suspects en observant leur caractère et leur façon de prendre des risques."
+    },
+    {
+      "title": "Chapitre 1 · Monsieur shaitana",
+      "page": 5,
+      "summary": "Lors d’une exposition à Londres, Shaitana prétend devant Poirot connaître des assassins qui ont échappé à la justice. Il promet de lui en présenter à dîner. Poirot l’avertit du danger, puis accepte l’invitation."
+    },
+    {
+      "title": "Chapitre 2 · Une soirée chez m. shaitana",
+      "page": 12,
+      "summary": "Shaitana réunit quatre personnes liées aux enquêtes criminelles et quatre autres invités. Au cours du repas, il évoque différentes manières de déguiser un meurtre en accident. Ses propos, adressés à toute la table, prennent l’allure de menaces à peine voilées."
+    },
+    {
+      "title": "Chapitre 3 · Une partie de bridge",
+      "page": 22,
+      "summary": "Après le dîner, deux groupes jouent au bridge dans des pièces séparées. Poirot découvre Shaitana mort dans son fauteuil, frappé avec une arme prise dans le salon. Battle organise les premières constatations et interroge les quatre joueurs restés avec la victime."
+    },
+    {
+      "title": "Chapitre 4 · Est-ce le premier assassin ?",
+      "page": 32,
+      "summary": "Le docteur Roberts répond le premier. Il nie toute raison de tuer son hôte et décrit une partie pendant laquelle chacun a pu se lever. Son assurance attire autant l’attention de Poirot que ses souvenirs du jeu."
+    },
+    {
+      "title": "Chapitre 5 · Est-ce le deuxième assassin ?",
+      "page": 43,
+      "summary": "Mme Lorrimer déclare que Shaitana lui a parlé alors que la partie avait déjà commencé. Elle reconnaît les écritures sur les feuilles de marque et restitue l’ordre des manches, fournissant à Poirot des repères pour reconstituer la soirée."
+    },
+    {
+      "title": "Chapitre 6 · Est-ce le troisième assassin ?",
+      "page": 49,
+      "summary": "Anne Meredith dit que Shaitana lui faisait peur sans vouloir expliquer pourquoi. Après l’interrogatoire, Poirot remarque qu’elle a retourné sa feuille de score pour économiser le papier, un détail qui contraste avec sa tenue coûteuse."
+    },
+    {
+      "title": "Chapitre 7 · Est-ce le quatrième assassin ?",
+      "page": 56,
+      "summary": "Le major Despard admet qu’il détestait Shaitana et dit avoir compris ses allusions. Il nie cependant l’avoir tué et ne donne à Battle aucun élément qui permette d’exclure l’un des joueurs."
+    },
+    {
+      "title": "Chapitre 8 · Lequel ?",
+      "page": 61,
+      "summary": "Les quatre enquêteurs confrontent leurs impressions. Ariadne Oliver tient à participer aux recherches. Faute de moyen de distinguer les suspects grâce à la seule scène du crime, ils décident d’examiner leur passé."
+    },
+    {
+      "title": "Chapitre 9 · Le docteur roberts",
+      "page": 74,
+      "summary": "Battle se rend au cabinet du docteur Roberts et vérifie ce qu’il dit de sa clientèle. Celui-ci lui donne accès à ses dossiers et à ses produits médicaux. Les questions du policier font réapparaître une ancienne affaire qui touche à sa réputation."
+    },
+    {
+      "title": "Chapitre 10 · Le docteur roberts (suite)",
+      "page": 87,
+      "summary": "Poirot interroge Roberts sur ses annonces au bridge et sur les objets du salon. La comparaison entre ce qu’il a observé et ce dont il ne se souvient pas fournit au détective une première mesure de sa manière de jouer et d’agir."
+    },
+    {
+      "title": "Chapitre 11 · Madame lorrimer",
+      "page": 97,
+      "summary": "Mme Lorrimer décrit surtout le déroulement du bridge, dont elle a retenu les détails avec précision. Poirot, frappé par sa maîtrise, lui dit de le rappeler si elle a quelque chose à lui confier."
+    },
+    {
+      "title": "Chapitre 12 · Anne meredith",
+      "page": 105,
+      "summary": "Ariadne Oliver rend visite à Anne et à sa colocataire Rhoda Dawes. Elle questionne Anne sur le dîner et corrige son souvenir d’une remarque sur les médecins. L’arrivée de Despard interrompt leur conversation."
+    },
+    {
+      "title": "Chapitre 13 · Le deuxième visiteur",
+      "page": 113,
+      "summary": "Despard vient avertir Anne qu’elle devrait se faire conseiller dans cette affaire. Anne et Rhoda discutent ensuite de ses intentions et des raisons pour lesquelles il pourrait être lui aussi suspect."
+    },
+    {
+      "title": "Chapitre 14 · Le troisième visiteur",
+      "page": 124,
+      "summary": "Battle interroge Anne sur ses anciens emplois. Elle passe sous silence son séjour à Croftways, ce que Rhoda remarque aussitôt. Anne tente de faire passer l’omission pour un oubli sans importance."
+    },
+    {
+      "title": "Chapitre 15 · Le major despard",
+      "page": 134,
+      "summary": "Poirot rencontre Despard et observe qu’un homme le suit. Le major tient les soupçons à distance par l’ironie, mais un détail de leur conversation persuade Poirot qu’il lui cache quelque chose."
+    },
+    {
+      "title": "Chapitre 16 · Le témoignage d’elsie batt",
+      "page": 142,
+      "summary": "Sous prétexte de faire la cour à Elsie Batt, le sergent O’Connor lui fait raconter les rapports entre le docteur Roberts et les Craddock. Son témoignage révèle les tensions du ménage et donne à la police une raison d’examiner leurs décès."
+    },
+    {
+      "title": "Chapitre 17 · Le témoignage de rhoda dawes",
+      "page": 149,
+      "summary": "Rhoda rend visite à Mme Oliver et lui parle du passé d’Anne. Son récit ramène l’enquête vers Croftways, où Anne avait servi une femme morte empoisonnée. Mme Oliver, inquiète, lui recommande la prudence."
+    },
+    {
+      "title": "Chapitre 18 · Un intermède",
+      "page": 158,
+      "summary": "Anne déjeune avec Mme Lorrimer et lui demande si le meurtrier sera découvert. Plus tard, Rhoda évoque l’intérêt que Despard semble porter à Anne, sans lui confier ce qu’elle éprouve elle-même."
+    },
+    {
+      "title": "Chapitre 19 · Consultation",
+      "page": 165,
+      "summary": "Les enquêteurs échangent ce qu’ils ont appris des anciennes morts susceptibles de donner un mobile aux invités. Battle part vérifier l’affaire du Devon et envoie Poirot entendre la veuve du professeur Luxmore."
+    },
+    {
+      "title": "Chapitre 20 · Les révélations de madame luxmore",
+      "page": 182,
+      "summary": "Mme Luxmore raconte la mort de son mari au cours d’une expédition avec le major Despard. Elle charge le major tout en se présentant en victime. Poirot quitte l’entretien en doutant de la version qu’elle lui a servie."
+    },
+    {
+      "title": "Chapitre 21 · Le major despard",
+      "page": 190,
+      "summary": "Après avoir acheté dix-neuf paires de bas de soie, Poirot entend Despard à propos de Luxmore. Le major reconnaît pourquoi Shaitana pouvait le faire chanter et donne un récit de la mort que Poirot juge plus crédible que celui de la veuve."
+    },
+    {
+      "title": "Chapitre 22 · L’enquête à combeacre",
+      "page": 196,
+      "summary": "À Combeacre, Battle reprend le dossier de Mme Benson, qui avait bu le contenu d’un mauvais flacon. Il recueille peu de preuves matérielles, mais repart persuadé qu’Anne a provoqué cette erreur."
+    },
+    {
+      "title": "Chapitre 23 · Une paire de bas de soie",
+      "page": 199,
+      "summary": "Poirot teste les souvenirs d’Anne et l’invite avec Rhoda à choisir des bas. Après leur départ, il en compte dix-sept au lieu de dix-neuf : l’épreuve a mis au jour une habitude qu’Anne cherchait à dissimuler."
+    },
+    {
+      "title": "Chapitre 24 · Trois assassins éliminés",
+      "page": 207,
+      "summary": "Poirot présente à Battle les conclusions qu’il tire du jeu et des éléments recueillis sur chaque suspect. Alors qu’ils discutent encore de l’hypothèse Anne Meredith, Mme Lorrimer téléphone et demande à le voir immédiatement."
+    },
+    {
+      "title": "Chapitre 25 · Les aveux de madame lorrimer",
+      "page": 213,
+      "summary": "Mme Lorrimer reprend avec Poirot ses gestes et ses impressions durant la soirée. Il lui explique pourquoi un meurtre improvisé cadre mal avec son caractère. Elle lui répond pourtant que c’est elle qui a tué Shaitana."
+    },
+    {
+      "title": "Chapitre 26 · La vérité",
+      "page": 218,
+      "summary": "Poirot relève les failles de ses aveux et insiste pour savoir qui elle cherche à protéger. Mme Lorrimer finit par dire qu’elle a vu Anne se pencher sur Shaitana près de la cheminée et qu’elle en a conclu qu’Anne l’avait frappé."
+    },
+    {
+      "title": "Chapitre 27 · Le témoin oculaire",
+      "page": 227,
+      "summary": "Poirot prévient Battle et compte confronter Anne lors d’une visite le lendemain. Il reste préoccupé par la certitude du témoin et par la possibilité qu’elle ait pris un geste pour un autre."
+    },
+    {
+      "title": "Chapitre 28 · Suicide",
+      "page": 231,
+      "summary": "Mme Lorrimer est retrouvée morte après l’envoi de lettres qui paraissent confirmer son suicide. Roberts a été appelé auprès d’elle de bon matin. Pendant que Battle vérifie les circonstances, Poirot s’inquiète pour Rhoda et se rend à Wallingford."
+    },
+    {
+      "title": "Chapitre 29 · L’accident",
+      "page": 241,
+      "summary": "Anne provoque le chavirement de la barque qu’elle partage avec Rhoda. Despard se jette à l’eau et sauve Rhoda, tandis qu’Anne se noie. Le sauvetage rapproche Despard et Rhoda."
+    },
+    {
+      "title": "Chapitre 30 · Meurtre",
+      "page": 249,
+      "summary": "La mort d’Anne semble clore l’enquête, mais Poirot met en scène un témoignage pour faire réagir le docteur Roberts. Persuadé d’avoir été vu, celui-ci se trahit et Battle l’arrête."
+    },
+    {
+      "title": "Chapitre 31 · Cartes sur table",
+      "page": 256,
+      "summary": "Poirot reconstitue la soirée et explique comment le geste aperçu par Mme Lorrimer l’a trompée. Il relie la manière de jouer de Roberts à l’audace du meurtre et dévoile le rôle du faux témoin dans les aveux."
+    }
+  ],
+  "review_links": [
+    "https://booknode.com/cartes_sur_table_03052/commentaires?sort=date",
+    "https://www.fnac.com/Cartes-sur-table-Nouvelle-traduction-revisee/a11104007/avis"
+  ],
+  "editorialBadge": "jaune",
+  "rights_verified": true,
+  "published_at": "2026-12-02"
+}

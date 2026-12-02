@@ -1,6 +1,411 @@
 {
   "books": [
     {
+      "title": "Cartes sur table",
+      "author": "Agatha Christie",
+      "category": "Fiction",
+      "subcategory": "Suspense",
+      "published": true,
+      "pdfPages": 262,
+      "edition": {
+        "publisher": "Le Masque",
+        "language": "Français",
+        "original": "Cards on the Table · 1936",
+        "translator": "Louis Postif"
+      },
+      "summary": "Le collectionneur Shaitana invite à dîner quatre personnes qui enquêtent sur des crimes et quatre personnes qu’il soupçonne d’avoir déjà tué. Après le repas, deux tables de bridge se forment. Lorsque Hercule Poirot retrouve son hôte poignardé dans son fauteuil, les quatre suspects affirment n’avoir rien vu. Les souvenirs contradictoires des joueurs et leurs feuilles de marque deviennent les premiers indices.",
+      "chapterUnit": "Chapitres",
+      "chapters": [
+        {
+          "title": "Avant-propos de l’auteur",
+          "page": 4,
+          "summary": "Agatha Christie présente la règle de son énigme : quatre personnes auraient pu agir dans les mêmes circonstances. Elle invite le lecteur à départager les suspects en observant leur caractère et leur façon de prendre des risques."
+        },
+        {
+          "title": "Chapitre 1 · Monsieur shaitana",
+          "page": 5,
+          "summary": "Lors d’une exposition à Londres, Shaitana prétend devant Poirot connaître des assassins qui ont échappé à la justice. Il promet de lui en présenter à dîner. Poirot l’avertit du danger, puis accepte l’invitation."
+        },
+        {
+          "title": "Chapitre 2 · Une soirée chez m. shaitana",
+          "page": 12,
+          "summary": "Shaitana réunit quatre personnes liées aux enquêtes criminelles et quatre autres invités. Au cours du repas, il évoque différentes manières de déguiser un meurtre en accident. Ses propos, adressés à toute la table, prennent l’allure de menaces à peine voilées."
+        },
+        {
+          "title": "Chapitre 3 · Une partie de bridge",
+          "page": 22,
+          "summary": "Après le dîner, deux groupes jouent au bridge dans des pièces séparées. Poirot découvre Shaitana mort dans son fauteuil, frappé avec une arme prise dans le salon. Battle organise les premières constatations et interroge les quatre joueurs restés avec la victime."
+        },
+        {
+          "title": "Chapitre 4 · Est-ce le premier assassin ?",
+          "page": 32,
+          "summary": "Le docteur Roberts répond le premier. Il nie toute raison de tuer son hôte et décrit une partie pendant laquelle chacun a pu se lever. Son assurance attire autant l’attention de Poirot que ses souvenirs du jeu."
+        },
+        {
+          "title": "Chapitre 5 · Est-ce le deuxième assassin ?",
+          "page": 43,
+          "summary": "Mme Lorrimer déclare que Shaitana lui a parlé alors que la partie avait déjà commencé. Elle reconnaît les écritures sur les feuilles de marque et restitue l’ordre des manches, fournissant à Poirot des repères pour reconstituer la soirée."
+        },
+        {
+          "title": "Chapitre 6 · Est-ce le troisième assassin ?",
+          "page": 49,
+          "summary": "Anne Meredith dit que Shaitana lui faisait peur sans vouloir expliquer pourquoi. Après l’interrogatoire, Poirot remarque qu’elle a retourné sa feuille de score pour économiser le papier, un détail qui contraste avec sa tenue coûteuse."
+        },
+        {
+          "title": "Chapitre 7 · Est-ce le quatrième assassin ?",
+          "page": 56,
+          "summary": "Le major Despard admet qu’il détestait Shaitana et dit avoir compris ses allusions. Il nie cependant l’avoir tué et ne donne à Battle aucun élément qui permette d’exclure l’un des joueurs."
+        },
+        {
+          "title": "Chapitre 8 · Lequel ?",
+          "page": 61,
+          "summary": "Les quatre enquêteurs confrontent leurs impressions. Ariadne Oliver tient à participer aux recherches. Faute de moyen de distinguer les suspects grâce à la seule scène du crime, ils décident d’examiner leur passé."
+        },
+        {
+          "title": "Chapitre 9 · Le docteur roberts",
+          "page": 74,
+          "summary": "Battle se rend au cabinet du docteur Roberts et vérifie ce qu’il dit de sa clientèle. Celui-ci lui donne accès à ses dossiers et à ses produits médicaux. Les questions du policier font réapparaître une ancienne affaire qui touche à sa réputation."
+        },
+        {
+          "title": "Chapitre 10 · Le docteur roberts (suite)",
+          "page": 87,
+          "summary": "Poirot interroge Roberts sur ses annonces au bridge et sur les objets du salon. La comparaison entre ce qu’il a observé et ce dont il ne se souvient pas fournit au détective une première mesure de sa manière de jouer et d’agir."
+        },
+        {
+          "title": "Chapitre 11 · Madame lorrimer",
+          "page": 97,
+          "summary": "Mme Lorrimer décrit surtout le déroulement du bridge, dont elle a retenu les détails avec précision. Poirot, frappé par sa maîtrise, lui dit de le rappeler si elle a quelque chose à lui confier."
+        },
+        {
+          "title": "Chapitre 12 · Anne meredith",
+          "page": 105,
+          "summary": "Ariadne Oliver rend visite à Anne et à sa colocataire Rhoda Dawes. Elle questionne Anne sur le dîner et corrige son souvenir d’une remarque sur les médecins. L’arrivée de Despard interrompt leur conversation."
+        },
+        {
+          "title": "Chapitre 13 · Le deuxième visiteur",
+          "page": 113,
+          "summary": "Despard vient avertir Anne qu’elle devrait se faire conseiller dans cette affaire. Anne et Rhoda discutent ensuite de ses intentions et des raisons pour lesquelles il pourrait être lui aussi suspect."
+        },
+        {
+          "title": "Chapitre 14 · Le troisième visiteur",
+          "page": 124,
+          "summary": "Battle interroge Anne sur ses anciens emplois. Elle passe sous silence son séjour à Croftways, ce que Rhoda remarque aussitôt. Anne tente de faire passer l’omission pour un oubli sans importance."
+        },
+        {
+          "title": "Chapitre 15 · Le major despard",
+          "page": 134,
+          "summary": "Poirot rencontre Despard et observe qu’un homme le suit. Le major tient les soupçons à distance par l’ironie, mais un détail de leur conversation persuade Poirot qu’il lui cache quelque chose."
+        },
+        {
+          "title": "Chapitre 16 · Le témoignage d’elsie batt",
+          "page": 142,
+          "summary": "Sous prétexte de faire la cour à Elsie Batt, le sergent O’Connor lui fait raconter les rapports entre le docteur Roberts et les Craddock. Son témoignage révèle les tensions du ménage et donne à la police une raison d’examiner leurs décès."
+        },
+        {
+          "title": "Chapitre 17 · Le témoignage de rhoda dawes",
+          "page": 149,
+          "summary": "Rhoda rend visite à Mme Oliver et lui parle du passé d’Anne. Son récit ramène l’enquête vers Croftways, où Anne avait servi une femme morte empoisonnée. Mme Oliver, inquiète, lui recommande la prudence."
+        },
+        {
+          "title": "Chapitre 18 · Un intermède",
+          "page": 158,
+          "summary": "Anne déjeune avec Mme Lorrimer et lui demande si le meurtrier sera découvert. Plus tard, Rhoda évoque l’intérêt que Despard semble porter à Anne, sans lui confier ce qu’elle éprouve elle-même."
+        },
+        {
+          "title": "Chapitre 19 · Consultation",
+          "page": 165,
+          "summary": "Les enquêteurs échangent ce qu’ils ont appris des anciennes morts susceptibles de donner un mobile aux invités. Battle part vérifier l’affaire du Devon et envoie Poirot entendre la veuve du professeur Luxmore."
+        },
+        {
+          "title": "Chapitre 20 · Les révélations de madame luxmore",
+          "page": 182,
+          "summary": "Mme Luxmore raconte la mort de son mari au cours d’une expédition avec le major Despard. Elle charge le major tout en se présentant en victime. Poirot quitte l’entretien en doutant de la version qu’elle lui a servie."
+        },
+        {
+          "title": "Chapitre 21 · Le major despard",
+          "page": 190,
+          "summary": "Après avoir acheté dix-neuf paires de bas de soie, Poirot entend Despard à propos de Luxmore. Le major reconnaît pourquoi Shaitana pouvait le faire chanter et donne un récit de la mort que Poirot juge plus crédible que celui de la veuve."
+        },
+        {
+          "title": "Chapitre 22 · L’enquête à combeacre",
+          "page": 196,
+          "summary": "À Combeacre, Battle reprend le dossier de Mme Benson, qui avait bu le contenu d’un mauvais flacon. Il recueille peu de preuves matérielles, mais repart persuadé qu’Anne a provoqué cette erreur."
+        },
+        {
+          "title": "Chapitre 23 · Une paire de bas de soie",
+          "page": 199,
+          "summary": "Poirot teste les souvenirs d’Anne et l’invite avec Rhoda à choisir des bas. Après leur départ, il en compte dix-sept au lieu de dix-neuf : l’épreuve a mis au jour une habitude qu’Anne cherchait à dissimuler."
+        },
+        {
+          "title": "Chapitre 24 · Trois assassins éliminés",
+          "page": 207,
+          "summary": "Poirot présente à Battle les conclusions qu’il tire du jeu et des éléments recueillis sur chaque suspect. Alors qu’ils discutent encore de l’hypothèse Anne Meredith, Mme Lorrimer téléphone et demande à le voir immédiatement."
+        },
+        {
+          "title": "Chapitre 25 · Les aveux de madame lorrimer",
+          "page": 213,
+          "summary": "Mme Lorrimer reprend avec Poirot ses gestes et ses impressions durant la soirée. Il lui explique pourquoi un meurtre improvisé cadre mal avec son caractère. Elle lui répond pourtant que c’est elle qui a tué Shaitana."
+        },
+        {
+          "title": "Chapitre 26 · La vérité",
+          "page": 218,
+          "summary": "Poirot relève les failles de ses aveux et insiste pour savoir qui elle cherche à protéger. Mme Lorrimer finit par dire qu’elle a vu Anne se pencher sur Shaitana près de la cheminée et qu’elle en a conclu qu’Anne l’avait frappé."
+        },
+        {
+          "title": "Chapitre 27 · Le témoin oculaire",
+          "page": 227,
+          "summary": "Poirot prévient Battle et compte confronter Anne lors d’une visite le lendemain. Il reste préoccupé par la certitude du témoin et par la possibilité qu’elle ait pris un geste pour un autre."
+        },
+        {
+          "title": "Chapitre 28 · Suicide",
+          "page": 231,
+          "summary": "Mme Lorrimer est retrouvée morte après l’envoi de lettres qui paraissent confirmer son suicide. Roberts a été appelé auprès d’elle de bon matin. Pendant que Battle vérifie les circonstances, Poirot s’inquiète pour Rhoda et se rend à Wallingford."
+        },
+        {
+          "title": "Chapitre 29 · L’accident",
+          "page": 241,
+          "summary": "Anne provoque le chavirement de la barque qu’elle partage avec Rhoda. Despard se jette à l’eau et sauve Rhoda, tandis qu’Anne se noie. Le sauvetage rapproche Despard et Rhoda."
+        },
+        {
+          "title": "Chapitre 30 · Meurtre",
+          "page": 249,
+          "summary": "La mort d’Anne semble clore l’enquête, mais Poirot met en scène un témoignage pour faire réagir le docteur Roberts. Persuadé d’avoir été vu, celui-ci se trahit et Battle l’arrête."
+        },
+        {
+          "title": "Chapitre 31 · Cartes sur table",
+          "page": 256,
+          "summary": "Poirot reconstitue la soirée et explique comment le geste aperçu par Mme Lorrimer l’a trompée. Il relie la manière de jouer de Roberts à l’audace du meurtre et dévoile le rôle du faux témoin dans les aveux."
+        }
+      ],
+      "review_links": [
+        "https://booknode.com/cartes_sur_table_03052/commentaires?sort=date",
+        "https://www.fnac.com/Cartes-sur-table-Nouvelle-traduction-revisee/a11104007/avis"
+      ],
+      "editorialBadge": "jaune",
+      "rights_verified": true,
+      "published_at": "2026-12-02",
+      "id": "agatha-christie-cartes-sur-table",
+      "pdf_path": "livres/agatha-christie-cartes-sur-table/livre.pdf",
+      "cover_path": "livres/agatha-christie-cartes-sur-table/couverture.jpg"
+    },
+    {
+      "title": "L’Homme au complet marron",
+      "author": "Agatha Christie",
+      "category": "Fiction",
+      "subcategory": "Suspense",
+      "published": true,
+      "pdfPages": 236,
+      "edition": {
+        "publisher": "Le Masque",
+        "language": "Français",
+        "original": "The Man in the Brown Suit · 1924",
+        "translator": "Juliette Pary"
+      },
+      "summary": "Anne Beddingfeld voit un homme tomber sur la voie du métro londonien. Le papier qu’un inconnu laisse tomber la met sur la piste d’une femme étranglée dans une villa. Anne dépense son héritage dans un billet pour Le Cap et embarque sur le Kilmorden Castle, où ses recherches croisent une affaire de diamants et les intérêts d’un réseau criminel.",
+      "chapterUnit": "Chapitres",
+      "chapters": [
+        {
+          "title": "Prologue",
+          "page": 3,
+          "summary": "À Paris, la danseuse Nadine confie au comte Serge Pavlovitch qu’elle entend se défendre contre le chef d’un réseau criminel surnommé le Colonel. Elle compte pour cela sur un homme qu’elle a fait venir d’Afrique du Sud et qui est aussi son mari."
+        },
+        {
+          "title": "Chapitre 1",
+          "page": 10,
+          "summary": "Anne Beddingfeld présente son père, un préhistorien absorbé par ses recherches, et raconte son enfance loin des aventures dont elle rêve. Une maladie emporte son père et la laisse seule avec un héritage modeste."
+        },
+        {
+          "title": "Chapitre 2",
+          "page": 17,
+          "summary": "Orpheline, Anne accepte l’invitation des Flemming à Londres. Elle se sent vite à l’étroit dans le rôle de jeune fille à protéger que lui réserve son entourage et se prend à imaginer la vie qu’elle voudrait mener."
+        },
+        {
+          "title": "Chapitre 3",
+          "page": 24,
+          "summary": "Anne voit un homme tomber sur la voie du métro après avoir paru reconnaître quelqu’un. Un prétendu médecin examine le corps et laisse tomber un papier. La presse révèle ensuite que le mort possédait un permis de visite pour la Villa du Moulin, où une femme vient d’être retrouvée étranglée."
+        },
+        {
+          "title": "Chapitre 4",
+          "page": 30,
+          "summary": "Anne fait part à la police de ses observations : l’homme qui s’est dit médecin s’est éclipsé, et sa façon d’examiner la victime lui a paru anormale. L’inspecteur ne suit pas ses déductions, mais le signalement du visiteur en complet marron lui donne une piste."
+        },
+        {
+          "title": "Chapitre 5",
+          "page": 36,
+          "summary": "Anne obtient une entrevue avec le patron de presse lord Nasby. Elle lui propose d’enquêter pour son journal et cherche ainsi à transformer l’affaire du complet marron en occasion de gagner sa vie."
+        },
+        {
+          "title": "Chapitre 6",
+          "page": 40,
+          "summary": "En se faisant passer pour une locataire potentielle, Anne obtient un permis pour visiter la Villa du Moulin. L’accès à la maison lui permet de reprendre l’itinéraire des personnes liées au meurtre."
+        },
+        {
+          "title": "Chapitre 7",
+          "page": 47,
+          "summary": "Anne examine la pièce du crime et s’intéresse à des pellicules photographiques. En recoupant le billet trouvé au métro avec l’horaire du Kilmorden Castle, elle dépense son héritage dans un billet pour Le Cap."
+        },
+        {
+          "title": "Chapitre 8",
+          "page": 51,
+          "summary": "Dans son journal, sir Eustace Pedler revient sur le meurtre commis dans sa villa et sur les ennuis que son secrétaire Pagett lui prédit. Un inconnu le convainc de l’engager à son tour comme secrétaire, sous le nom de Harry Rayburn."
+        },
+        {
+          "title": "Chapitre 9",
+          "page": 58,
+          "summary": "Sur le paquebot, Anne souffre du mal de mer et fait la connaissance de Suzanne Blair. Les intrigues autour de la cabine 17 l’amènent à relire le billet comme un rendez-vous fixé au 22, à une heure du matin."
+        },
+        {
+          "title": "Chapitre 10",
+          "page": 69,
+          "summary": "Anne attend le rendez-vous, mais c’est dans sa propre cabine qu’un homme grièvement blessé vient s’effondrer. Elle lui porte secours. Quand il repart, il promet de s’acquitter un jour de sa dette sans lui expliquer ce qui lui est arrivé."
+        },
+        {
+          "title": "Chapitre 11",
+          "page": 74,
+          "summary": "Anne classe ses suspects et interroge le révérend Chichester, qui insistait pour occuper la cabine 17. Elle s’interroge aussi sur les questions du colonel Race : cherche-t-il des renseignements ou vérifie-t-il qu’elle est bien la fille du préhistorien ?"
+        },
+        {
+          "title": "Chapitre 12",
+          "page": 80,
+          "summary": "Le journal de Pedler raconte la concurrence entre Pagett et Chichester pour la cabine 17. Pedler s’amuse des réactions de Pagett lorsqu’il est question de son séjour en Italie et commence à lui supposer un secret."
+        },
+        {
+          "title": "Chapitre 13",
+          "page": 84,
+          "summary": "Au bal masqué, la conversation rapporte l’histoire de diamants volés et du jeune Eardsley, autrefois compromis dans l’affaire. Anne relève les liens possibles avec Rayburn et apprend que Race est l’héritier de sir Laurence Eardsley."
+        },
+        {
+          "title": "Chapitre 14",
+          "page": 89,
+          "summary": "Anne se confie à Suzanne et lui explique sa lecture du billet. En revenant sur ce qui a circulé entre leurs cabines, elles ouvrent un étui à pellicule que Suzanne avait conservé. Son contenu se révèle être un lot de diamants."
+        },
+        {
+          "title": "Chapitre 15",
+          "page": 96,
+          "summary": "Anne et Suzanne rapprochent les diamants du récit entendu la veille et tentent d’identifier la personne qui les cherchait. Suzanne songe que Rayburn pourrait avoir tué la femme de la villa, mais Anne refuse de croire à cette version."
+        },
+        {
+          "title": "Chapitre 16",
+          "page": 102,
+          "summary": "Anne questionne Race, cherche à savoir où elle a déjà vu Pagett et retrouve Rayburn. Leur conversation montre qu’elle avance vers la vérité, même si Rayburn essaie de la tenir à distance."
+        },
+        {
+          "title": "Chapitre 17",
+          "page": 111,
+          "summary": "Arrivé au Cap, Pedler revient sur la disparition de son secrétaire et sur les conséquences possibles pour ses projets. Il envisage d’engager Anne par intérim, malgré l’opposition inattendue de Pagett."
+        },
+        {
+          "title": "Chapitre 18",
+          "page": 115,
+          "summary": "À l’arrivée au Cap, Rayburn présente ses excuses à Anne et la prévient qu’elle court un danger. Elle suit pourtant une invitation liée à ses recherches et comprend trop tard que l’homme qui la reçoit l’a attirée dans un piège."
+        },
+        {
+          "title": "Chapitre 19",
+          "page": 119,
+          "summary": "Retenue par des hommes qui veulent la faire parler, Anne réussit à s’échapper. Elle comprend que Chichester cherche les diamants pour le Colonel, mais le paquebot a déjà appareillé quand elle arrive au port pour vérifier sa destination."
+        },
+        {
+          "title": "Chapitre 20",
+          "page": 126,
+          "summary": "Anne retrouve Suzanne et lui raconte sa mésaventure. Elles organisent la suite sous couverture : Suzanne laisse croire qu’Anne part seule à Durban afin de détourner l’attention de ceux qui la surveillent."
+        },
+        {
+          "title": "Chapitre 21",
+          "page": 134,
+          "summary": "Anne échappe à ceux qui la suivent, rejoint le train et réapparaît auprès de Pedler sous l’identité de Miss Pettigrew. Race surprend certains détails de la scène, sans révéler tout ce qu’il a compris."
+        },
+        {
+          "title": "Chapitre 22",
+          "page": 140,
+          "summary": "Pedler décrit les tensions politiques à Johannesburg et ses contrariétés de voyage. Les achats de Suzanne et d’Anne auprès des vendeurs rencontrés en chemin semblent anecdotiques, mais comptent pour la suite de l’affaire."
+        },
+        {
+          "title": "Chapitre 23",
+          "page": 145,
+          "summary": "Anne et Suzanne discutent du rôle de Pagett et de ce qu’il a pu faire à bord. Les articles qu’Anne a envoyés plaisent à lord Nasby, qui lui confie officiellement la poursuite de l’enquête. Elle laisse les autres soupçonner Rayburn pour continuer à chercher le vrai meurtrier."
+        },
+        {
+          "title": "Chapitre 24",
+          "page": 148,
+          "summary": "Anne refuse la demande en mariage de Race et lui avoue qu’elle aime un autre homme. Plus tard, une course nocturne sur un chemin trompeur se termine par une chute dans un ravin."
+        },
+        {
+          "title": "Chapitre 25",
+          "page": 154,
+          "summary": "Anne se réveille blessée, recueillie par Rayburn dans un refuge isolé. Elle l’interroge sur sa présence et lui dit qu’elle connaît le nom de Harry Lucas. Il accepte de lui raconter son histoire."
+        },
+        {
+          "title": "Chapitre 26",
+          "page": 165,
+          "summary": "Rayburn fait le récit de son passé, du vol des diamants, du rôle de Nadine et de la manœuvre qui l’a compromis. Il explique pourquoi le Colonel veut retrouver les pierres et comment Carton a été chargé de les cacher à bord."
+        },
+        {
+          "title": "Chapitre 27",
+          "page": 173,
+          "summary": "Anne raconte à Harry la découverte des diamants et ce qu’elle sait du réseau. Les dangers de l’enquête les obligent à parler franchement de leur avenir et à reconnaître qu’ils veulent rester ensemble."
+        },
+        {
+          "title": "Chapitre 28",
+          "page": 182,
+          "summary": "Pedler, dans son journal, décrit l’inquiétude de Suzanne pour Anne et prépare son départ avec Miss Pettigrew. Il charge Pagett de réceptionner et de garder les colis de Suzanne."
+        },
+        {
+          "title": "Chapitre 29",
+          "page": 187,
+          "summary": "Johannesburg est en proie aux troubles. Pedler apprend qu’Anne a survécu et entend les soupçons de la police au sujet de Miss Pettigrew, aperçue dans une boutique liée à une organisation clandestine."
+        },
+        {
+          "title": "Chapitre 30",
+          "page": 193,
+          "summary": "À Kimberley, Anne retrouve Suzanne puis interroge Pagett. Son explication donne un sens inattendu à ses cachotteries. Une dépêche signée Harry invite ensuite Anne à se rendre à Johannesburg, ce qui l’oblige à décider si elle doit suivre les instructions."
+        },
+        {
+          "title": "Chapitre 31",
+          "page": 199,
+          "summary": "Pedler note les révélations de Pagett au sujet de Miss Pettigrew. Intrigué par la boutique que la police surveille, il y entre lui-même et se laisse conduire dans l’arrière-boutique."
+        },
+        {
+          "title": "Chapitre 32",
+          "page": 205,
+          "summary": "Anne obtient de Suzanne qu’elle la laisse agir et se fait mener jusqu’au Colonel. Elle découvre qu’il s’agit de Pedler et reconnaît le rôle de Minks dans ses déguisements. Quand elle se retrouve seule, elle trouve un revolver dans ses affaires."
+        },
+        {
+          "title": "Chapitre 33",
+          "page": 218,
+          "summary": "Harry intervient alors qu’Anne est aux mains de Pedler. Anne révèle que les pierres qu’il croyait avoir fait disparaître étaient sans valeur : Suzanne a caché les véritables diamants dans une girafe en bois."
+        },
+        {
+          "title": "Chapitre 34",
+          "page": 226,
+          "summary": "Race annonce à Anne qu’il a reconnu Harry et révèle son identité : c’est John Harold Eardsley. Le vrai Harry Lucas a été tué à la guerre. La révélation change le sens du récit qu’Anne a entendu dans le refuge."
+        },
+        {
+          "title": "Chapitre 35",
+          "page": 229,
+          "summary": "Après le départ de Race, Anne et Harry s’expliquent sur ce nom d’emprunt et sur leur avenir. Anne lui confirme qu’elle veut le suivre par goût de cette vie, sans regret pour ce qu’elle laisse derrière elle."
+        },
+        {
+          "title": "Chapitre 36",
+          "page": 233,
+          "summary": "Deux ans plus tard, Anne écrit de l’île où elle vit avec Harry. Elle donne des nouvelles de Suzanne et de Pedler à travers leurs lettres, puis raconte la naissance de son fils avec l’humour qui ouvrait son récit."
+        }
+      ],
+      "review_links": [
+        "https://booknode.com/lhomme_au_complet_marron_055400/commentaires?sort=date"
+      ],
+      "shelves": [
+        {
+          "genre": "fiction",
+          "sub": "4"
+        }
+      ],
+      "rights_verified": true,
+      "published_at": "2026-12-02",
+      "id": "agatha-christie-homme-au-complet-marron",
+      "pdf_path": "livres/agatha-christie-homme-au-complet-marron/livre.pdf",
+      "cover_path": "livres/agatha-christie-homme-au-complet-marron/couverture.jpg"
+    },
+    {
       "title": "Meurtre en Mésopotamie",
       "author": "Agatha Christie",
       "category": "Fiction",
@@ -191,6 +596,148 @@
       "id": "agatha-christie-meurtre-en-mesopotamie",
       "pdf_path": "livres/agatha-christie-meurtre-en-mesopotamie/livre.pdf",
       "cover_path": "livres/agatha-christie-meurtre-en-mesopotamie/couverture.jpg"
+    },
+    {
+      "title": "Un meurtre est-il facile ?",
+      "author": "Agatha Christie",
+      "category": "Fiction",
+      "subcategory": "Suspense",
+      "published": true,
+      "pdfPages": 253,
+      "edition": {
+        "publisher": "Le Masque",
+        "language": "Français",
+        "original": "Murder Is Easy · 1939",
+        "translator": "Michel Le Houbib"
+      },
+      "summary": "Dans un train pour Londres, Lavinia Pinkerton confie à Luke Fitzwilliam qu’un meurtrier sévit à Wychwood et que le docteur Humbleby risque d’être sa prochaine victime. Luke la croit trop imaginative. Mais Pinkerton meurt avant d’avoir parlé à la police, puis le médecin décède à son tour. Sous prétexte d’étudier le folklore local, Luke se rend au village pour enquêter sur ces morts.",
+      "chapterUnit": "Chapitres",
+      "chapters": [
+        {
+          "title": "Chapitre 1 · Compagnons de voyage",
+          "page": 4,
+          "summary": "De retour en Angleterre, l’ancien policier Luke Fitzwilliam partage un trajet en train avec Lavinia Pinkerton. Elle se rend à Scotland Yard pour signaler une série de morts à Wychwood et annonce que le docteur Humbleby sera la prochaine victime."
+        },
+        {
+          "title": "Chapitre 2 · Avis de décès",
+          "page": 16,
+          "summary": "Luke apprend que Miss Pinkerton a été renversée à Londres. Plus tard, l’avis de décès de Humbleby le convainc de revenir sur son premier jugement. Son ami Jimmy Lorrimer l’aide à trouver un prétexte pour séjourner à Wychwood."
+        },
+        {
+          "title": "Chapitre 3 · La sorcière sans balai",
+          "page": 26,
+          "summary": "Reçu à Ashe Manor par lord Whitfield et sa fiancée Bridget Conway, Luke découvre les rapports entre les habitants du village. Le récit de la blessure suivie de la mort de Humbleby lui fait douter de l’explication médicale tenue pour acquise."
+        },
+        {
+          "title": "Chapitre 4 · Luke se met au travail…",
+          "page": 37,
+          "summary": "Sous couvert de recueillir des légendes locales, Luke commence à repérer les familles et les lieux liés aux décès. Bridget lui parle notamment de Tommy Pierce. Leur échange sur la cruauté des enfants révèle que certains adultes du village pourraient la pratiquer eux aussi."
+        },
+        {
+          "title": "Chapitre 5 · Visite à miss waynflete",
+          "page": 49,
+          "summary": "Bridget présente Luke à Honoria Waynflete, la bibliothécaire. La visite lui donne une nouvelle piste sans lever ses doutes sur la réalité des crimes. Après leur départ, Bridget le presse de lui dire pourquoi il est vraiment venu."
+        },
+        {
+          "title": "Chapitre 6 · Peinture pour chapeaux",
+          "page": 66,
+          "summary": "Luke révèle à Bridget qu’il enquête sur les décès. Ils reviennent sur la mort d’Amy Gibbs, qui a avalé de la peinture pour chapeaux, et sur la possibilité d’une substitution volontaire. Ils conviennent de garder leur enquête à l’écart de Whitfield et de ses journaux."
+        },
+        {
+          "title": "Chapitre 7 · Hypothèses",
+          "page": 76,
+          "summary": "Luke dresse une liste des victimes possibles et des habitants qui auraient pu les tuer. En essayant d’attribuer un mobile à chacun, il constate à quel point ses raisonnements reposent sur des suppositions et finit par brûler ses notes."
+        },
+        {
+          "title": "Chapitre 8 · Le docteur thomas",
+          "page": 80,
+          "summary": "Luke aborde la question du meurtre avec le docteur Thomas. L’assurance avec laquelle le médecin explique comment un criminel peut éviter les erreurs fait hésiter Luke entre l’hypothèse d’une simple provocation et celle d’un interlocuteur beaucoup plus habile qu’il n’y paraît."
+        },
+        {
+          "title": "Chapitre 9 · Mrs pierce parle",
+          "page": 90,
+          "summary": "Mrs Pierce décrit son fils Tommy, ses imitations et les rancunes que ses farces pouvaient susciter. En sortant, Luke aperçoit Bridget avec l’antiquaire Ellsworthy sur la colline liée aux légendes de sorcellerie."
+        },
+        {
+          "title": "Chapitre 10 · Rose humbleby",
+          "page": 97,
+          "summary": "Rose Humbleby parle à Luke de son père et des inquiétudes que Miss Pinkerton avait exprimées. Lorsque Luke comprend que ces inquiétudes concernaient aussi Bridget, il l’en avertit. Elle répond par une plaisanterie qui ne dissipe pas sa crainte."
+        },
+        {
+          "title": "Chapitre 11 · La vie privée du major horton",
+          "page": 110,
+          "summary": "Luke rend visite au major Horton et l’interroge sous couvert de s’intéresser à son ancienne vie coloniale. Il s’efforce de savoir si le major regrette sincèrement sa femme ou si leur mariage difficile lui donnait un mobile."
+        },
+        {
+          "title": "Chapitre 12 · Passes d’armes",
+          "page": 122,
+          "summary": "Au cours d’un après-midi de tennis, Luke et Bridget mettent à l’épreuve les intentions qu’ils se prêtent. Luke apprend aussi que Thomas était absent une bonne partie du jour où Miss Pinkerton est morte et retient l’avertissement de la veuve Humbleby."
+        },
+        {
+          "title": "Chapitre 13 · Miss waynflete parle",
+          "page": 136,
+          "summary": "Honoria Waynflete montre à Luke comment on aurait pu accéder à la chambre d’Amy par une fenêtre. Elle revient aussi sur l’époque où elle devait épouser Gordon Whitfield. Cette confidence éclaire les liens entre les deux personnages."
+        },
+        {
+          "title": "Chapitre 14 · Luke fait le point",
+          "page": 149,
+          "summary": "Luke interroge Mrs Church sur les fréquentations d’Amy, puis reprend l’ensemble de ses hypothèses. Il comprend qu’aucun portrait psychologique ne remplacera une preuve et se surprend à attendre un nouveau crime pour sortir de l’impasse."
+        },
+        {
+          "title": "Chapitre 15 · Un chauffeur insolent",
+          "page": 163,
+          "summary": "Luke abandonne peu à peu son prétexte folklorique. Il assiste aux tensions provoquées par le chauffeur de Whitfield et entend de la bouche du lord une autre version de sa rupture avec Honoria."
+        },
+        {
+          "title": "Chapitre 16 · La pomme de pin",
+          "page": 175,
+          "summary": "Luke découvre le corps du chauffeur et observe des allées et venues qui le persuadent, trop vite, de la culpabilité d’Ellsworthy. En revenant auprès de Bridget, il lui parle de ce qu’il a vu et leur rapprochement devient explicite."
+        },
+        {
+          "title": "Chapitre 17 · Lord whitfield parle",
+          "page": 186,
+          "summary": "La mort du chauffeur est examinée. Whitfield expose à Luke sa conviction que les personnes qui l’ont offensé ont toutes été punies. En rapprochant ces propos des occasions qu’a eues le lord d’approcher les victimes, Luke change de suspect."
+        },
+        {
+          "title": "Chapitre 18 · Conférences à londres",
+          "page": 195,
+          "summary": "À Londres, Luke soumet ses soupçons à Scotland Yard et insiste sur le numéro de la voiture qui a renversé Miss Pinkerton. Honoria l’exhorte ensuite à faire partir Bridget, dont elle dit craindre pour la vie."
+        },
+        {
+          "title": "Chapitre 19 · Fiançailles rompues",
+          "page": 202,
+          "summary": "Bridget annonce à Whitfield qu’elle rompt leurs fiançailles. Le lord prend la nouvelle comme un affront. Luke entraîne Bridget hors d’Ashe Manor et lui avoue enfin qu’il soupçonne son ancien fiancé d’être le meurtrier."
+        },
+        {
+          "title": "Chapitre 20 · Ensemble !",
+          "page": 212,
+          "summary": "Luke explique à Bridget pourquoi les morts lui paraissent toutes ramener à Whitfield. Elle refuse de fuir le village et décide d’accepter l’hospitalité d’Honoria pour prendre elle-même part à l’enquête."
+        },
+        {
+          "title": "Chapitre 21 · « oh ! pourquoi te promènes-tu dans les champs avec des gants ? »",
+          "page": 220,
+          "summary": "Restée seule avec Bridget, Honoria essaie de l’empoisonner puis l’emmène se promener. Elle révèle son désir de faire accuser Whitfield et finit par attaquer Bridget, qui lutte pour se défendre et appelle Luke au secours."
+        },
+        {
+          "title": "Chapitre 22 · Mrs humbleby parle",
+          "page": 237,
+          "summary": "Luke rencontre le superintendant Battle, puis écoute le récit de Mrs Humbleby. Les détails qu’elle livre sur l’intervention d’Honoria auprès de son mari l’alertent. Il part à la recherche de Bridget et arrive à temps pour la dégager."
+        },
+        {
+          "title": "Chapitre 23 · Recommencement",
+          "page": 245,
+          "summary": "L’enquête revient sur la façon dont Honoria a exploité les querelles de Whitfield pour lui faire porter ses crimes. Luke et Bridget comprennent ce qui les empêchait de se faire confiance et envisagent de commencer une vie ensemble."
+        }
+      ],
+      "review_links": [
+        "https://booknode.com/un_meurtre_est_il_facile_044557/commentaires",
+        "https://christiereader.blogspot.com/2009/08/murder-is-easy-1939.html"
+      ],
+      "rights_verified": true,
+      "published_at": "2026-12-02",
+      "id": "agatha-christie-un-meurtre-est-il-facile",
+      "pdf_path": "livres/agatha-christie-un-meurtre-est-il-facile/livre.pdf",
+      "cover_path": "livres/agatha-christie-un-meurtre-est-il-facile/couverture.jpg"
     },
     {
       "title": "Le Couteau sur la nuque",

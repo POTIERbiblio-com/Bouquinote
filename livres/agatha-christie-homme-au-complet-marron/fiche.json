@@ -1,0 +1,214 @@
+{
+  "title": "L’Homme au complet marron",
+  "author": "Agatha Christie",
+  "category": "Fiction",
+  "subcategory": "Suspense",
+  "published": true,
+  "pdfPages": 236,
+  "edition": {
+    "publisher": "Le Masque",
+    "language": "Français",
+    "original": "The Man in the Brown Suit · 1924",
+    "translator": "Juliette Pary"
+  },
+  "summary": "Anne Beddingfeld voit un homme tomber sur la voie du métro londonien. Le papier qu’un inconnu laisse tomber la met sur la piste d’une femme étranglée dans une villa. Anne dépense son héritage dans un billet pour Le Cap et embarque sur le Kilmorden Castle, où ses recherches croisent une affaire de diamants et les intérêts d’un réseau criminel.",
+  "chapterUnit": "Chapitres",
+  "chapters": [
+    {
+      "title": "Prologue",
+      "page": 3,
+      "summary": "À Paris, la danseuse Nadine confie au comte Serge Pavlovitch qu’elle entend se défendre contre le chef d’un réseau criminel surnommé le Colonel. Elle compte pour cela sur un homme qu’elle a fait venir d’Afrique du Sud et qui est aussi son mari."
+    },
+    {
+      "title": "Chapitre 1",
+      "page": 10,
+      "summary": "Anne Beddingfeld présente son père, un préhistorien absorbé par ses recherches, et raconte son enfance loin des aventures dont elle rêve. Une maladie emporte son père et la laisse seule avec un héritage modeste."
+    },
+    {
+      "title": "Chapitre 2",
+      "page": 17,
+      "summary": "Orpheline, Anne accepte l’invitation des Flemming à Londres. Elle se sent vite à l’étroit dans le rôle de jeune fille à protéger que lui réserve son entourage et se prend à imaginer la vie qu’elle voudrait mener."
+    },
+    {
+      "title": "Chapitre 3",
+      "page": 24,
+      "summary": "Anne voit un homme tomber sur la voie du métro après avoir paru reconnaître quelqu’un. Un prétendu médecin examine le corps et laisse tomber un papier. La presse révèle ensuite que le mort possédait un permis de visite pour la Villa du Moulin, où une femme vient d’être retrouvée étranglée."
+    },
+    {
+      "title": "Chapitre 4",
+      "page": 30,
+      "summary": "Anne fait part à la police de ses observations : l’homme qui s’est dit médecin s’est éclipsé, et sa façon d’examiner la victime lui a paru anormale. L’inspecteur ne suit pas ses déductions, mais le signalement du visiteur en complet marron lui donne une piste."
+    },
+    {
+      "title": "Chapitre 5",
+      "page": 36,
+      "summary": "Anne obtient une entrevue avec le patron de presse lord Nasby. Elle lui propose d’enquêter pour son journal et cherche ainsi à transformer l’affaire du complet marron en occasion de gagner sa vie."
+    },
+    {
+      "title": "Chapitre 6",
+      "page": 40,
+      "summary": "En se faisant passer pour une locataire potentielle, Anne obtient un permis pour visiter la Villa du Moulin. L’accès à la maison lui permet de reprendre l’itinéraire des personnes liées au meurtre."
+    },
+    {
+      "title": "Chapitre 7",
+      "page": 47,
+      "summary": "Anne examine la pièce du crime et s’intéresse à des pellicules photographiques. En recoupant le billet trouvé au métro avec l’horaire du Kilmorden Castle, elle dépense son héritage dans un billet pour Le Cap."
+    },
+    {
+      "title": "Chapitre 8",
+      "page": 51,
+      "summary": "Dans son journal, sir Eustace Pedler revient sur le meurtre commis dans sa villa et sur les ennuis que son secrétaire Pagett lui prédit. Un inconnu le convainc de l’engager à son tour comme secrétaire, sous le nom de Harry Rayburn."
+    },
+    {
+      "title": "Chapitre 9",
+      "page": 58,
+      "summary": "Sur le paquebot, Anne souffre du mal de mer et fait la connaissance de Suzanne Blair. Les intrigues autour de la cabine 17 l’amènent à relire le billet comme un rendez-vous fixé au 22, à une heure du matin."
+    },
+    {
+      "title": "Chapitre 10",
+      "page": 69,
+      "summary": "Anne attend le rendez-vous, mais c’est dans sa propre cabine qu’un homme grièvement blessé vient s’effondrer. Elle lui porte secours. Quand il repart, il promet de s’acquitter un jour de sa dette sans lui expliquer ce qui lui est arrivé."
+    },
+    {
+      "title": "Chapitre 11",
+      "page": 74,
+      "summary": "Anne classe ses suspects et interroge le révérend Chichester, qui insistait pour occuper la cabine 17. Elle s’interroge aussi sur les questions du colonel Race : cherche-t-il des renseignements ou vérifie-t-il qu’elle est bien la fille du préhistorien ?"
+    },
+    {
+      "title": "Chapitre 12",
+      "page": 80,
+      "summary": "Le journal de Pedler raconte la concurrence entre Pagett et Chichester pour la cabine 17. Pedler s’amuse des réactions de Pagett lorsqu’il est question de son séjour en Italie et commence à lui supposer un secret."
+    },
+    {
+      "title": "Chapitre 13",
+      "page": 84,
+      "summary": "Au bal masqué, la conversation rapporte l’histoire de diamants volés et du jeune Eardsley, autrefois compromis dans l’affaire. Anne relève les liens possibles avec Rayburn et apprend que Race est l’héritier de sir Laurence Eardsley."
+    },
+    {
+      "title": "Chapitre 14",
+      "page": 89,
+      "summary": "Anne se confie à Suzanne et lui explique sa lecture du billet. En revenant sur ce qui a circulé entre leurs cabines, elles ouvrent un étui à pellicule que Suzanne avait conservé. Son contenu se révèle être un lot de diamants."
+    },
+    {
+      "title": "Chapitre 15",
+      "page": 96,
+      "summary": "Anne et Suzanne rapprochent les diamants du récit entendu la veille et tentent d’identifier la personne qui les cherchait. Suzanne songe que Rayburn pourrait avoir tué la femme de la villa, mais Anne refuse de croire à cette version."
+    },
+    {
+      "title": "Chapitre 16",
+      "page": 102,
+      "summary": "Anne questionne Race, cherche à savoir où elle a déjà vu Pagett et retrouve Rayburn. Leur conversation montre qu’elle avance vers la vérité, même si Rayburn essaie de la tenir à distance."
+    },
+    {
+      "title": "Chapitre 17",
+      "page": 111,
+      "summary": "Arrivé au Cap, Pedler revient sur la disparition de son secrétaire et sur les conséquences possibles pour ses projets. Il envisage d’engager Anne par intérim, malgré l’opposition inattendue de Pagett."
+    },
+    {
+      "title": "Chapitre 18",
+      "page": 115,
+      "summary": "À l’arrivée au Cap, Rayburn présente ses excuses à Anne et la prévient qu’elle court un danger. Elle suit pourtant une invitation liée à ses recherches et comprend trop tard que l’homme qui la reçoit l’a attirée dans un piège."
+    },
+    {
+      "title": "Chapitre 19",
+      "page": 119,
+      "summary": "Retenue par des hommes qui veulent la faire parler, Anne réussit à s’échapper. Elle comprend que Chichester cherche les diamants pour le Colonel, mais le paquebot a déjà appareillé quand elle arrive au port pour vérifier sa destination."
+    },
+    {
+      "title": "Chapitre 20",
+      "page": 126,
+      "summary": "Anne retrouve Suzanne et lui raconte sa mésaventure. Elles organisent la suite sous couverture : Suzanne laisse croire qu’Anne part seule à Durban afin de détourner l’attention de ceux qui la surveillent."
+    },
+    {
+      "title": "Chapitre 21",
+      "page": 134,
+      "summary": "Anne échappe à ceux qui la suivent, rejoint le train et réapparaît auprès de Pedler sous l’identité de Miss Pettigrew. Race surprend certains détails de la scène, sans révéler tout ce qu’il a compris."
+    },
+    {
+      "title": "Chapitre 22",
+      "page": 140,
+      "summary": "Pedler décrit les tensions politiques à Johannesburg et ses contrariétés de voyage. Les achats de Suzanne et d’Anne auprès des vendeurs rencontrés en chemin semblent anecdotiques, mais comptent pour la suite de l’affaire."
+    },
+    {
+      "title": "Chapitre 23",
+      "page": 145,
+      "summary": "Anne et Suzanne discutent du rôle de Pagett et de ce qu’il a pu faire à bord. Les articles qu’Anne a envoyés plaisent à lord Nasby, qui lui confie officiellement la poursuite de l’enquête. Elle laisse les autres soupçonner Rayburn pour continuer à chercher le vrai meurtrier."
+    },
+    {
+      "title": "Chapitre 24",
+      "page": 148,
+      "summary": "Anne refuse la demande en mariage de Race et lui avoue qu’elle aime un autre homme. Plus tard, une course nocturne sur un chemin trompeur se termine par une chute dans un ravin."
+    },
+    {
+      "title": "Chapitre 25",
+      "page": 154,
+      "summary": "Anne se réveille blessée, recueillie par Rayburn dans un refuge isolé. Elle l’interroge sur sa présence et lui dit qu’elle connaît le nom de Harry Lucas. Il accepte de lui raconter son histoire."
+    },
+    {
+      "title": "Chapitre 26",
+      "page": 165,
+      "summary": "Rayburn fait le récit de son passé, du vol des diamants, du rôle de Nadine et de la manœuvre qui l’a compromis. Il explique pourquoi le Colonel veut retrouver les pierres et comment Carton a été chargé de les cacher à bord."
+    },
+    {
+      "title": "Chapitre 27",
+      "page": 173,
+      "summary": "Anne raconte à Harry la découverte des diamants et ce qu’elle sait du réseau. Les dangers de l’enquête les obligent à parler franchement de leur avenir et à reconnaître qu’ils veulent rester ensemble."
+    },
+    {
+      "title": "Chapitre 28",
+      "page": 182,
+      "summary": "Pedler, dans son journal, décrit l’inquiétude de Suzanne pour Anne et prépare son départ avec Miss Pettigrew. Il charge Pagett de réceptionner et de garder les colis de Suzanne."
+    },
+    {
+      "title": "Chapitre 29",
+      "page": 187,
+      "summary": "Johannesburg est en proie aux troubles. Pedler apprend qu’Anne a survécu et entend les soupçons de la police au sujet de Miss Pettigrew, aperçue dans une boutique liée à une organisation clandestine."
+    },
+    {
+      "title": "Chapitre 30",
+      "page": 193,
+      "summary": "À Kimberley, Anne retrouve Suzanne puis interroge Pagett. Son explication donne un sens inattendu à ses cachotteries. Une dépêche signée Harry invite ensuite Anne à se rendre à Johannesburg, ce qui l’oblige à décider si elle doit suivre les instructions."
+    },
+    {
+      "title": "Chapitre 31",
+      "page": 199,
+      "summary": "Pedler note les révélations de Pagett au sujet de Miss Pettigrew. Intrigué par la boutique que la police surveille, il y entre lui-même et se laisse conduire dans l’arrière-boutique."
+    },
+    {
+      "title": "Chapitre 32",
+      "page": 205,
+      "summary": "Anne obtient de Suzanne qu’elle la laisse agir et se fait mener jusqu’au Colonel. Elle découvre qu’il s’agit de Pedler et reconnaît le rôle de Minks dans ses déguisements. Quand elle se retrouve seule, elle trouve un revolver dans ses affaires."
+    },
+    {
+      "title": "Chapitre 33",
+      "page": 218,
+      "summary": "Harry intervient alors qu’Anne est aux mains de Pedler. Anne révèle que les pierres qu’il croyait avoir fait disparaître étaient sans valeur : Suzanne a caché les véritables diamants dans une girafe en bois."
+    },
+    {
+      "title": "Chapitre 34",
+      "page": 226,
+      "summary": "Race annonce à Anne qu’il a reconnu Harry et révèle son identité : c’est John Harold Eardsley. Le vrai Harry Lucas a été tué à la guerre. La révélation change le sens du récit qu’Anne a entendu dans le refuge."
+    },
+    {
+      "title": "Chapitre 35",
+      "page": 229,
+      "summary": "Après le départ de Race, Anne et Harry s’expliquent sur ce nom d’emprunt et sur leur avenir. Anne lui confirme qu’elle veut le suivre par goût de cette vie, sans regret pour ce qu’elle laisse derrière elle."
+    },
+    {
+      "title": "Chapitre 36",
+      "page": 233,
+      "summary": "Deux ans plus tard, Anne écrit de l’île où elle vit avec Harry. Elle donne des nouvelles de Suzanne et de Pedler à travers leurs lettres, puis raconte la naissance de son fils avec l’humour qui ouvrait son récit."
+    }
+  ],
+  "review_links": [
+    "https://booknode.com/lhomme_au_complet_marron_055400/commentaires?sort=date"
+  ],
+  "shelves": [
+    {
+      "genre": "fiction",
+      "sub": "4"
+    }
+  ],
+  "rights_verified": true,
+  "published_at": "2026-12-02"
+}
