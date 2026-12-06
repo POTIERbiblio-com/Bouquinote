@@ -1,48 +1,28 @@
 BOUQUINOTE
-Site de lecture · pages HTML modifiables dans KompoZer
+Site de lecture · pages HTML ouvertes et modifiées dans KompoZer
+Julie Potier · DM R5.02 · IUT QLIO Argenteuil
 
-1. Extraire le ZIP en entier avec WinRAR ou « Extraire tout ».
-2. Pour visiter le site, ouvrir index.html dans un navigateur récent.
-3. Pour modifier une page, ouvrir KompoZer, puis Fichier > Ouvrir un fichier.
-   Choisir index.html, genres.html, savoirs.html ou mes-livres.html.
-   Les titres blancs restent du texte HTML éditable sur les illustrations JPG.
-   Le mode Normal sert à modifier le texte, les liens et les images.
-   L’onglet Source donne accès au code HTML de chaque page.
-4. Dans ressources.html, les trois pense-bêtes forment une liste de liens.
-5. Garder les chemins relatifs et les dossiers css/, images/, fonts/ et js/.
-   Conserver les liens vers les feuilles de style, y compris roses-carnet.css.
-   Enregistrer en UTF-8. Contrôler le rendu dans un navigateur récent après
-   les modifications. C’est dans le navigateur que s’exécutent la recherche,
-   les animations et les fonctions du carnet.
+1. Récupérer le site : sur GitHub, bouton « Code » > « Download ZIP ».
+2. Extraire le ZIP en entier (clic droit > Extraire avec WinRAR).
+3. Ouvrir KompoZer, puis Fichier > Ouvrir un fichier > index.html.
+   Toutes les pages sont au même niveau que index.html : genres.html,
+   fiction.html, livres-fiction-7.html, demander-un-livre.html, etc.
+4. Mode Normal : modifier les textes, les images, les liens et les tableaux.
+   Onglet Source : voir et modifier le code HTML de la page.
+5. Garder les chemins relatifs et les dossiers css/, js/, images/, fonts/,
+   videos/ et pdf/ à côté des pages. Enregistrer en UTF-8.
+6. Fichier > Aperçu dans le navigateur pour voir le rendu final.
+   KompoZer date de 2008 : son éditeur affiche le contenu (textes, images,
+   liens, tableaux) mais pas toutes les mises en forme modernes (coins
+   arrondis, grilles, animations, images WebP). Le rendu exact se contrôle
+   dans un navigateur récent, comme sur le site en ligne.
+7. Mise en ligne : envoyer les fichiers modifiés sur GitHub. GitHub Pages
+   publie le site en une ou deux minutes.
 
-POUR ESSAYER LE CARNET
-Depuis la fiche d’un livre, clique sur « Entrer dans le livre ». Choisis une
-couleur et sélectionne un passage. Sur téléphone, touche ensuite « Surligner
-la sélection ». Pour une page scannée, active « Tracer une zone ».
-Retrouve les passages dans Lecture > Mes surlignages.
-Les notes, avis, imports et sauvegardes sont gérés dans le navigateur.
-Si le stockage est indisponible en ouvrant index.html directement,
-ouvre un terminal dans ce dossier et, si Python est installé, lance :
-    python -m http.server 8000 --bind 127.0.0.1
-Sur Windows, « py -m http.server 8000 --bind 127.0.0.1 » est aussi possible.
-Ouvre ensuite http://127.0.0.1:8000/index.html dans ton navigateur.
-Garde la même adresse et le même navigateur entre deux visites.
-Mon espace > Mes sauvegardes permet d’exporter puis de restaurer les données.
+POUR TESTER LE CARNET EN LOCAL
+Certaines fonctions (catalogue, carnet, comptes) ont besoin d'une adresse web.
+Dans le dossier du site, ouvrir un terminal et lancer :
+    py -m http.server 8000 --bind 127.0.0.1
+puis ouvrir http://127.0.0.1:8000/index.html
 
-SOURCE ET STOCKAGE
-HTML : les 82 pages au même niveau que index.html.
-CSS : style.css (mise en page), carnet-pastel.css (pois et vagues), collage.css (papiers et fonds), reliure.css (carnet, intercalaires et pochettes).
-JavaScript : js/app.js (catalogue, carnet, IndexedDB, export/import).
-Médias : images/ (photo, illustrations JPG, décor PNG et couvertures).
-Sources et prompt de la planche : SOURCES_ILLUSTRATIONS.txt.
-Polices : Avenir si elle est installée, sinon Manrope. Les légendes manuscrites utilisent Caveat.
-Inventaires : inventaires-par-page/ (un fichier par page et le registre).
-Le tutoriel est inclus dans videos/ et accessible sur l’accueil et dans Ressources.
-Le site et son tutoriel fonctionnent en local. Les sources externes des notices nécessitent Internet. KompoZer s’installe séparément :
-https://sourceforge.net/projects/kompozer/files/current/0.8b3/
-
-Le nouveau rayon Horreur se trouve dans Genres > Fiction. La mise en page illustrée est dans css/carnet-illustre.css.
-
-
-VIDÉO
-Le carnet en quatre gestes se lance sur l’accueil et dans Ressources. La vidéo, son affiche et le résumé des étapes sont inclus.
+SITE EN LIGNE : https://potierbiblio-com.github.io/Bouquinote/
