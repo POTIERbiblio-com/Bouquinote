@@ -3,7 +3,7 @@
 // sinon voix studio enregistrée), un projecteur éclaire l'élément, le curseur
 // se déplace et clique, les pages se tournent, et une carte finale invite à essayer.
 
-const VERSION='v3-20261130';
+const VERSION='v3-20261209';
 const DESKTOP={width:1280,height:800};
 const MOBILE={width:420,height:760};
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;

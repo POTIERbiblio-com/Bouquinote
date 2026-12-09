@@ -4,7 +4,7 @@
   "steps": [
    {
     "path": "index.html",
-    "selector": ".cover-affiche .edition-button",
+    "selector": ".bq-banner-actions a[href=\"mes-livres.html\"]",
     "page": "Accueil",
     "label": "Le bouton « Chercher un livre »",
     "action": "click",

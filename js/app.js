@@ -1558,6 +1558,8 @@ function reviewDay(timestamp) {
   return [date.getFullYear(),String(date.getMonth()+1).padStart(2,'0'),String(date.getDate()).padStart(2,'0')].join('-');
 }
 let interactedReviews=[],reviewInteractionRequest=0;
+// Affichage par paquets de 24 : la liste complète dépassait 30 000 px sur téléphone.
+let reviewLimit=24,reviewFilterKey='';
 function renderReviewBooks(el) {
   const terms = searchTerms($('review-search').value);
   const day = $('review-day').value;
@@ -1598,7 +1600,10 @@ function renderReviewBooks(el) {
   });
   const dateFormat = new Intl.DateTimeFormat('fr-FR',{dateStyle:'medium'});
   $('review-count').textContent = rows.length+' livre'+(rows.length===1?'':'s');
-  el.innerHTML = rows.map(book=>{
+  const filterKey=[terms.join(' '),day,onlyReviewed,order].join('|');
+  if(filterKey!==reviewFilterKey){reviewFilterKey=filterKey;reviewLimit=24;}
+  const shown=rows.slice(0,reviewLimit);
+  el.innerHTML = shown.map(book=>{
     const time = reviewTimestamp(book);
     const review = state.reviews[book.id];
     const info = time !== null ? 'Critique du '+dateFormat.format(time) : review ? 'Critique enregistrée' : 'À chroniquer';
@@ -1606,6 +1611,13 @@ function renderReviewBooks(el) {
       <p class="review-date">${esc(info)}</p><a class="btn" href="${esc(bookLink(book,'avis'))}">${review?'Ma critique sur ce livre':'Écrire ma critique'}</a>
       <a class="editorial-link" href="${esc(bookLink(book))}">Fiche du livre</a></div></article>`;
   }).join('') || '<p class="empty">Aucun livre pour cette recherche ou cette date.</p>';
+  if(rows.length>shown.length){
+    const more=document.createElement('button');
+    more.type='button';more.className='btn secondary review-more';
+    more.textContent='Afficher plus de livres ('+(rows.length-shown.length)+' restants)';
+    more.onclick=()=>{reviewLimit+=24;renderReviewBooks(el);};
+    const wrap=document.createElement('p');wrap.style.cssText='grid-column:1/-1;text-align:center';wrap.append(more);el.append(wrap);
+  }
 }
 
 const READING_GUIDES = {
@@ -4779,7 +4791,8 @@ for(const book of LIVRES_INITIAUX){
 }
 try { await loadServiceState(); } catch(error) {
   console.warn('Synchronisation du carnet impossible',error);
-  showCarnetWarning('Ton carnet ne s’est pas synchronisé pour le moment. Tes notes restent enregistrées sur cet appareil.');
+  // Un visiteur sans compte n'a pas de carnet à synchroniser : pas d'alerte pour lui.
+  if(ellUser||localStorage.getItem('ell_account'))showCarnetWarning('Ton carnet ne s’est pas synchronisé pour le moment. Tes notes restent enregistrées sur cet appareil.');
   const notice=$('carnet-sync-status');
   if(notice&&!notice.querySelector('.ux-retry')){const retry=document.createElement('button');retry.type='button';retry.className='ux-retry';retry.textContent='Réessayer';retry.onclick=()=>location.reload();notice.append(retry);}
 }
