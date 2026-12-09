@@ -6,6 +6,7 @@ import {onAccount,isQuentinAccount} from './request-service.js';
 const links=[
   ['bibliotheque-privee.html','Ma bibliothèque privée','📚'],
   ['critiques-recentes.html','Toutes les critiques','✎'],
+  ['moderation.html','Modération','✿'],
   ['import-prive.html','Livres prêts à ajouter','✦'],
   ['publier-livre.html?selection=privee','Ajouter un livre privé','＋']
 ];

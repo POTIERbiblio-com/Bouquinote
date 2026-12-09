@@ -1,0 +1,30 @@
+/* Carnet de modération : rose et bleu pastel, aspect papier fait main */
+.mod-section{position:relative;margin:22px 0;padding:22px 24px;background:#fffdfb;border:1px solid #edd8e2;border-radius:22px 18px 24px 16px;box-shadow:0 8px 24px #8e607315}
+.mod-section h2{margin:0 0 14px;color:#673c52;font-family:'Caveat',cursive;font-size:clamp(1.6rem,3vw,2rem);font-weight:600}
+.mod-section::before{content:"";position:absolute;top:-10px;left:28px;width:74px;height:20px;background:#dcebf4cc;transform:rotate(-3deg);border-radius:2px}
+.mod-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,130px),1fr));gap:12px}
+.mod-stat{display:flex;flex-direction:column;gap:2px;padding:14px;background:#fff1f7;border-radius:16px;border:1px dashed #dba0b8}
+.mod-stat:nth-child(even){background:#eef6fb;border-color:#9dc3db}
+.mod-stat strong{font-size:1.7rem;color:#5f2c4b;line-height:1.1}
+.mod-stat span{font-size:.86rem;color:#694e63}
+.mod-note{margin:12px 0 0;color:#694e63}
+.mod-columns{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:0 22px}
+.mod-list{margin:0;padding-left:1.2rem}
+.mod-list li{margin:0 0 12px;line-height:1.45;color:#3c2638}
+.mod-list q{font-style:italic}
+.mod-list small{color:#8a6a7c}
+.mod-empty{list-style:none;margin-left:-1.2rem;color:#8a6a7c}
+.mod-filters{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;margin-bottom:12px}
+.mod-filters label{display:flex;flex-direction:column;gap:4px;font-weight:600;color:#5f2c4b;font-size:.92rem}
+.mod-filters input,.mod-filters select{min-height:44px;padding:8px 12px;border:1px solid #dba0b8;border-radius:12px;background:#fff;font:inherit}
+.mod-feed{display:grid;gap:12px}
+.mod-item{padding:14px 16px;border-radius:16px;background:#fff;border-left:6px solid #f4b3d1;box-shadow:0 3px 10px #8e607312}
+.mod-item.mod-question,.mod-item.mod-answer,.mod-item.mod-faq-comment{border-left-color:#9dc3db}
+.mod-meta{margin:0 0 6px;font-size:.88rem;color:#694e63;overflow-wrap:anywhere}
+.mod-badge{display:inline-block;padding:2px 9px;border-radius:2rem;background:#ffd6e7;color:#5f2c4b;font-weight:700;font-size:.78rem}
+.mod-question .mod-badge,.mod-answer .mod-badge,.mod-faq-comment .mod-badge{background:#dcebf4;color:#2f5470}
+.mod-spoiler{margin-left:6px;color:#b5466f;font-weight:600}
+.mod-text{margin:0 0 10px;white-space:pre-wrap;line-height:1.5;color:#3c2638}
+.mod-delete{min-height:44px}
+.mod-book{color:#963f68}
+@media(max-width:560px){.mod-section{padding:18px 16px}.mod-filters{flex-direction:column;align-items:stretch}}
