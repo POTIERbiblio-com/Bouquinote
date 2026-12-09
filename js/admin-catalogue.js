@@ -83,7 +83,7 @@ async function setPublication(published){
   const book=books.find(b=>b.id===current);if(book)book.published=published;
   $('book-editor').elements.published.checked=published;
   publicationState(published);
-  msg(published?'Fiche publiée dans Firestore'+(books.find(b=>b.id===current)?.pdf_path?' avec chemin PDF renseigné. ': ' sans PDF : lecture et téléchargement indisponibles. ')+'Vérifie sa visibilité publique : +location.origin+location.pathname.replace('admin-catalogue.html','livre.html')+'?id=firebase-'+current:'Livre repassé en brouillon dans Firestore.');
+  msg(published?'Fiche publiée dans Firestore'+(books.find(b=>b.id===current)?.pdf_path?' avec chemin PDF renseigné. ': ' sans PDF : lecture et téléchargement indisponibles. ')+'Vérifie sa visibilité publique : '+location.origin+location.pathname.replace('admin-catalogue.html','livre.html')+'?id=firebase-'+current:'Livre repassé en brouillon dans Firestore.');
  }catch(err){showError(err);}
 }
 $('publish-book').onclick=()=>setPublication(true);
