@@ -1,8 +1,8 @@
 # Feuille de route — Bouquinote
 
 ## En attente de validation (Julie)
-- [ ] Valider la branche `tutos-video-voix`, puis la fusionner dans `main` et pousser (publication sur GitHub Pages).
-- [ ] Pousser le commit local du 6 décembre (dates du sitemap), pas encore envoyé sur GitHub.
+- [x] Tutoriels vidéo et sitemap publiés le 11 décembre.
+- [ ] Julie : regarder les vidéos en ligne sur téléphone et ordinateur (vider le cache si l'ancienne télé s'affiche).
 
 ## Points connus
 - Dans les vidéos, deux messages viennent de l'environnement de tournage et pas du vrai site : « Vérification de ta connexion… » (Mon espace, tuto Surligner) et « Failed to fetch » sous les critiques (tuto Genres, en partie hors champ).
