@@ -2,6 +2,14 @@
 
 Seules les actions réellement effectuées et testées sont notées ici.
 
+## 11 décembre 2026 (23 h) — publié
+
+### Retiré
+- `ressources.html` : les tutoriels guidés « Proposer un livre et suivre sa demande » (télé verte) et « Découvrir et comparer les abonnements » (télé violette), à la demande de Julie. La page Tutoriels ne contient plus que les 3 vidéos commentées.
+
+### Testé
+- Serveur local + Chromium : les 3 vidéos se chargent toujours (45, 50, 47 s, sous-titres présents).
+
 ## 11 décembre 2026 — publié sur GitHub Pages (commit ef3b3e5)
 
 ### Ajouté
