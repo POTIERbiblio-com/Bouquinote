@@ -1,0 +1,21 @@
+# Journal des modifications — Bouquinote
+
+Seules les actions réellement effectuées et testées sont notées ici.
+
+## 11 décembre 2026 — branche `tutos-video-voix` (en attente de validation, non publiée)
+
+### Ajouté
+- 3 tutoriels vidéo commentés (1080p, voix ElevenLabs « Marion F. », sous-titres WebVTT), filmés sur le vrai site, sans carte de présentation au début :
+  - `videos/tuto-chercher-et-lire.mp4` + `.vtt` (45 s)
+  - `videos/tuto-trouver-par-genre.mp4` + `.vtt` (50 s)
+  - `videos/tuto-surligner.mp4` + `.vtt` (47 s)
+- Images d'affiche : `images/tutos/affiche-chercher.jpg`, `affiche-genres.jpg`, `affiche-surligner.jpg`.
+
+### Modifié
+- `ressources.html` : les tutoriels guidés « Chercher un livre et le lire », « Parcourir les genres et sous-genres » et « Surligner, créer une fiche et composer un journal » sont remplacés par les 3 vidéos, dans les mêmes télés de couleur, en pleine largeur. « Proposer un livre » et « Abonnements » restent inchangés.
+- `index.html` : la télé de l'accueil lit `tuto-chercher-et-lire.mp4` (au lieu de `chercher-livre-et-lire.mp4`), avec son sous-titre. L'image d'affiche (la dame à la loupe) est conservée. Mention « Tutoriel · 45 secondes ».
+
+### Testé (serveur local + Chromium)
+- Les 3 vidéos de la page Tutoriels se chargent et se lisent (durées 45, 50, 47 s ; 1 piste de sous-titres chacune).
+- La télé de l'accueil garde son affiche, puis lit la nouvelle vidéo (lecture vérifiée à 6 s).
+- Aucune nouvelle erreur JavaScript (l'erreur `request-service.js` vient du blocage réseau de l'environnement de test, elle existait avant).
